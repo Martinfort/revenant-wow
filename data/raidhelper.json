@@ -573,7 +573,7 @@
    "channelName": "Peek Thu - Progression 10PM 20man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1795854135,
+   "lastUpdated": 1795887269,
    "signUps": [
     {
      "name": "Katsu",
@@ -603,15 +603,6 @@
      "entryTime": 1795625431
     },
     {
-     "name": "Birubiru",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1795392231
-    },
-    {
      "name": "Orcmaamu",
      "className": "Melee",
      "specName": "Enhancement",
@@ -619,15 +610,6 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1795854135
-    },
-    {
-     "name": "RustyManhood",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1795639442
     },
     {
      "name": "Demon/Mooanu",
@@ -639,15 +621,6 @@
      "entryTime": 1795300159
     },
     {
-     "name": "Daweeki",
-     "className": "Ranged",
-     "specName": "Destruction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1795112495
-    },
-    {
      "name": "Semi",
      "className": "Ranged",
      "specName": "Balance",
@@ -657,13 +630,13 @@
      "entryTime": 1795617217
     },
     {
-     "name": "Mace",
-     "className": "Healer",
-     "specName": "Holy1",
-     "roleName": "Healers",
+     "name": "Duffman",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
      "status": "primary",
-     "position": 2,
-     "entryTime": 1795114078
+     "position": 13,
+     "entryTime": 1795887269
     },
     {
      "name": "Pniz/Synex",
@@ -673,6 +646,51 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1795286123
+    },
+    {
+     "name": "Birubiru",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1795392231
+    },
+    {
+     "name": "RustyManhood",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1795639442
+    },
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1795874093
+    },
+    {
+     "name": "Daweeki",
+     "className": "Ranged",
+     "specName": "Destruction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1795112495
+    },
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1795114078
     }
    ]
   },
@@ -686,8 +704,17 @@
    "channelName": "ZerxSpeed Friday 9:30pm EST - 20 man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1795718025,
+   "lastUpdated": 1795874044,
    "signUps": [
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1795874044
+    },
     {
      "name": "SPEED",
      "className": "Melee",
@@ -1409,5 +1436,5 @@
    "userId"
   ]
  },
- "updated": 1795863306
+ "updated": 1795891209
 }
