@@ -11,8 +11,71 @@
    "channelName": "Mareeza, Sun 11/29, 9:30PM EST, UBRSx5 SPAM w/Lord Valthalak",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1795967761,
+   "lastUpdated": 1795991095,
    "signUps": [
+    {
+     "name": "Reject",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1795978113
+    },
+    {
+     "name": "corruptx",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1795984120
+    },
+    {
+     "name": "Pniz/Synex",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1795970998
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1795991095
+    },
+    {
+     "name": "Shaedow",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1795966664
+    },
+    {
+     "name": "Topochico Hoop",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1795989909
+    },
+    {
+     "name": "Zoo Recruiter",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1795988514
+    },
     {
      "name": "Rahs Klaht",
      "className": "Ranged",
@@ -23,6 +86,24 @@
      "entryTime": 1795962726
     },
     {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1795984585
+    },
+    {
+     "name": "Birubiru",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1795974311
+    },
+    {
      "name": "Uruk",
      "className": "Ranged",
      "specName": "Affliction",
@@ -30,6 +111,23 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1795963729
+    },
+    {
+     "name": "Trazyn Infinitus (Halorain)",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1795980687
+    },
+    {
+     "name": "fuggle",
+     "className": "Tentative",
+     "specName": "Demonology",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1795981681
     },
     {
      "name": "Dillinger",
@@ -50,13 +148,31 @@
      "entryTime": 1795961942
     },
     {
-     "name": "Shaedow",
-     "className": "Ranged",
-     "specName": "Affliction",
+     "name": "Gladstone -  'Buttons'",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1795974196
+    },
+    {
+     "name": "Silho (aka Skusting)",
+     "className": "Melee",
+     "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 4,
-     "entryTime": 1795966664
+     "position": 17,
+     "entryTime": 1795990148
+    },
+    {
+     "name": "Sovamere - Pulls Ass",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1795977718
     }
    ]
   },
@@ -1593,5 +1709,5 @@
    "userId"
   ]
  },
- "updated": 1795969580
+ "updated": 1795992466
 }
