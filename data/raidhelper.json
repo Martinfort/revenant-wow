@@ -2,6 +2,89 @@
  "source": "Raid-Helper",
  "events": [
   {
+   "id": "1577559892259246154",
+   "title": "Officer Meeting",
+   "startTime": 1796263200,
+   "endTime": 1796263200,
+   "leaderName": "Gladstone -  'Buttons'",
+   "channelName": "officer-meetings",
+   "templateId": "standard",
+   "color": "113,54,138",
+   "lastUpdated": 1796228456,
+   "signUps": [
+    {
+     "name": "Gladstone -  'Buttons'",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1796190081
+    },
+    {
+     "name": "SPEED",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1796228456
+    },
+    {
+     "name": "Mareeza",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1796197843
+    },
+    {
+     "name": "Peek",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1796195473
+    },
+    {
+     "name": "Sovamere - Pulls Ass",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1796190153
+    },
+    {
+     "name": "Shining Bind",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1796190471
+    },
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1796190137
+    },
+    {
+     "name": "Jaz",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1796216905
+    },
+    {
+     "name": "Uncle Wally/Skudush",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1796194039
+    },
+    {
+     "name": "Katsu",
+     "className": "Accepted",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1796215413
+    }
+   ]
+  },
+  {
    "id": "1575756069953863813",
    "title": "Mareeza, Wed, 12/02, 9:30 PM EST, The Calling Raid Quest",
    "description": "Get some FAT PRE-BIS!",
@@ -11,14 +94,14 @@
    "channelName": "Mareeza, Wed, 12/2, 9:30PM EST, The Calling Raid - Silithus",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796137466,
+   "lastUpdated": 1796247164,
    "signUps": [
     {
      "name": "Shaedow",
      "className": "Tentative",
      "specName": "Affliction",
      "status": "primary",
-     "position": 13,
+     "position": 10,
      "entryTime": 1796030275
     },
     {
@@ -31,13 +114,40 @@
      "entryTime": 1795786590
     },
     {
+     "name": "Rahs Klaht",
+     "className": "Ranged",
+     "specName": "Elemental",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1796233993
+    },
+    {
+     "name": "Reject",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1796175431
+    },
+    {
      "name": "Zuriel",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 13,
      "entryTime": 1796137466
+    },
+    {
+     "name": "Hate Topull",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1796236330
     },
     {
      "name": "Gladstone -  'Buttons'",
@@ -45,8 +155,17 @@
      "specName": "Balance",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 12,
      "entryTime": 1796068083
+    },
+    {
+     "name": "Dillinger",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1796188315
     },
     {
      "name": "Absaloom",
@@ -54,17 +173,17 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 12,
+     "position": 9,
      "entryTime": 1796001244
     },
     {
-     "name": "Dittzy",
+     "name": "Uncle Wally/Skudush",
      "className": "Healer",
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 5,
-     "entryTime": 1795800745
+     "position": 17,
+     "entryTime": 1796228767
     },
     {
      "name": "moshcraft",
@@ -76,6 +195,24 @@
      "entryTime": 1795786481
     },
     {
+     "name": "Madazz",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1796238871
+    },
+    {
+     "name": "Dittzy",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1796175490
+    },
+    {
      "name": "Kiumo",
      "className": "Melee",
      "specName": "Combat",
@@ -85,29 +222,29 @@
      "entryTime": 1795786345
     },
     {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 22,
+     "entryTime": 1796247164
+    },
+    {
      "name": "Trazyn Infinitus (Halorain)",
      "className": "Ranged",
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
-     "entryTime": 1795893113
-    },
-    {
-     "name": "Rahs Klaht",
-     "className": "Ranged",
-     "specName": "Elemental",
-     "roleName": "Dps",
-     "status": "primary",
      "position": 6,
-     "entryTime": 1795815055
+     "entryTime": 1795893113
     },
     {
      "name": "Topochico Hoop",
      "className": "Tentative",
      "specName": "Combat",
      "status": "primary",
-     "position": 10,
+     "position": 8,
      "entryTime": 1795966572
     },
     {
@@ -116,17 +253,8 @@
      "specName": "Destruction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 5,
      "entryTime": 1795817307
-    },
-    {
-     "name": "Uncle Wally/Skudush",
-     "className": "Healer",
-     "specName": "Holy1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1796000315
     },
     {
      "name": "Wabba",
@@ -143,7 +271,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 11,
      "entryTime": 1796064669
     },
     {
@@ -152,14 +280,23 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 7,
      "entryTime": 1795919874
+    },
+    {
+     "name": "Goyzilla - Tank",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1796245776
     }
    ]
   },
   {
    "id": "1572900699896021023",
-   "title": "Week 1 - Onyxia Day 1 Guild Run - Lead: Shining Bind - 12/9 Weds 9PM EST",
+   "title": "Week 1 - Onyxia Day 1 Guild Run - Lead: Dalian - 12/9 Weds 9PM EST",
    "description": "Onyxia Day 1 - We will not realistically expect pre-bis for the first raid but please make sure you have the best possible gear, fully enchanted, and bring raid consumes.\n**We do NOT know if they changed Onyxia, make sure you are fully attuned so you can actually run the raid!!!**",
    "startTime": 1796868000,
    "endTime": 1796868000,
@@ -167,7 +304,7 @@
    "channelName": "Week 1 - Onyxia Day 1 Guild Run - Lead: Shining Bind - 12/9 Weds 9PM EST",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1795919945,
+   "lastUpdated": 1796247235,
    "signUps": [
     {
      "name": "Dillinger",
@@ -179,13 +316,13 @@
      "entryTime": 1795919740
     },
     {
-     "name": "Mareeza",
+     "name": "Dittzy",
      "className": "Healer",
-     "specName": "Discipline",
+     "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 1,
-     "entryTime": 1795088416
+     "position": 12,
+     "entryTime": 1795801045
     },
     {
      "name": "neno",
@@ -197,15 +334,6 @@
      "entryTime": 1795487848
     },
     {
-     "name": "Dittzy",
-     "className": "Healer",
-     "specName": "Holy1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1795801045
-    },
-    {
      "name": "TopochicoHoop",
      "className": "Melee",
      "specName": "Combat",
@@ -213,6 +341,24 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1795096420
+    },
+    {
+     "name": "Mareeza",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1795088416
+    },
+    {
+     "name": "Sovamere - Pulls Ass",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1796245435
     },
     {
      "name": "Birdmaster",
@@ -296,12 +442,30 @@
      "entryTime": 1795919916
     },
     {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1796247235
+    },
+    {
      "name": "Ghulthar",
      "className": "Tentative",
      "specName": "Protection",
      "status": "primary",
      "position": 10,
      "entryTime": 1795533889
+    },
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1796244652
     },
     {
      "name": "Mighty Boosh",
@@ -324,7 +488,7 @@
    "channelName": "Dalian Weds - Progression 10PM 20man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796066236,
+   "lastUpdated": 1796191057,
    "signUps": [
     {
      "name": "Zuriel",
@@ -361,6 +525,15 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1795111855
+    },
+    {
+     "name": "Gladstone -  'Buttons'",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1796191057
     },
     {
      "name": "WhoAteMyPoptarts",
@@ -514,7 +687,7 @@
    "channelName": "WEEK 1 - Mareeza, Thu, 12/10, 10AM EST, Hyjal Summit",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796152761,
+   "lastUpdated": 1796197722,
    "signUps": [
     {
      "name": "Uruk",
@@ -1004,7 +1177,7 @@
    "channelName": "Week 1 - Onyxia Guild Run - Lead: Peek/Dalian - 12/14 Mon 10PM EST",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796169612,
+   "lastUpdated": 1796217557,
    "signUps": [
     {
      "name": "Semi",
@@ -1012,7 +1185,7 @@
      "specName": "Balance",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1795587641
     },
     {
@@ -1021,7 +1194,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1796091400
     },
     {
@@ -1030,7 +1203,7 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1796005449
     },
     {
@@ -1039,7 +1212,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1795714137
     },
     {
@@ -1048,7 +1221,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1795355668
     },
     {
@@ -1079,6 +1252,15 @@
      "entryTime": 1795147081
     },
     {
+     "name": "neno",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 24,
+     "entryTime": 1796191060
+    },
+    {
      "name": "Mace",
      "className": "Healer",
      "specName": "Holy1",
@@ -1093,7 +1275,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1795854224
     },
     {
@@ -1102,7 +1284,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1795810187
     },
     {
@@ -1120,7 +1302,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1796169612
     },
     {
@@ -1129,7 +1311,7 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1795619981
     },
     {
@@ -1138,7 +1320,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1795239739
     },
     {
@@ -1156,8 +1338,15 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1795625312
+    },
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Absence",
+     "status": "primary",
+     "position": 25,
+     "entryTime": 1796217557
     },
     {
      "name": "Demon/Mooanu",
@@ -1165,7 +1354,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1795300146
     },
     {
@@ -1174,7 +1363,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1795273869
     },
     {
@@ -1183,17 +1372,8 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1796133111
-    },
-    {
-     "name": "Daddy\"LittleSpoon\"Dalian",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1795231872
     },
     {
      "name": "Birubiru",
@@ -1668,5 +1848,5 @@
    "userId"
   ]
  },
- "updated": 1796171036
+ "updated": 1796248316
 }
