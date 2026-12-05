@@ -11,7 +11,7 @@
    "channelName": "Sun, 12/6, 1PM EST, Sunday Afternoon Onyxia Attunment",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796390806,
+   "lastUpdated": 1796438436,
    "signUps": [
     {
      "name": "rooka0115",
@@ -21,6 +21,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1796345669
+    },
+    {
+     "name": "Pappa Preach",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1796438436
     },
     {
      "name": "Freddy",
@@ -120,7 +129,7 @@
    "channelName": "Week 1 - Onyxia Day 1 Guild Run - Lead: Shining Bind - 12/9 Weds 9PM EST",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796435045,
+   "lastUpdated": 1796453883,
    "signUps": [
     {
      "name": "Dittzy",
@@ -128,7 +137,7 @@
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1795801045
     },
     {
@@ -155,7 +164,7 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1796309976
     },
     {
@@ -200,7 +209,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1796435045
     },
     {
@@ -209,7 +218,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1796416363
     },
     {
@@ -227,7 +236,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1796244652
     },
     {
@@ -236,7 +245,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1795919740
     },
     {
@@ -245,7 +254,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1796344693
     },
     {
@@ -263,7 +272,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1796249368
     },
     {
@@ -272,7 +281,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1796303398
     },
     {
@@ -281,7 +290,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1796245435
     },
     {
@@ -299,17 +308,8 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1796249163
-    },
-    {
-     "name": "Miguel G",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1795630398
     },
     {
      "name": "Søsørry",
@@ -317,7 +317,7 @@
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1796310358
     },
     {
@@ -326,8 +326,26 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1795919945
+    },
+    {
+     "name": "Haliax Stormblessed",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 29,
+     "entryTime": 1796438564
+    },
+    {
+     "name": "Junginator",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 30,
+     "entryTime": 1796453883
     },
     {
      "name": "Skyborne Identity",
@@ -335,7 +353,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1795919916
     },
     {
@@ -344,7 +362,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1796247235
     },
     {
@@ -361,7 +379,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1795919925
     },
     {
@@ -370,7 +388,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1796366532
     },
     {
@@ -379,7 +397,7 @@
      "specName": "Elemental",
      "roleName": "Dps",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1796411197
     }
    ]
@@ -394,15 +412,24 @@
    "channelName": "Dalian Weds - Progression 10PM 20man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796435065,
+   "lastUpdated": 1796465959,
    "signUps": [
+    {
+     "name": "Tanador",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1796465959
+    },
     {
      "name": "Bleedspell",
      "className": "Ranged",
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 4,
+     "position": 3,
      "entryTime": 1795299707
     },
     {
@@ -411,7 +438,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 3,
+     "position": 2,
      "entryTime": 1795293077
     },
     {
@@ -419,17 +446,8 @@
      "className": "Tentative",
      "specName": "Retribution",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1796416407
-    },
-    {
-     "name": "Tanador",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1795228222
     },
     {
      "name": "Kiumo",
@@ -437,7 +455,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1796066236
     },
     {
@@ -446,7 +464,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1796435065
     },
     {
@@ -455,7 +473,7 @@
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1796306818
     },
     {
@@ -473,7 +491,7 @@
      "specName": "Balance",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1796191057
     },
     {
@@ -482,7 +500,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1795916429
     },
     {
@@ -491,7 +509,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1796417763
     },
     {
@@ -500,7 +518,7 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1796005426
     },
     {
@@ -509,7 +527,7 @@
      "specName": "Elemental",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1796411303
     }
    ]
@@ -646,7 +664,7 @@
    "channelName": "WEEK 1 - Mareeza, Thu, 12/10, 10AM EST, Hyjal Summit",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796407911,
+   "lastUpdated": 1796439446,
    "signUps": [
     {
      "name": "Uruk",
@@ -1085,7 +1103,7 @@
    "channelName": "ZerxSpeed Friday 9:30pm EST - 20 man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796395652,
+   "lastUpdated": 1796454351,
    "signUps": [
     {
      "name": "Trazyn Infinitus (Halorain)",
@@ -1146,6 +1164,15 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1796168516
+    },
+    {
+     "name": "Junginator",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1796454351
     },
     {
      "name": "moshcraft",
@@ -1240,7 +1267,7 @@
    "channelName": "Week 1 - Onyxia Guild Run - Lead: Peek/Dalian - 12/14 Mon 10PM EST",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796435513,
+   "lastUpdated": 1796454069,
    "signUps": [
     {
      "name": "Semi",
@@ -1403,6 +1430,15 @@
      "status": "primary",
      "position": 16,
      "entryTime": 1795625312
+    },
+    {
+     "name": "Junginator",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 28,
+     "entryTime": 1796454069
     },
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1929,5 +1965,5 @@
    "userId"
   ]
  },
- "updated": 1796436033
+ "updated": 1796467225
 }
