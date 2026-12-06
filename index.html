@@ -66,6 +66,8 @@ a.row:hover,.row.click:hover{background:#ffffff06;cursor:pointer}
 .src{font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:1px 6px;border-radius:8px;margin-right:6px;vertical-align:1px;white-space:nowrap}
 .src.d{background:#1c2050;color:#aab4ff;border:1px solid #3b44a8}
 .src.g{background:#2a2410;color:var(--gold);border:1px solid #5a4a1c}
+.clshead{display:flex;justify-content:space-between;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid;padding:6px 0 2px;margin:4px 0 2px}
+.clshead span{color:#6f7268}
 .note{font-size:12px;color:#c9c3a8;font-style:italic}
 .empty{padding:28px 14px;color:var(--muted);text-align:center}
 .dot{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block}
@@ -238,7 +240,16 @@ footer a{color:var(--muted);text-decoration:underline}
   const RHROLE = { Tanks: 'tank', Healers: 'healer', Melee: 'melee', Ranged: 'ranged' };
   const RHCLASS = { Warrior: 'WARRIOR', Paladin: 'PALADIN', Hunter: 'HUNTER', Rogue: 'ROGUE', Priest: 'PRIEST', Shaman: 'SHAMAN', Mage: 'MAGE', Warlock: 'WARLOCK', Druid: 'DRUID' };
   // Raid-Helper's "Tank" pseudo-class: the spec says which class (Protection = Warrior, Protection1 = Paladin, Guardian/Feral = Druid)
-  const SPEC2CLASS = { Protection: 'WARRIOR', Protection1: 'PALADIN', Guardian: 'DRUID', Feral: 'DRUID' };
+  // Dec 2026: the guild's template sends the role group in className (Tank/Healer/Melee/Ranged) and "Dps" as roleName,
+  // so the class comes from the spec. A trailing 1 marks the second class with that spec name (checked against the roster).
+  const SPEC2CLASS = { Protection: 'WARRIOR', Protection1: 'PALADIN', Guardian: 'DRUID', Feral: 'DRUID', Balance: 'DRUID', Restoration: 'DRUID', Restoration1: 'SHAMAN',
+    Elemental: 'SHAMAN', Enhancement: 'SHAMAN', Holy: 'PRIEST', Holy1: 'PALADIN', Discipline: 'PRIEST', Shadow: 'PRIEST', Retribution: 'PALADIN', Arcane: 'MAGE', Fire: 'MAGE', Frost: 'MAGE',
+    Affliction: 'WARLOCK', Demonology: 'WARLOCK', Destruction: 'WARLOCK', Beastmastery: 'HUNTER', BeastMastery: 'HUNTER', Marksmanship: 'HUNTER', Survival: 'HUNTER',
+    Combat: 'ROGUE', Assassination: 'ROGUE', Subtlety: 'ROGUE', Arms: 'WARRIOR', Fury: 'WARRIOR' };
+  const SPECROLE = { Protection: 'tank', Protection1: 'tank', Guardian: 'tank', Holy: 'healer', Holy1: 'healer', Discipline: 'healer', Restoration: 'healer', Restoration1: 'healer',
+    Arms: 'melee', Fury: 'melee', Combat: 'melee', Assassination: 'melee', Subtlety: 'melee', Retribution: 'melee', Enhancement: 'melee', Feral: 'melee' };
+  const GROUPROLE = { Tank: 'tank', Tanks: 'tank', Healer: 'healer', Healers: 'healer', Melee: 'melee', Ranged: 'ranged' };
+  const specLabel = sp => { const b = String(sp || '').replace(/\d+$/, ''); return /^beast ?mastery$/i.test(b) ? 'Beast Mastery' : b; };
   function rhRaid(e) {
     const r = { id: 'rh' + e.id, title: e.title || 'Raid', at: new Date((e.startTime || 0) * 1000), size: 0, leader: e.leaderName || '?', channel: e.channelName || '',
       kind: /warsong|arathi|alterac|premade|pvp|battleground/i.test(e.title || '') ? 'PvP' : 'PvE', note: e.description || '', rh: true,
@@ -246,7 +257,7 @@ footer a{color:var(--muted);text-decoration:underline}
     for (const su of (e.signUps || []).slice().sort((a, b) => (a.position || 0) - (b.position || 0))) {
       const nm = su.name || '?', st = su.className || '';
       if (st === 'Absence') r.absent.push(nm); else if (st === 'Late') r.late.push(nm); else if (st === 'Tentative') r.tentative.push(nm); else if (st === 'Bench') r.bench.push(nm);
-      else r.signups[RHROLE[su.roleName] || 'ranged'].push([nm, 'd', RHCLASS[st] || SPEC2CLASS[su.specName] || null, String(su.specName || '').replace(/\d+$/, '')]);
+      else r.signups[GROUPROLE[st] || RHROLE[su.roleName] || SPECROLE[su.specName] || 'ranged'].push([nm, 'd', RHCLASS[st] || SPEC2CLASS[su.specName] || null, specLabel(su.specName)]);
     }
     return r;
   }
@@ -296,13 +307,21 @@ footer a{color:var(--muted);text-decoration:underline}
   }
 
   // ---------------------------------------------------------------- Raids
+  // Dec 2026: each role column is grouped by class, under a class-colored heading
+  const CLASSORDER = { WARRIOR: 1, PALADIN: 2, DRUID: 3, SHAMAN: 4, PRIEST: 5, ROGUE: 6, HUNTER: 7, MAGE: 8, WARLOCK: 9 };
   function roleCol(r, role) {
-    const l = r.signups[role] || [];
-    return `<div class="role"><h4>${ROLE[role]}<span class="sub">${l.length}</span></h4>${l.length ? l.map(([k, src, cls, spec]) => {
+    const l = (r.signups[role] || []).map(([k, src, cls, spec]) => {
       const m = M[k] || (r.rh ? matchMember(k) : null);
-      const col = CLASS[(m && m.class) || cls] || '#bbb';
-      const nameHtml = m ? `<a href="#/roster/${m.key}" style="color:${CLASS[m.class] || '#ddd'}" title="${esc(k)} in Discord">${esc(m.name)}</a>` : `<span style="color:${col}">${esc(k)}</span>`;
-      return `<div class="who"><span class="dot" style="background:${col}"></span>${nameHtml}${spec ? `<span class="sub">${esc(spec)}</span>` : ''}${m && m.flex && !r.rh ? `<span class="sub" title="can also play">+${ROLE[m.flex][0]}</span>` : ''}${src === 'd' && !r.rh ? '<span class="src d" title="signed up in Discord">Discord</span>' : ''}</div>`;
+      const c = r.rh ? (cls || (m && m.class)) : ((m && m.class) || cls);
+      return { k, src, spec, m, c, name: m ? m.name : k };
+    }).sort((a, b) => ((CLASSORDER[a.c] || 99) - (CLASSORDER[b.c] || 99)) || a.name.localeCompare(b.name));
+    let last = null;
+    const counts = {}; l.forEach(x => { counts[x.c || '?'] = (counts[x.c || '?'] || 0) + 1; });
+    return `<div class="role"><h4>${ROLE[role]}<span class="sub">${l.length}</span></h4>${l.length ? l.map(({ k, src, spec, m, c }) => {
+      const col = CLASS[c] || '#bbb';
+      const head = (c || '?') !== last ? (last = c || '?', `<div class="clshead" style="color:${col};border-color:${col}40">${esc(CLASSNAME[c] || 'Other')}<span>${counts[c || '?']}</span></div>`) : '';
+      const nameHtml = m ? `<a href="#/roster/${m.key}" style="color:${col}" title="${esc(k)}${r.rh ? ' in Discord' : ''}">${esc(m.name)}</a>` : `<span style="color:${col}">${esc(k)}</span>`;
+      return `${head}<div class="who"><span class="dot" style="background:${col}"></span>${nameHtml}${spec ? `<span class="sub">${esc(spec)}</span>` : ''}${m && m.flex && !r.rh ? `<span class="sub" title="can also play">+${ROLE[m.flex][0]}</span>` : ''}${src === 'd' && !r.rh ? '<span class="src d" title="signed up in Discord">Discord</span>' : ''}</div>`;
     }).join('') : '<div class="sub">nobody yet</div>'}</div>`;
   }
   function pageRaids(id) {
