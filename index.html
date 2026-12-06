@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revenant Muster</title>
-<meta name="description" content="Guild Muster for &lt;The Revenant&gt;, outside the game: raids, events, crafting and the roster.">
+<meta name="description" content="Guild Muster for &lt;The Revenant&gt;, outside the game: raids, events, fundraisers, crafting, lockboxes, the market, kudos, polls and the roster.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -130,7 +130,9 @@ footer a{color:var(--muted);text-decoration:underline}
     <a href="#/" data-p="home">Home</a>
     <a href="#/raids" data-p="raids">Raids</a>
     <a href="#/events" data-p="events">Events</a>
+    <a href="#/fundraisers" data-p="fundraisers">Fundraisers</a>
     <a href="#/crafting" data-p="crafting">Crafting</a>
+    <a href="#/community" data-p="community">Community</a>
     <a href="#/roster" data-p="roster">Roster</a>
   </nav>
 </div></header>
@@ -139,73 +141,23 @@ footer a{color:var(--muted);text-decoration:underline}
 
 <script id="gm-data" type="application/json">
 {
-  "guild": "The Revenant", "realm": "Forever", "serverTZ": "America/Chicago", "serverTZLabel": "CST", "updatedBy": "Dalian", "sample": true,
-  "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/{slug}",
-  "members": [
-    {"key":"dalian","name":"Dalian","class":"PALADIN","level":60,"rank":"Guild Master","role":"healer","flex":"tank","main":true,"ready":true,"att":["MC","Ony","BWL"],"profs":[["Enchanting",300,300],["Tailoring",260,300]],"online":true,"seen":"online","kudos":18,"locks":["MC"]},
-    {"key":"buttons","name":"Buttons","class":"MAGE","level":60,"rank":"Admin","role":"ranged","main":true,"ready":true,"att":["MC","Ony"],"profs":[["Tailoring",300,300],["Enchanting",230,300]],"online":true,"seen":"online","kudos":9,"locks":[]},
-    {"key":"glad","name":"Gladstone Gander","class":"WARRIOR","level":44,"rank":"Admin","role":"tank","alt":"buttons","profs":[["Mining",210,225]],"seen":"2 days ago","kudos":0,"locks":[]},
-    {"key":"kemet","name":"Kemet","class":"WARRIOR","level":60,"rank":"Officer","role":"tank","flex":"melee","main":true,"ready":true,"att":["MC","Ony","BWL"],"profs":[["Blacksmithing",300,300],["Mining",300,300]],"seen":"2h ago","kudos":14,"locks":["MC","Ony"]},
-    {"key":"ana","name":"Ana Brightwell","class":"PRIEST","level":60,"rank":"Raider","role":"healer","main":true,"ready":true,"att":["MC","Ony"],"profs":[["Tailoring",300,300],["Enchanting",285,300]],"online":true,"seen":"online","kudos":11,"locks":["MC"]},
-    {"key":"laeth","name":"Laethwraith Laethski","class":"MAGE","level":60,"rank":"Raider","role":"ranged","main":true,"ready":true,"att":["MC"],"profs":[["Alchemy",300,300],["Herbalism",300,300]],"seen":"today","kudos":12,"locks":[]},
-    {"key":"trazyn","name":"Trazyn Infinitus","class":"WARLOCK","level":60,"rank":"Raider","role":"ranged","main":true,"ready":false,"att":["MC"],"profs":[["Alchemy",240,300],["Herbalism",250,300]],"seen":"yesterday","kudos":4,"locks":["MC"]},
-    {"key":"demon","name":"Demon Stormcaller","class":"SHAMAN","level":60,"rank":"Member","role":"healer","flex":"melee","main":true,"ready":true,"att":["MC","Ony"],"profs":[["Leatherworking",290,300],["Skinning",300,300]],"seen":"3 days ago","kudos":6,"locks":[]},
-    {"key":"bo","name":"Bo","class":"ROGUE","level":60,"rank":"Member","role":"melee","main":true,"ready":true,"att":["MC"],"profs":[["Engineering",275,300],["Mining",280,300]],"online":true,"seen":"online","kudos":3,"locks":["MC"]},
-    {"key":"boalt","name":"Bobank","class":"PRIEST","level":12,"rank":"Alt","role":"healer","alt":"bo","profs":[],"seen":"a week ago","kudos":0,"locks":[]},
-    {"key":"thrak","name":"Thrak Razortooth","class":"HUNTER","level":58,"rank":"Member","role":"ranged","main":true,"ready":false,"att":[],"profs":[["Tailoring",210,225],["First Aid",225,225]],"online":true,"seen":"online","kudos":2,"locks":[]},
-    {"key":"skylead","name":"Skylead Stormhoof","class":"DRUID","level":60,"rank":"Raider","role":"tank","flex":"healer","main":true,"ready":true,"att":["MC","Ony"],"profs":[["Herbalism",300,300],["Alchemy",270,300]],"online":true,"seen":"online","kudos":7,"locks":["MC"]},
-    {"key":"fuggle","name":"Fuggle Bottoms","class":"WARLOCK","level":60,"rank":"Member","role":"ranged","main":true,"ready":true,"att":["MC"],"profs":[["Tailoring",300,300],["Enchanting",150,300]],"seen":"today","kudos":1,"locks":[]}
-  ],
-  "raids": [
-    {"id":"r1","title":"Molten Core","when":"+1d20:00","size":40,"leader":"Kemet","kind":"PvE","note":"Fire resistance for Rag. Bring Greater Fire Protection Potions. Invites at 7:45.","walkthrough":"Lucifron: decurse fast. Magmadar: Fear Ward / Tremor. Garr: tanks on adds. Ragnaros: melee out on knockback.",
-      "signups":{"tank":[["kemet","g"],["skylead","g"],["glad","d"]],"healer":[["dalian","g"],["ana","g"],["demon","d"]],"melee":[["bo","g"]],"ranged":[["laeth","g"],["buttons","g"],["trazyn","d"],["fuggle","g"]]},
-      "late":["thrak"],"bench":[],"absent":["boalt"],
-      "comp":[["Group 1",["kemet","dalian","bo","laeth","buttons"]],["Group 2",["skylead","ana","trazyn","fuggle"]],["Group 3",["demon"]]]},
-    {"id":"r2","title":"Onyxia's Lair","when":"+3d19:30","size":40,"leader":"Dalian","kind":"PvE","note":"Quick Ony before BWL practice.","signups":{"tank":[["kemet","g"]],"healer":[["dalian","g"],["ana","g"]],"melee":[],"ranged":[["laeth","g"],["buttons","g"]]},"late":[],"bench":[],"absent":[]},
-    {"id":"r3","title":"Warsong Gulch premade","when":"+5d21:00","size":10,"leader":"Bo","kind":"PvP","note":"Bring your speed pots.","signups":{"tank":[],"healer":[["demon","d"]],"melee":[["bo","g"]],"ranged":[["thrak","g"]]},"late":[],"bench":[],"absent":[]}
-  ],
-  "recentRaids": [{"title":"Molten Core","when":"-6d20:00","count":36,"leader":"Kemet"},{"title":"Zul'Gurub","when":"-4d19:00","count":20,"leader":"Skylead Stormhoof"}],
-  "events": [
-    {"id":"e1","title":"Stranglethorn Fishing Extravaganza","when":"+2d14:00","host":"Ana Brightwell","kind":"Contest","prizes":["150g","75g","Speed potion pack"],"going":["ana","bo","thrak","fuggle","demon"],"note":"Meet at Booty Bay docks. Bring your own pole!"},
-    {"id":"e2","title":"Guild Trivia Night","when":"+6d20:00","host":"Buttons","kind":"Trivia","prizes":["50g","25g","10g"],"going":["buttons","dalian","laeth","skylead"],"note":"Questions in guild chat. Classic lore only."}
-  ],
-  "pastEvents": [
-    {"title":"Tabard contest","when":"-9d20:00","host":"Dalian","results":[["Ana Brightwell","8 pts"],["Kemet","6 pts"],["Bo","3 pts"]],"tabard":"Red Lion on black"},
-    {"title":"Hide and seek in Ironforge","when":"-20d20:00","host":"Ana Brightwell","results":[["Thrak Razortooth","100g"],["Bo","50g"],["Fuggle Bottoms","25g"]]}
-  ],
-  "kudos": [["Dalian","Kemet","Great tanking","Pulled Garr like a champ"],["Ana Brightwell","Laethwraith Laethski","Crafted for me","Flasks, as always"],["Bo","Demon Stormcaller","Helped me out","Sent 6 Rugged Leather"],["Skylead Stormhoof","Ana Brightwell","Great healing",""]],
-  "crafters": [
-    {"key":"kemet","open":true,"blurb":"Weapons and plate, bring mats","thanks":7,"featured":[["Thorium Greatsword","Blacksmithing","q3","o",4,""],["Imperial Plate Belt","Blacksmithing","q2","m",0,"1g"],["Dense Sharpening Stone","Blacksmithing","q1","e",0,""],["Arcanite Reaper","Blacksmithing","q4","",0,"mats + 5g"]]},
-    {"key":"ana","open":true,"blurb":"Mooncloth every 4 days","thanks":4,"featured":[["Mooncloth","Tailoring","q2","",7,"every 4 days"],["Runecloth Bag","Tailoring","q2","e",0,""],["Robe of the Archmage","Tailoring","q4","",0,""],["Enchant Chest - Greater Stats","Enchanting","q1","m",0,""]]},
-    {"key":"laeth","open":true,"blurb":"Flasks: bring your own Black Lotus","thanks":11,"featured":[["Flask of the Titans","Alchemy","q1","",14,""],["Elixir of the Mongoose","Alchemy","q1","e",9,""],["Transmute: Arcanite","Alchemy","q2","",8,"once a day"],["Major Healing Potion","Alchemy","q1","",0,""]]},
-    {"key":"dalian","open":true,"blurb":"Crusader tips welcome","thanks":9,"featured":[["Enchant Weapon - Crusader","Enchanting","q1","",12,"tips welcome"],["Enchant Bracer - Superior Strength","Enchanting","q1","o",0,""],["Enchant Chest - Greater Stats","Enchanting","q1","",8,""]]},
-    {"key":"demon","open":true,"blurb":"Devilsaur sets if you have the leather","thanks":3,"featured":[["Devilsaur Leggings","Leatherworking","q3","y",5,""],["Devilsaur Gauntlets","Leatherworking","q3","",4,""]]},
-    {"key":"bo","open":true,"blurb":"Bombs and dynamite","thanks":2,"featured":[["Dense Dynamite","Engineering","q1","o",3,""],["Thorium Grenade","Engineering","q1","y",2,""]]},
-    {"key":"thrak","open":false,"blurb":"","thanks":0,"needsOnly":true,"featured":[]}
-  ],
-  "recipes": [
-    {"id":"i13510","name":"Flask of the Titans","q":1,"prof":"Alchemy","mats":[["Gromsblood",30],["Stonescale Oil",10],["Black Lotus",1],["Crystal Vial",1]],"by":["laeth"],"asked":14,"col":"#c03a2b"},
-    {"id":"i13452","name":"Elixir of the Mongoose","q":1,"prof":"Alchemy","mats":[["Mountain Silversage",2],["Plaguebloom",2],["Crystal Vial",1]],"by":["laeth","trazyn"],"asked":9,"col":"#5aa83a"},
-    {"id":"i13446","name":"Major Healing Potion","q":1,"prof":"Alchemy","mats":[["Golden Sansam",2],["Mountain Silversage",1],["Crystal Vial",1]],"by":["laeth","trazyn","skylead"],"asked":5,"col":"#d23b3b"},
-    {"id":"i12360","name":"Arcanite Bar","q":2,"prof":"Alchemy","mats":[["Thorium Bar",1],["Arcane Crystal",1]],"by":["laeth"],"asked":8,"col":"#8a6bd6","note":"Transmute, once a day"},
-    {"id":"i12784","name":"Arcanite Reaper","q":4,"prof":"Blacksmithing","mats":[["Arcanite Bar",15],["Enchanted Leather",10]],"by":["kemet"],"asked":4,"col":"#9b3ad6","note":"mats + 5g"},
-    {"id":"i12404","name":"Dense Sharpening Stone","q":1,"prof":"Blacksmithing","mats":[["Dense Stone",1]],"by":["kemet"],"asked":3,"col":"#8e8a7c"},
-    {"id":"i14342","name":"Mooncloth","q":2,"prof":"Tailoring","mats":[["Felcloth",2]],"by":["ana"],"asked":7,"col":"#9fb7d9","note":"every 4 days"},
-    {"id":"i14152","name":"Robe of the Archmage","q":4,"prof":"Tailoring","mats":[["Mooncloth",10],["Runecloth",12],["Ironweb Spider Silk",2],["Essence of Fire",10]],"by":["ana"],"asked":2,"col":"#a34cd1"},
-    {"id":"i14046","name":"Runecloth Bag","q":2,"prof":"Tailoring","mats":[["Runecloth",5],["Rugged Leather",2],["Rune Thread",1]],"by":["ana","buttons","fuggle"],"asked":6,"col":"#7d6a4e"},
-    {"id":"s20034","name":"Enchant Weapon - Crusader","q":1,"prof":"Enchanting","mats":[["Large Brilliant Shard",4],["Righteous Orb",2]],"by":["dalian"],"asked":12,"col":"#d9c46a","note":"tips welcome"},
-    {"id":"s20025","name":"Enchant Chest - Greater Stats","q":1,"prof":"Enchanting","mats":[["Large Brilliant Shard",4],["Illusion Dust",15],["Greater Eternal Essence",10]],"by":["dalian","ana"],"asked":8,"col":"#c9a6e8"},
-    {"id":"s20010","name":"Enchant Bracer - Superior Strength","q":1,"prof":"Enchanting","mats":[["Illusion Dust",6],["Essence of Earth",6]],"by":["dalian"],"asked":4,"col":"#c07a3c"},
-    {"id":"i15062","name":"Devilsaur Leggings","q":3,"prof":"Leatherworking","mats":[["Devilsaur Leather",14],["Rugged Leather",4],["Rune Thread",1]],"by":["demon"],"asked":5,"col":"#557a3b"},
-    {"id":"i18641","name":"Dense Dynamite","q":1,"prof":"Engineering","mats":[["Dense Blasting Powder",2],["Runecloth",3]],"by":["bo"],"asked":3,"col":"#b8452f"}
-  ],
-  "looking": [
-    {"who":"kemet","item":"Thorium Bar","got":12,"want":20,"otw":3,"note":"for an Arcanite Reaper"},
-    {"who":"kemet","item":"Star Ruby","got":2,"want":6,"otw":0,"note":""},
-    {"who":"thrak","item":"Runecloth","got":24,"want":80,"otw":16,"note":"Levelling Tailoring"},
-    {"who":"thrak","item":"Rugged Leather","got":0,"want":10,"otw":0,"note":""},
-    {"who":"ana","item":"Felcloth","got":6,"want":20,"otw":2,"note":"Mooncloth for the guild"}
-  ]
+ "guild": "The Revenant",
+ "realm": "Forever",
+ "serverTZ": "America/Chicago",
+ "serverTZLabel": "CST",
+ "updatedBy": "",
+ "sample": false,
+ "loading": true,
+ "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/{slug}",
+ "members": [],
+ "raids": [],
+ "recentRaids": [],
+ "events": [],
+ "pastEvents": [],
+ "kudos": [],
+ "crafters": [],
+ "recipes": [],
+ "looking": []
 }
 </script>
 <script>
@@ -217,7 +169,31 @@ footer a{color:var(--muted);text-decoration:underline}
   const CLASSNAME = { WARRIOR:'Warrior', PALADIN:'Paladin', HUNTER:'Hunter', ROGUE:'Rogue', PRIEST:'Priest', SHAMAN:'Shaman', MAGE:'Mage', WARLOCK:'Warlock', DRUID:'Druid' };
   const ROLE = { tank:'Tank', healer:'Healer', melee:'Melee', ranged:'Ranged' };
   const PROFCOL = { Alchemy:'#5aa83a', Blacksmithing:'#8e8a7c', Enchanting:'#a34cd1', Engineering:'#b8452f', Leatherworking:'#7d6a4e', Tailoring:'#9fb7d9', Mining:'#6f8c85', Herbalism:'#5c8f3a', Skinning:'#8a5a3a', 'First Aid':'#d23b3b' };
-  const M = Object.fromEntries(D.members.map(m => [m.key, m]));
+  // Real data (data/guild.json, published by the Guild Muster Companion) replaces the sample below.
+  // normalize() fills in anything a section might be missing, so a partial export never breaks a page.
+  const PROFCOL0 = { Alchemy:'#5aa83a', Blacksmithing:'#8e8a7c', Enchanting:'#a34cd1', Engineering:'#b8452f', Leatherworking:'#7d6a4e', Tailoring:'#9fb7d9', Mining:'#6f8c85', Herbalism:'#5c8f3a', Skinning:'#8a5a3a', 'First Aid':'#d23b3b', Cooking:'#c98b3a', Fishing:'#3a7bc9', Jewelcrafting:'#d94a8a' };
+  function normalize(d) {
+    const arr = k => { if (!Array.isArray(d[k])) d[k] = d[k] && typeof d[k] === 'object' ? Object.values(d[k]) : []; return d[k]; };
+    ['members', 'raids', 'recentRaids', 'events', 'pastEvents', 'kudos', 'kudosBoard', 'crafters', 'recipes', 'looking', 'fundraisers', 'lockboxes', 'market', 'polls'].forEach(arr);
+    d.members.forEach(m => { m.profs = Array.isArray(m.profs) ? m.profs : []; m.att = Array.isArray(m.att) ? m.att : []; m.locks = Array.isArray(m.locks) ? m.locks : []; m.seen = m.seen || ''; m.rank = m.rank || ''; m.level = m.level || ''; });
+    const keys = new Set(d.members.map(m => m.key));
+    d.raids.forEach(r => { r.signups = r.signups || {}; ['tank', 'healer', 'melee', 'ranged'].forEach(x => { r.signups[x] = Array.isArray(r.signups[x]) ? r.signups[x] : []; }); ['late', 'bench', 'absent', 'tentative'].forEach(x => { r[x] = Array.isArray(r[x]) ? r[x] : []; }); r.size = r.size || 0; r.kind = r.kind || 'PvE'; });
+    d.events.forEach(e => { e.prizes = Array.isArray(e.prizes) ? e.prizes : []; e.going = Array.isArray(e.going) ? e.going : []; e.kind = e.kind || 'Event'; e.host = e.host || '?'; });
+    d.pastEvents.forEach(e => { e.results = Array.isArray(e.results) ? e.results : []; e.host = e.host || '?'; });
+    d.recipes.forEach(r => { r.mats = Array.isArray(r.mats) ? r.mats : []; r.by = (Array.isArray(r.by) ? r.by : []).filter(k => keys.has(k)); r.col = r.col || PROFCOL0[r.prof] || '#777'; r.q = r.q || 1; r.asked = r.asked || 0; });
+    d.recipes = d.recipes.filter(r => r.by.length);
+    d.crafters = d.crafters.filter(c => keys.has(c.key)); d.crafters.forEach(c => { c.featured = (Array.isArray(c.featured) ? c.featured : []).map(f => [f[0], f[1], f[2] || 'q1', f[3] || '', f[4] || 0, f[5] || '', f[6]]); });
+    d.looking = d.looking.filter(n => keys.has(n.who));
+    // Lua writes an empty list as {}: make every inner list a real array
+    const A = v => Array.isArray(v) ? v : (v && typeof v === 'object' ? Object.values(v) : []);
+    d.lockboxes.forEach(b => { b.can = A(b.can); });
+    d.polls.forEach(p => { p.opts = A(p.opts); p.counts = A(p.counts); });
+    d.fundraisers.forEach(f => { f.tiers = A(f.tiers); if (f.donors) f.donors = A(f.donors); if (f.tickets) { const t = f.tickets; t.prizes = A(t.prizes); t.winners = A(t.winners); t.standings = A(t.standings); } });
+    d.recentRaids.forEach(r => { r.count = r.count || 0; });
+    return d;
+  }
+  normalize(D);
+  let M = Object.fromEntries(D.members.map(m => [m.key, m]));
   const app = document.getElementById('app');
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
   const fold = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -246,7 +222,8 @@ footer a{color:var(--muted);text-decoration:underline}
     const dd = Math.floor(s / 86400); s -= dd * 86400; const hh = Math.floor(s / 3600); s -= hh * 3600; const mm = Math.floor(s / 60);
     return { dd, hh, mm };
   }
-  const stamp = () => `<div class="stamp">Updated <b>${ago(D.updated)}</b> from ${esc(D.updatedBy)}'s Guild Muster${D.sample ? '<span class="sample">sample data</span>' : ''}</div>`;
+  // Dec 2026: no sample data any more. Until data/guild.json arrives the page says it's loading; without it, it says so.
+  const stamp = () => D.loading ? `<div class="stamp">Loading the guild's data...</div>` : !D.updated ? `<div class="stamp">No guild data published yet.</div>` : `<div class="stamp">Updated <b>${ago(D.updated)}</b> from ${esc(D.updatedBy)}'s Guild Muster</div>`;
   document.getElementById('foot').textContent = `Updated ${ago(D.updated)}.`;
 
   let raids = D.raids.map(r => ({ ...r, at: when(r.when) })).sort((a, b) => a.at - b.at);
@@ -269,7 +246,9 @@ footer a{color:var(--muted);text-decoration:underline}
     }
     return r;
   }
-  const events = D.events.map(e => ({ ...e, at: when(e.when) })).sort((a, b) => a.at - b.at);
+  let events = D.events.map(e => ({ ...e, at: when(e.when) })).sort((a, b) => a.at - b.at);
+  let gameRaids = raids, rhRaids = [];
+  const mergeRaids = () => { raids = [...gameRaids, ...rhRaids].sort((a, b) => a.at - b.at); };
   const count = r => Object.values(r.signups).reduce((n, l) => n + l.length, 0);
 
   // ---------------------------------------------------------------- Home
@@ -292,17 +271,20 @@ footer a{color:var(--muted);text-decoration:underline}
               <span class="sub">${x.type === 'raid' ? (count(x) + (x.size ? '/' + x.size : ' signed up')) : x.going.length + ' going'}</span></a>`).join('')}
         </div>
       </div>
+      ${(D.fundraisers || []).filter(f => f.open).slice(0, 1).map(f => { const nt = nextTarget(f); const top = nt ? nt[0] : 0; const next = nt && (f.total || 0) < nt[0] ? nt : null; return `<a class="panel" href="#/fundraisers" style="display:block;padding:14px;margin:0 0 16px">
+        <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap"><span class="pill o">Fundraiser</span><b style="font-family:Cinzel,serif;font-size:18px">${esc(f.title)}</b><span class="sub" style="margin-left:auto">${(f.total || 0).toLocaleString()}g raised${next ? ` · next: ${esc(next[1] || 'stretch goal')} at ${next[0].toLocaleString()}g` : ' · every goal met'}${f.tickets ? ` · 1 ticket per ${f.tickets.per}g` : ''}</span></div>
+        <div style="margin-top:8px">${top ? `<div class="prog" style="height:10px"><i style="width:${Math.min(100, (f.total || 0) / top * 100)}%"></i></div>` : ''}</div></a>`; }).join('')}
       <div class="stat"><div><b>${D.members.length}</b><span>characters</span></div><div><b style="color:var(--green)">${nOnline}</b><span>online at the last update</span></div>
         <div><b>${crafters}</b><span>crafters on the Worker board</span></div><div><b>${D.recipes.length}</b><span>recipes shared</span></div></div>
       <div class="cols3">
         <div class="panel"><div class="ph">Worker board<a class="r" href="#/crafting">Open &rarr;</a></div>
-          ${D.crafters.filter(c => c.featured.length).slice(0, 4).map(c => `<div class="row"><span class="dot" style="background:${online(M[c.key]) ? 'var(--green)' : '#444'}"></span>
+          ${D.crafters.some(c => c.featured.length) ? '' : `<div class="sec sub">${D.loading ? 'Loading...' : 'Nobody on the Worker board yet.'}</div>`}${D.crafters.filter(c => c.featured.length).slice(0, 4).map(c => `<div class="row"><span class="dot" style="background:${online(M[c.key]) ? 'var(--green)' : '#444'}"></span>
             <div class="grow"><div class="nm">${who(c.key)}</div><div class="sub ell">${c.featured.slice(0, 2).map(f => esc(f[0])).join(', ')}</div></div>${c.open ? '<span class="pill g">Taking orders</span>' : ''}</div>`).join('')}</div>
         <div class="panel"><div class="ph">Looking for<a class="r" href="#/crafting/looking">All &rarr;</a></div>
-          ${D.looking.slice(0, 4).map(n => `<div class="row"><div class="grow"><div class="nm ell">${esc(n.item)} <span class="sub">for ${who(n.who)}</span></div>
+          ${D.looking.length ? '' : `<div class="sec sub">${D.loading ? 'Loading...' : 'Nobody is collecting mats right now.'}</div>`}${D.looking.slice(0, 4).map(n => `<div class="row"><div class="grow"><div class="nm ell">${esc(n.item)} <span class="sub">for ${who(n.who)}</span></div>
             <div class="prog" style="margin-top:5px"><i style="width:${n.got / n.want * 100}%"></i><u style="left:${n.got / n.want * 100}%;width:${Math.min(100 - n.got / n.want * 100, n.otw / n.want * 100)}%"></u></div></div><span class="sub">${n.got}/${n.want}</span></div>`).join('')}</div>
         <div class="panel"><div class="ph">Latest kudos</div>
-          ${D.kudos.map(k => `<div class="row"><div class="grow"><div class="ell"><b>${esc(k[0])}</b> <span class="sub">to</span> <b>${esc(k[1])}</b></div><div class="sub ell"><span style="color:var(--gold)">${esc(k[2])}</span>${k[3] ? ' · "' + esc(k[3]) + '"' : ''}</div></div></div>`).join('')}</div>
+          ${D.kudos.length ? '' : `<div class="sec sub">${D.loading ? 'Loading...' : 'No kudos yet.'}</div>`}${D.kudos.map(k => `<div class="row"><div class="grow"><div class="ell"><b>${esc(k[0])}</b> <span class="sub">to</span> <b>${esc(k[1])}</b></div><div class="sub ell"><span style="color:var(--gold)">${esc(k[2])}</span>${k[3] ? ' · "' + esc(k[3]) + '"' : ''}</div></div></div>`).join('')}</div>
       </div>`;
   }
 
@@ -324,7 +306,7 @@ footer a{color:var(--muted);text-decoration:underline}
         <div><div class="panel"><div class="ph">Upcoming</div>${raids.map(r => `<a class="row ${r === sel ? 'sel' : ''}" href="#/raids/${r.id}">
             <span class="pill ${r.kind === 'PvP' ? 'r' : 'o'}">${esc(r.kind)}</span><div class="grow"><div class="nm ell">${esc(r.title)}</div><div class="sub ell">${fmt(r.at, D.serverTZ)} Server</div></div><span class="sub">${count(r)}${r.size ? '/' + r.size : ''}</span></a>`).join('')}</div>
           ${D.recentRaids.length ? `<div class="panel" style="margin-top:16px"><div class="ph">Recent</div>${D.recentRaids.map(r => `<div class="row"><div class="grow"><div class="nm">${esc(r.title)}</div><div class="sub">${fmt(when(r.when), D.serverTZ)} · ${r.count} went · ${esc(r.leader)}</div></div></div>`).join('')}</div>` : ''}
-          ${rhInfo && D.sample ? '' : `<div class="panel" style="margin-top:16px"><div class="ph">Lockouts<span class="r">who's saved</span></div><div class="sec">${['MC', 'Ony'].map(id => { const saved = D.members.filter(m => m.locks.includes(id)); const free = D.members.filter(m => m.level === 60 && !m.locks.includes(id)); return `<div style="margin-bottom:10px"><b>${id === 'MC' ? 'Molten Core' : 'Onyxia'}</b> <span class="sub">· ${saved.length} saved · ${free.length} level 60s free</span><div class="sub" style="margin-top:3px">Free: ${free.map(m => who(m.key)).join(', ') || 'nobody'}</div></div>`; }).join('')}</div></div>`}
+          ${rhInfo || !D.sample ? '' : `<div class="panel" style="margin-top:16px"><div class="ph">Lockouts<span class="r">who's saved</span></div><div class="sec">${['MC', 'Ony'].map(id => { const saved = D.members.filter(m => m.locks.includes(id)); const free = D.members.filter(m => m.level === 60 && !m.locks.includes(id)); return `<div style="margin-bottom:10px"><b>${id === 'MC' ? 'Molten Core' : 'Onyxia'}</b> <span class="sub">· ${saved.length} saved · ${free.length} level 60s free</span><div class="sub" style="margin-top:3px">Free: ${free.map(m => who(m.key)).join(', ') || 'nobody'}</div></div>`; }).join('')}</div></div>`}
         </div>
         ${sel ? `<div class="panel"><div class="sec" style="padding:16px 14px">
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${sel.kind === 'PvP' ? 'r' : 'o'}">${esc(sel.kind)} raid</span><span class="sub">${sel.size ? sel.size + '-player · ' : ''}led by ${esc(sel.leader)}${sel.channel ? ' · #' + esc(sel.channel) : ''}</span></div>
@@ -355,7 +337,7 @@ footer a{color:var(--muted);text-decoration:underline}
   // ---------------------------------------------------------------- Crafting
   const cstate = { q: '', prof: 'all', pick: null, qty: 1 };
   function craftNav(on) {
-    return `<div class="subnav">${[['board', 'Worker board'], ['find', 'Find a crafter'], ['looking', 'Looking for'], ['professions', 'Professions'], ['requested', 'Most requested']]
+    return `<div class="subnav">${[['board', 'Worker board'], ['find', 'Find a crafter'], ['looking', 'Looking for'], ['professions', 'Professions'], ['requested', 'Most requested'], ['lockboxes', 'Lockboxes'], ['market', 'Market']]
       .map(([k, l]) => `<a href="#/crafting${k === 'board' ? '' : '/' + k}" class="${on === k ? 'on' : ''}">${l}</a>`).join('')}</div>`;
   }
   function needRow(n) {
@@ -413,7 +395,7 @@ footer a{color:var(--muted);text-decoration:underline}
         ${l.sort((a, b) => b.r - a.r).map(x => `<div style="margin-top:9px"><div style="display:flex;justify-content:space-between;font-size:13px">${who(x.m.key)}<span class="sub">${x.r}/${x.mx}</span></div><div class="skill"><i style="width:${x.r / x.mx * 100}%"></i></div></div>`).join('')}</div>`).join('')}</div>`;
   }
   function pageRequested() {
-    const list = [...D.recipes].sort((a, b) => b.asked - a.asked).slice(0, 12), max = list[0].asked;
+    const list = [...D.recipes].sort((a, b) => b.asked - a.asked).slice(0, 12), max = Math.max(1, list.length ? list[0].asked : 1);
     app.innerHTML = `${stamp()}<div class="pagehead"><h1>Crafting</h1><p>Craft requests sent through Guild Muster in the last 30 days. Lots of asks and one crafter? A good one to pick up.</p></div>${craftNav('requested')}
       <div class="panel" style="margin:16px 0 40px">${list.map((r, i) => `<div class="row"><span class="sub" style="width:20px;text-align:right">${i + 1}</span>${icon(r.col, r.name)}<div class="grow"><div class="nm ell q${r.q}">${esc(r.name)}</div>
         <div class="prog" style="max-width:340px;margin-top:6px"><i style="width:${r.asked / max * 100}%;background:linear-gradient(90deg,#8a5d14,var(--gold))"></i></div></div>
@@ -457,27 +439,129 @@ footer a{color:var(--muted);text-decoration:underline}
     if (key) { const el = document.getElementById('m-' + key); if (el) el.scrollIntoView({ block: 'center' }); }
   }
 
+
+  // ---------------------------------------------------------------- Money and small helpers
+  const gold = c => { c = Math.max(0, Math.round(+c || 0)); const g = Math.floor(c / 10000), si = Math.floor(c % 10000 / 100), co = c % 100; return g ? `${g.toLocaleString()}g${si ? ' ' + si + 's' : ''}` : si ? `${si}s${co ? ' ' + co + 'c' : ''}` : co + 'c'; };
+  const nameOf = k => (M[k] ? M[k].name : k);
+  const bar = (pct, col) => `<div class="prog" style="height:10px"><i style="width:${Math.max(0, Math.min(100, pct))}%${col ? ';background:' + col : ''}"></i></div>`;
+  // the next target: the goal until it's met, then each stretch goal in turn
+  const nextTarget = f => { const list = [...(f.goal ? [[f.goal, 'Goal', (f.total || 0) >= f.goal]] : []), ...(f.tiers || []).filter(t => !f.goal || t[0] > f.goal)]; return list.find(t => (f.total || 0) < t[0]) || list[list.length - 1] || null; };
+  const noData = what => `<div class="panel empty" style="margin:16px 0 40px">${D.loading ? 'Loading...' : `No ${what} yet. It appears here once an officer's Guild Muster Companion publishes the guild's data.`}</div>`;
+
+  // ---------------------------------------------------------------- Fundraisers
+  function pageFundraisers() {
+    const list = (D.fundraisers || []).slice().sort((a, b) => (b.open - a.open) || (b.when - a.when));
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Fundraisers</h1><p>What the guild is raising gold for. Deposit gold in the guild vault in game and it counts.</p></div>
+      ${list.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(520px,100%),1fr))">${list.map(f => {
+        const nt = nextTarget(f);
+        const pct = nt ? (f.total || 0) / nt[0] * 100 : 0;
+        const tk = f.tickets;
+        const mode = tk ? ({ top: 'Prizes go to the top ticket holders.', draw: 'Prizes are drawn from every ticket at the end: more tickets, better odds.', mix: '1st goes to the top ticket holder; the rest are drawn at the end.' })[tk.mode] || '' : '';
+        return `<div class="card">
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${f.open ? 'g' : 'm'}">${f.open ? 'Running' : 'Ended'}</span><span class="pill o">${esc(f.label || 'Fundraiser')}</span>${f.ends ? `<span class="sub">ends ${fmt(when(f.ends), D.serverTZ)}</span>` : ''}</div>
+          <h2 style="font-family:Cinzel,serif;font-size:21px;margin:8px 0 2px">${esc(f.title)}</h2>
+          ${f.desc ? `<p class="note" style="margin:2px 0 8px">"${esc(f.desc)}"</p>` : ''}
+          <div style="display:flex;align-items:baseline;gap:8px;margin:6px 0"><b style="font-size:24px;color:var(--gold)">${(f.total || 0).toLocaleString()}g</b><span class="sub">${f.goal ? `of ${f.goal.toLocaleString()}g${f.pct != null ? ' · ' + f.pct + '%' : ''}` : ''}</span></div>
+          ${nt ? `${bar(pct)}<div class="sub" style="margin-top:4px">${(f.total || 0) >= nt[0] ? 'Every goal met!' : `Next: ${esc(nt[1] || 'stretch goal')} at ${nt[0].toLocaleString()}g · ${(nt[0] - (f.total || 0)).toLocaleString()}g to go`}</div>` : ''}
+          ${(f.tiers || []).length ? `<div class="sec" style="padding:10px 0 0;border:0">${f.tiers.filter(t => !f.goal || t[0] > f.goal).map(t => `<div style="display:flex;justify-content:space-between;font-size:13px;padding:2px 0"><span>${t[2] ? '<span style="color:var(--green)">&#10003;</span> ' : '<span class="sub">&#9675;</span> '}${esc(t[1] || 'Stretch goal')}</span><span class="sub">${t[0].toLocaleString()}g</span></div>`).join('')}</div>` : ''}
+          ${tk ? `<div class="sec" style="padding:12px 0 0;border:0"><h3>Tickets</h3><div class="sub">1 ticket for every ${tk.per}g given in total · ${tk.total} ticket${tk.total === 1 ? '' : 's'} so far</div>
+            ${(tk.prizes || []).length ? `<div style="margin-top:8px">${tk.prizes.map((p, i) => `<div style="font-size:13px;padding:2px 0"><span style="color:${['#ffd34d', '#d0d4d8', '#d08a4a'][i] || 'var(--muted)'}">${['1st', '2nd', '3rd'][i] || (i + 1) + 'th'}</span> ${esc(p)} <span class="sub">· ${tk.winners && tk.winners[i] ? esc(tk.winners[i]) : (tk.mode === 'top' ? 'nobody yet' : 'drawn at the end')}</span></div>`).join('')}<div class="sub" style="margin-top:4px">${tk.drawn ? 'The winners have been drawn.' : esc(mode)}</div></div>` : ''}
+            <table class="rtable" style="margin-top:10px"><thead><tr><th>#</th><th>Name</th><th style="text-align:right">Tickets</th><th style="text-align:right">Given</th></tr></thead><tbody>
+            ${(tk.standings || []).map((x, i) => `<tr><td class="sub">${i + 1}</td><td>${esc(x[0])}</td><td style="text-align:right"><b>${x[1]}</b></td><td style="text-align:right" class="sub">${(x[2] || 0).toLocaleString()}g</td></tr>`).join('') || '<tr><td colspan="4" class="sub">No tickets yet.</td></tr>'}</tbody></table></div>`
+          : (f.donors || []).length ? `<div class="sec" style="padding:12px 0 0;border:0"><h3>Donors</h3>${f.donors.map(d => `<div style="display:flex;justify-content:space-between;font-size:13px;padding:2px 0"><span>${esc(d[0])}</span><span class="sub">${(d[1] || 0).toLocaleString()}g</span></div>`).join('')}</div>` : ''}
+        </div>`; }).join('')}</div>` : noData('fundraisers')}`;
+  }
+
+  // ---------------------------------------------------------------- Lockboxes
+  const lstate = { q: '' };
+  function pageLockboxes() {
+    const draw = () => {
+      const q = fold(lstate.q.trim());
+      const list = (D.lockboxes || []).filter(b => !q || fold(b.name).includes(q)).sort((a, b) => a.req - b.req);
+      document.getElementById('lb').innerHTML = list.length ? list.map(b => { const can = (b.can || []).slice().sort((x, y) => !!online(M[y[0]]) - !!online(M[x[0]]) || y[1] - x[1]); return `<div class="row">
+        <div class="grow"><div class="nm"><a href="https://www.wowhead.com/classic/item=${b.id}" target="_blank" rel="noopener">${esc(b.name)}</a> <span class="sub">needs Lockpicking ${b.req}</span></div>
+        <div class="sub ell" style="margin-top:3px">${can.length ? can.map(([k, sk]) => `${who(k)} <span class="sub">${sk}</span>${online(M[k]) ? ' <span style="color:var(--green)">&#9679;</span>' : ''}`).join(' &nbsp;·&nbsp; ') : 'Nobody in the guild is high enough yet.'}</div></div>
+        <span class="pill ${can.length ? 'g' : 'm'}">${can.length} can open</span></div>`; }).join('') : `<div class="empty">${(D.lockboxes || []).length ? 'No lockbox matches.' : 'No lockboxes known yet.'}</div>`;
+      try { if (window.$WowheadPower) $WowheadPower.refreshLinks(); } catch (e) {}
+    };
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Crafting</h1><p>Got a lockbox? Find a guildmate who can open it, then whisper them in game.</p></div>${craftNav('lockboxes')}
+      <div style="display:flex;gap:8px;margin-top:14px"><input class="input" id="lq" style="flex:1" placeholder="Lockbox name, e.g. steel" value="${esc(lstate.q)}" autocomplete="off"></div>
+      <div class="panel" style="margin:16px 0 40px" id="lb"></div>`;
+    document.getElementById('lq').addEventListener('input', e => { lstate.q = e.target.value; draw(); });
+    draw();
+  }
+
+  // ---------------------------------------------------------------- Market
+  const mstate = { q: '' };
+  function pageMarket() {
+    const draw = () => {
+      const q = fold(mstate.q.trim());
+      const list = (D.market || []).filter(l => !q || fold(l.name).includes(q) || fold(nameOf(l.seller)).includes(q));
+      document.getElementById('mk').innerHTML = list.length ? `<table class="rtable"><thead><tr><th>Item</th><th style="text-align:right">Qty</th><th style="text-align:right">Price</th><th style="text-align:right" class="hide-sm">Each</th><th>Seller</th></tr></thead><tbody>${list.map(l => `<tr>
+        <td><a href="https://www.wowhead.com/classic/item=${l.id}" target="_blank" rel="noopener">${esc(l.name)}</a></td><td style="text-align:right">${l.qty}</td><td style="text-align:right">${gold(l.price)}</td>
+        <td style="text-align:right" class="sub hide-sm">${gold(l.price / Math.max(1, l.qty))}</td><td>${who(l.seller)}</td></tr>`).join('')}</tbody></table>` : `<div class="empty">${(D.market || []).length ? 'Nothing matches.' : 'Nobody in the guild has items on the Auction House right now.'}</div>`;
+      try { if (window.$WowheadPower) $WowheadPower.refreshLinks(); } catch (e) {}
+    };
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Crafting</h1><p>Guildmates' items on the Auction House. Buy from a guildie first.</p></div>${craftNav('market')}
+      <div style="display:flex;gap:8px;margin-top:14px"><input class="input" id="mq" style="flex:1" placeholder="Item or seller" value="${esc(mstate.q)}" autocomplete="off"></div>
+      <div class="panel tbl" style="margin:16px 0 40px" id="mk"></div>`;
+    document.getElementById('mq').addEventListener('input', e => { mstate.q = e.target.value; draw(); });
+    draw();
+  }
+
+  // ---------------------------------------------------------------- Community
+  function pageCommunity() {
+    const polls = D.polls || [], board = D.kudosBoard || [], c = D.contest;
+    const PH = { submit: 'Taking entries', vote: 'Voting', finals: 'Finals', done: 'Results', closed: 'Closed' };
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Community</h1><p>Kudos, polls and the tabard contest. Vote and give kudos in game.</p></div>
+      <div class="cols3">
+        <div class="panel"><div class="ph">Most kudos<span class="r">last 30 days</span></div>${board.length ? board.map((b, i) => `<div class="row"><span class="sub" style="width:18px">${i + 1}</span><div class="grow"><div class="nm">${esc(b[0])}</div>${b[2] ? `<div class="sub">mostly ${esc(b[2])}</div>` : ''}</div><b style="color:var(--gold)">${b[1]}</b></div>`).join('') : '<div class="empty">No kudos yet.</div>'}</div>
+        <div class="panel"><div class="ph">Latest kudos</div>${(D.kudos || []).length ? D.kudos.map(k => `<div class="row"><div class="grow"><div class="ell"><b>${esc(k[0])}</b> <span class="sub">to</span> <b>${esc(k[1])}</b></div><div class="sub ell"><span style="color:var(--gold)">${esc(k[2])}</span>${k[3] ? ' · "' + esc(k[3]) + '"' : ''}</div></div></div>`).join('') : '<div class="empty">No kudos yet.</div>'}</div>
+        <div class="panel"><div class="ph">Tabard contest</div>${c ? `<div class="sec"><div class="nm" style="font-size:16px">${esc(c.title)}</div><div style="margin:6px 0"><span class="pill o">${PH[c.phase] || esc(c.phase)}</span>${c.ends && c.phase !== 'done' ? ` <span class="sub">until ${fmt(when(c.ends), D.serverTZ)}</span>` : ''}</div>
+          <div class="sub">${c.entries} design${c.entries === 1 ? '' : 's'}${c.voters != null ? ` · ${c.voters} voted so far` : ''}</div>
+          ${c.winner ? `<div style="margin-top:8px">Winner: <b style="color:var(--gold)">${esc(c.winner.title || 'untitled')}</b>${c.winner.by ? ` <span class="sub">by ${esc(c.winner.by)}</span>` : ''}</div>` : `<div class="sub" style="margin-top:8px">${c.phase === 'submit' ? 'Design one in Tabard Studio (/tabard) and submit it in game.' : 'Vote in game: Members > Contest.'}</div>`}</div>` : '<div class="empty">No contest running.</div>'}</div>
+      </div>
+      <div class="panel" style="margin:0 0 40px"><div class="ph">Polls</div>${polls.length ? polls.map(p => { const tot = Math.max(1, p.total || 0); return `<div class="sec"><div style="display:flex;gap:8px;align-items:center"><span class="pill ${p.open ? 'g' : 'm'}">${p.open ? 'Open' : 'Closed'}</span><b>${esc(p.q)}</b><span class="sub" style="margin-left:auto">${p.total || 0} vote${p.total === 1 ? '' : 's'}${p.open && p.closes ? ' · closes ' + fmt(when(p.closes), D.serverTZ) : ''}</span></div>
+        ${(p.opts || []).map((o, i) => { const n = (p.counts || [])[i] || 0; return `<div style="margin-top:8px"><div style="display:flex;justify-content:space-between;font-size:13px"><span>${esc(o)}</span><span class="sub">${n}</span></div>${bar(n / tot * 100, 'linear-gradient(90deg,#8a5d14,var(--gold))')}</div>`; }).join('')}</div>`; }).join('') : '<div class="empty">No polls yet.</div>'}</div>`;
+  }
+
   function route() {
     const [page, arg] = location.hash.replace(/^#\/?/, '').split('/');
     const p = page || 'home';
     document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === p));
     if (p === 'raids') pageRaids(arg);
     else if (p === 'events') pageEvents();
-    else if (p === 'crafting') ({ find: pageFind, looking: pageLooking, professions: pageProfessions, requested: pageRequested }[arg] || pageBoard)();
+    else if (p === 'crafting') ({ find: pageFind, looking: pageLooking, professions: pageProfessions, requested: pageRequested, lockboxes: pageLockboxes, market: pageMarket }[arg] || pageBoard)();
+    else if (p === 'fundraisers') pageFundraisers();
+    else if (p === 'community') pageCommunity();
     else if (p === 'roster') pageRoster(arg);
     else pageHome();
     if (p !== 'roster' || !arg) scrollTo(0, 0);
   }
   addEventListener('hashchange', route);
   route();
-  // Live raids from Raid-Helper (data/raidhelper.json, refreshed by the GitHub Action). Falls back to the sample raids.
-  fetch('data/raidhelper.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(rh => {
-    if (!rh || !Array.isArray(rh.events) || !rh.events.length) return;
-    raids = rh.events.map(rhRaid).sort((a, b) => a.at - b.at);
-    rhInfo = rh;
-    D.recentRaids = [];
+  // The guild's own data (data/guild.json, published by the Guild Muster Companion) replaces the sample;
+  // then Raid-Helper's Discord raids (data/raidhelper.json, from the GitHub Action) join the in-game ones.
+  const getJSON = u => fetch(u, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  Promise.all([getJSON('data/guild.json'), getJSON('data/raidhelper.json')]).then(([g, rh]) => {
+    if (g && Array.isArray(g.members) && g.members.length) {
+      for (const k of Object.keys(D)) if (!['armoryUrl', 'serverTZ', 'serverTZLabel', 'realm'].includes(k)) delete D[k];
+      Object.assign(D, g, { sample: false, loading: false });
+      normalize(D);
+      M = Object.fromEntries(D.members.map(m => [m.key, m]));
+      gameRaids = D.raids.map(r => ({ ...r, at: when(r.when) }));
+      events = D.events.map(e => ({ ...e, at: when(e.when) })).sort((a, b) => a.at - b.at);
+      document.getElementById('foot').textContent = `Updated ${ago(D.updated)}.`;
+    }
+    D.loading = false;
+    if (rh && Array.isArray(rh.events) && rh.events.length) {
+      rhRaids = rh.events.map(rhRaid);
+      rhInfo = rh;
+      if (D.sample) { gameRaids = []; D.recentRaids = []; }
+    }
+    mergeRaids();
     route();
-  }).catch(() => {});
+  });
 })();
 </script>
 </body></html>
