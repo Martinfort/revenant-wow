@@ -276,8 +276,33 @@ footer a{color:var(--muted);text-decoration:underline}
     Arms: 'melee', Fury: 'melee', Combat: 'melee', Assassination: 'melee', Subtlety: 'melee', Retribution: 'melee', Enhancement: 'melee', Feral: 'melee' };
   const GROUPROLE = { Tank: 'tank', Tanks: 'tank', Healer: 'healer', Healers: 'healer', Melee: 'melee', Ranged: 'ranged' };
   const specLabel = sp => { const b = String(sp || '').replace(/\d+$/, ''); return /^beast ?mastery$/i.test(b) ? 'Beast Mastery' : b; };
+  // Dec 2026: when the post's title (or channel) names a time with a US zone ("SUN, 12/6, 1PM EST") and
+  // Raid-Helper's own time disagrees (picker left on the wrong time), the title wins. No zone, no change.
+  function titleStart(start, ...texts) {
+    const ZONE = { E: -5, C: -6, M: -7, P: -8 };
+    const dst = (y, m, d) => { if (m < 3 || m > 11) return false; if (m > 3 && m < 11) return true; const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(); const sun = 1 + (7 - first) % 7; return m === 3 ? d >= sun + 7 : d < sun; };
+    for (const t of texts) {
+      const up = String(t || '').toUpperCase();
+      const mt = up.match(/(\d{1,2}):?(\d{2})?\s*([AP])\.?M\.?\s*\(?([ECMP])[SD]?T\b/);
+      if (!mt) continue;
+      let h = +mt[1]; const mi = +(mt[2] || 0);
+      if (h < 1 || h > 12 || mi > 59) return null;
+      if (mt[3] === 'P' && h < 12) h += 12; else if (mt[3] === 'A' && h === 12) h = 0;
+      const base = ZONE[mt[4]];
+      const ld = new Date((start + base * 3600) * 1000);
+      let y = ld.getUTCFullYear(), m = ld.getUTCMonth() + 1, d = ld.getUTCDate();
+      const md = up.match(/(\d{1,2})\/(\d{1,2})/);
+      if (md && +md[1] >= 1 && +md[1] <= 12 && +md[2] >= 1 && +md[2] <= 31) { if (+md[1] === 1 && m === 12) y++; else if (+md[1] === 12 && m === 1) y--; m = +md[1]; d = +md[2]; }
+      const off = base + (dst(y, m, d) ? 1 : 0);
+      const want = Date.UTC(y, m - 1, d, h, mi) / 1000 - off * 3600;
+      const diff = Math.abs(want - start);
+      return diff >= 900 && diff <= 3 * 86400 ? want : null;
+    }
+    return null;
+  }
   function rhRaid(e) {
-    const r = { id: 'rh' + e.id, title: e.title || 'Raid', at: new Date((e.startTime || 0) * 1000), size: 0, leader: e.leaderName || '?', channel: e.channelName || '',
+    const fixedAt = titleStart(e.startTime || 0, e.title, e.channelName);
+    const r = { id: 'rh' + e.id, title: e.title || 'Raid', at: new Date((fixedAt || e.startTime || 0) * 1000), rhAt: fixedAt ? new Date(e.startTime * 1000) : null, size: 0, leader: e.leaderName || '?', channel: e.channelName || '',
       kind: /warsong|arathi|alterac|premade|pvp|battleground/i.test(e.title || '') ? 'PvP' : 'PvE', note: e.description || '', rh: true,
       signups: { tank: [], healer: [], melee: [], ranged: [] }, late: [], bench: [], absent: [], tentative: [] };
     for (const su of (e.signUps || []).slice().sort((a, b) => (a.position || 0) - (b.position || 0))) {
@@ -401,7 +426,7 @@ footer a{color:var(--muted);text-decoration:underline}
         </div>
         ${sel ? `<div class="panel"><div class="sec" style="padding:16px 14px">
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${sel.kind === 'PvP' ? 'r' : 'o'}">${esc(sel.kind)} raid</span>${srcTag(sel)}<span class="sub">${sel.size ? sel.size + '-player · ' : ''}led by ${esc(sel.leader)}${sel.channel ? ' · #' + esc(sel.channel) : ''}</span><span class="sub" style="margin-left:auto"><b style="color:var(--gold)">${count(sel)}</b>${sel.size ? ' of ' + sel.size : ''} signed up</span></div>
-            <h2 style="font-family:Cinzel,serif;font-size:24px;margin:8px 0 4px">${esc(sel.title)}</h2><div>${both(sel.at)}</div>
+            <h2 style="font-family:Cinzel,serif;font-size:24px;margin:8px 0 4px">${esc(sel.title)}</h2><div>${both(sel.at)}</div>${sel.rhAt ? `<div class="sub" style="color:#ff8f1f">Time from the post's title. Raid-Helper's time said ${fmt(sel.rhAt)}.</div>` : ''}
             ${sel.late.length || (sel.tentative || []).length || sel.absent.length ? `<div class="sub" style="margin-top:6px">${[sel.late.length ? sel.late.length + ' late' : '', (sel.tentative || []).length ? sel.tentative.length + ' tentative' : '', sel.absent.length ? sel.absent.length + " can't make it" : ''].filter(Boolean).join(' · ')}</div>` : ''}
             ${sel.note ? `<p class="note" style="margin:10px 0 0">"${esc(sel.note)}"</p>` : ''}</div>
           <div class="sec">${needCards(sel)}<h3>Everyone signed up</h3><div class="roles">${['tank', 'healer', 'melee', 'ranged'].map(x => roleCol(sel, x)).join('')}</div>
