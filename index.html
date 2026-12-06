@@ -133,6 +133,25 @@ select.input{padding:9px 10px}
 .need span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
 .evbox .row{align-items:flex-start}
 @media (max-width:900px){.wk{grid-template-columns:repeat(4,minmax(0,1fr))}.wk .ctl{grid-column:1/-1}.need{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* join and guide (Dec 2026) */
+.join2{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.cols2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.steps{margin:0;padding-left:20px}.steps li{margin:6px 0;line-height:1.5}
+.sch{display:flex;gap:12px;padding:10px 14px;border-top:1px solid #15181d}.sch:first-child{border-top:0}
+.sd{width:44px;text-align:center;font-size:11px;text-transform:uppercase;color:var(--gold2);letter-spacing:.6px}.sd b{display:block;font-size:20px;color:var(--text);letter-spacing:0}
+.sr{display:flex;align-items:center;gap:8px;padding:3px 0;color:var(--text);font-size:13px;min-width:0}.sr:hover{color:var(--gold)}
+.st{width:72px;color:var(--muted);font-variant-numeric:tabular-nums}
+.guide{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px;margin:16px 0 40px}
+.toc{position:sticky;top:76px;align-self:start;display:flex;flex-direction:column;gap:2px}
+.toc a{display:flex;gap:8px;align-items:center;padding:7px 10px;border-radius:8px;color:var(--muted);font-size:13px}.toc a:hover,.toc a.on{background:var(--panel);color:var(--gold)}
+.toc span,.ln{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);font-size:11px;color:var(--gold2);flex:none}
+.ln{margin-right:8px}
+.lesson{margin-bottom:16px;scroll-margin-top:80px}
+.lesson code,.tip code{background:#1a1d22;border:1px solid #2b2f36;border-radius:5px;padding:0 5px;font-size:12px;color:var(--gold)}
+.tip{background:#120e07;color:#d8cfb8;font-size:13px}
+.hdisc{margin-left:10px;font-size:12px;padding:5px 10px}
+.happening{color:var(--green);font-weight:600;letter-spacing:.5px;margin:12px 0 8px}
+@media (max-width:900px){.join2,.guide,.cols2{grid-template-columns:minmax(0,1fr)}.toc{position:static;flex-direction:row;flex-wrap:wrap}.toc a{padding:4px 8px}}
 /* worker board */
 .wcard h3{font-size:15px}
 .rec{display:flex;align-items:center;gap:7px;padding:3px 0;font-size:13px}
@@ -166,6 +185,8 @@ footer a{color:var(--muted);text-decoration:underline}
     <a href="#/crafting" data-p="crafting">Crafting</a>
     <a href="#/community" data-p="community">Community</a>
     <a href="#/roster" data-p="roster">Roster</a>
+    <a href="#/join" data-p="join">Join us</a>
+    <a href="#/guide" data-p="guide">Guide</a>
   </nav>
 </div></header>
 <main class="wrap" id="app"></main>
@@ -322,7 +343,9 @@ footer a{color:var(--muted);text-decoration:underline}
 
   // ---------------------------------------------------------------- Home
   function pageHome() {
-    const next = [...raids.map(r => ({ ...r, type: 'raid' })), ...events.map(e => ({ ...e, type: 'event' }))].sort((a, b) => a.at - b.at)[0];
+    const live = x => x.at >= new Date(NOW - 2 * 3600e3);
+    const upcoming = [...raids.map(r => ({ ...r, type: 'raid' })), ...events.map(e => ({ ...e, type: 'event' }))].filter(live).sort((a, b) => a.at - b.at);
+    const next = upcoming[0];
     const u = next ? until(next.at) : null;
     const nOnline = D.members.filter(online).length;
     const crafters = D.crafters.filter(c => c.featured.length).length;
@@ -330,11 +353,11 @@ footer a{color:var(--muted);text-decoration:underline}
       <div class="hero">
         <div class="next">${next ? `<div class="k">Next up · ${next.type === 'raid' ? esc(next.kind) + ' raid' : esc(next.kind)}</div>${next.type === 'raid' ? `<div style="margin-top:6px">${srcTag(next)}</div>` : ''}
           <h2>${esc(next.title)}</h2><div>${both(next.at)}</div>
-          <div class="count"><div><b>${u.dd}</b><span>days</span></div><div><b>${u.hh}</b><span>hours</span></div><div><b>${u.mm}</b><span>min</span></div></div>
+          ${next.at <= new Date(NOW) ? '<div class="happening">HAPPENING NOW</div>' : `<div class="count"><div><b>${u.dd}</b><span>days</span></div><div><b>${u.hh}</b><span>hours</span></div><div><b>${u.mm}</b><span>min</span></div></div>`}
           <div class="sub">${next.type === 'raid' ? `${count(next)}${next.size ? ' / ' + next.size : ''} signed up · led by ${esc(next.leader)}` : `${next.going.length} going · hosted by ${esc(next.host)}`}</div>
           <div style="margin-top:12px"><a class="btn gold" href="#/${next.type === 'raid' ? 'raids/' + next.id : 'events'}">See the ${next.type}</a></div>` : '<div class="empty">Nothing planned yet.</div>'}</div>
         <div class="panel"><div class="ph">Coming up<a class="r" href="#/raids">All raids &rarr;</a></div>
-          ${[...raids.map(r => ({ ...r, type: 'raid' })), ...events.map(e => ({ ...e, type: 'event' }))].sort((a, b) => a.at - b.at).slice(0, 5).map(x => `
+          ${upcoming.slice(0, 5).map(x => `
             <a class="row" href="#/${x.type === 'raid' ? 'raids/' + x.id : 'events'}"><span class="pill ${x.type === 'raid' ? (x.kind === 'PvP' ? 'r' : 'o') : 'b'}">${x.type === 'raid' ? esc(x.kind) : 'Event'}</span>
               <div class="grow"><div class="nm ell">${esc(x.title)}</div><div class="sub ell">${x.type === 'raid' ? srcTag(x) : ''}${fmt(x.at, D.serverTZ)} Server · ${fmt(x.at)} Local</div></div>
               <span class="sub">${x.type === 'raid' ? (count(x) + (x.size ? '/' + x.size : ' signed up')) : x.going.length + ' going'}</span></a>`).join('')}
@@ -343,6 +366,7 @@ footer a{color:var(--muted);text-decoration:underline}
       ${(D.fundraisers || []).filter(f => f.open).slice(0, 1).map(f => { const nt = nextTarget(f); const top = nt ? nt[0] : 0; const next = nt && (f.total || 0) < nt[0] ? nt : null; return `<a class="panel" href="#/fundraisers" style="display:block;padding:14px;margin:0 0 16px">
         <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap"><span class="pill o">Fundraiser</span><b style="font-family:Cinzel,serif;font-size:18px">${esc(f.title)}</b><span class="sub" style="margin-left:auto">${(f.total || 0).toLocaleString()}g raised${next ? ` · next: ${esc(next[1] || 'stretch goal')} at ${next[0].toLocaleString()}g` : ' · every goal met'}${f.tickets ? ` · 1 ticket per ${f.tickets.per}g` : ''}</span></div>
         <div style="margin-top:8px">${top ? `<div class="prog" style="height:10px"><i style="width:${Math.min(100, (f.total || 0) / top * 100)}%"></i></div>` : ''}</div></a>`; }).join('')}
+      <div class="cols cols2" style="margin-bottom:16px">${joinCard()}<div class="panel"><div class="ph">This week's raids<a class="r" href="#/raids">All raids &rarr;</a></div>${scheduleHtml(5)}</div></div>
       <div class="stat"><div><b>${D.members.length}</b><span>characters</span></div><div><b style="color:var(--green)">${nOnline}</b><span>online at the last update</span></div>
         <div><b>${crafters}</b><span>crafters on the Worker board</span></div><div><b>${D.recipes.length}</b><span>recipes shared</span></div></div>
       <div class="cols3">
@@ -478,22 +502,24 @@ footer a{color:var(--muted);text-decoration:underline}
   function pageFind() {
     const q = fold(cstate.q.trim());
     const list = D.recipes.filter(r => (cstate.prof === 'all' || r.prof === cstate.prof) && (!q || fold(r.name).includes(q) || r.mats.some(m => fold(m[0]).includes(q)) || r.by.some(k => fold(M[k].name).includes(q))))
-      .sort((a, b) => b.asked - a.asked || a.name.localeCompare(b.name));
+      .sort((a, b) => b.asked - a.asked || b.by.length - a.by.length || a.name.localeCompare(b.name));
+    const shown = list.slice(0, cstate.show || 60);
     if (!cstate.pick || !list.find(r => r.id === cstate.pick)) cstate.pick = list[0] ? list[0].id : null;
     const r = D.recipes.find(x => x.id === cstate.pick);
     const profs = ['all', ...new Set(D.recipes.map(x => x.prof))];
     app.innerHTML = `${stamp()}<div class="pagehead"><h1>Crafting</h1><p>What do you need made?</p></div>${craftNav('find')}
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><input class="input" id="q" style="flex:1;min-width:220px" placeholder="flask, arcanite, crusader, a crafter's name..." value="${esc(cstate.q)}" autocomplete="off">
         <select class="input" id="pf">${profs.map(p => `<option value="${esc(p)}" ${p === cstate.prof ? 'selected' : ''}>${p === 'all' ? 'All professions' : esc(p)}</option>`).join('')}</select></div>
-      <div class="cols"><div class="panel"><div class="ph">Recipes<span class="r">${list.length} · most requested first</span></div>
-        ${list.length ? list.map(x => `<div class="row click ${x.id === cstate.pick ? 'sel' : ''}" data-id="${x.id}">${icon(x.col, x.name)}<div class="grow"><div class="nm ell q${x.q}">${esc(x.name)}</div><div class="sub ell">${esc(x.prof)} · ${x.by.map(k => M[k].name).join(', ')}</div></div>${x.by.some(k => online(M[k])) ? '<span class="pill g hide-sm">crafter online</span>' : ''}${x.asked >= 8 ? `<span class="pill o">Popular · ${x.asked}</span>` : ''}</div>`).join('') : '<div class="empty">Nobody in the guild has shared that recipe yet.</div>'}</div>
+      <div class="cols"><div class="panel"><div class="ph">Recipes<span class="r">${list.length} · most requested, then most crafters</span></div>
+        ${list.length ? shown.map(x => `<div class="row click ${x.id === cstate.pick ? 'sel' : ''}" data-id="${x.id}">${icon(x.col, x.name)}<div class="grow"><div class="nm ell q${x.q}">${esc(x.name)}</div><div class="sub ell">${esc(x.prof)} · ${x.by.map(k => M[k].name).join(', ')}</div></div>${x.by.some(k => online(M[k])) ? '<span class="pill g hide-sm">crafter online</span>' : ''}${x.asked >= 8 ? `<span class="pill o">Popular · ${x.asked}</span>` : ''}</div>`).join('') + (list.length > shown.length ? `<div class="sec" style="text-align:center"><button class="btn" id="more">Show more (${list.length - shown.length} left)</button></div>` : '') : '<div class="empty">Nobody in the guild has shared that recipe yet.</div>'}</div>
       ${r ? `<div class="panel" style="position:sticky;top:76px"><div class="sec" style="display:flex;gap:12px">${icon(r.col, r.name)}<div class="grow"><h2 style="font-size:17px"><a class="q${r.q}" href="${wh(r.id)}" target="_blank" rel="noopener">${esc(r.name)}</a></h2><div class="sub">${esc(r.prof)} · asked ${r.asked} times this month</div>${r.note ? `<div class="note">"${esc(r.note)}"</div>` : ''}</div></div>
         <div class="sec"><h3>Who can make it</h3>${[...r.by].sort((a, b) => !!online(M[b]) - !!online(M[a])).map(k => { const m = M[k]; const c = D.crafters.find(x => x.key === k); const s = m.profs.find(p => p[0] === r.prof); return `<div style="display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed #1c2026"><span class="dot" style="background:${online(m) ? 'var(--green)' : '#444'}"></span><div class="grow"><div class="nm">${who(k)}</div><div class="sub">${esc(r.prof)} ${s ? s[1] : ''} · ${online(m) ? '<span style="color:var(--green)">online</span>' : 'seen ' + esc(m.seen)}</div></div>${c && c.open ? '<span class="pill g">Taking orders</span>' : ''}</div>`; }).join('')}</div>
         <div class="sec"><h3>Materials</h3><div style="display:flex;align-items:center;gap:8px;margin-bottom:8px" class="sub">How many? <button class="btn" data-q="-1" style="padding:2px 9px">-</button><b style="color:var(--text);min-width:20px;text-align:center">${cstate.qty}</b><button class="btn" data-q="1" style="padding:2px 9px">+</button></div>
           ${r.mats.map(m => `<div style="display:flex;align-items:center;gap:8px;padding:3px 0">${icon('#55504a', m[0], 'sm')}<span>${esc(m[0])}</span><span style="margin-left:auto;font-variant-numeric:tabular-nums">${m[1] * cstate.qty}</span></div>`).join('')}</div></div>` : '<div></div>'}</div>`;
     const qi = document.getElementById('q');
-    qi.addEventListener('input', () => { cstate.q = qi.value; const p = qi.selectionStart; pageFind(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(p, p); });
-    document.getElementById('pf').onchange = e => { cstate.prof = e.target.value; pageFind(); };
+    const mb = document.getElementById('more'); if (mb) mb.onclick = () => { cstate.show = (cstate.show || 60) + 120; pageFind(); };
+    qi.addEventListener('input', () => { cstate.q = qi.value; cstate.show = 60; const p = qi.selectionStart; pageFind(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(p, p); });
+    document.getElementById('pf').onchange = e => { cstate.prof = e.target.value; cstate.show = 60; pageFind(); };
     app.querySelectorAll('.row[data-id]').forEach(el => el.onclick = () => { cstate.pick = el.dataset.id; cstate.qty = 1; pageFind(); });
     app.querySelectorAll('[data-q]').forEach(el => el.onclick = () => { cstate.qty = Math.max(1, Math.min(99, cstate.qty + +el.dataset.q)); pageFind(); });
     try { if (window.$WowheadPower) $WowheadPower.refreshLinks(); } catch (e) {}
@@ -531,7 +557,13 @@ footer a{color:var(--muted);text-decoration:underline}
         const alts = altsOf(m.key);
         if (match(m) || alts.some(match)) { rows.push([m, false]); alts.forEach(a => rows.push([a, true])); }
       });
-      document.getElementById('rt').innerHTML = rows.map(([m, isAlt]) => { const url = armory(m); return `<tr class="${isAlt ? 'alt' : ''}" id="m-${m.key}" ${m.key === key ? 'style="outline:1px solid var(--hi)"' : ''}>
+      const lim = rstate.show || 80;
+      let cut = rows.length;
+      if (rows.length > lim) { cut = lim; while (cut < rows.length && rows[cut][1]) cut++; }   // never split a main from its alts
+      const more = rows.length - cut;
+      document.getElementById('rmore').innerHTML = more > 0 ? `<button class="btn" id="rmb">Show more (${more} left)</button>` : '';
+      const rb = document.getElementById('rmb'); if (rb) rb.onclick = () => { rstate.show = lim + 160; draw(); };
+      document.getElementById('rt').innerHTML = rows.slice(0, cut).map(([m, isAlt]) => { const url = armory(m); return `<tr class="${isAlt ? 'alt' : ''}" id="m-${m.key}" ${m.key === key ? 'style="outline:1px solid var(--hi)"' : ''}>
         <td><div style="display:flex;align-items:center;gap:8px"><span class="dot" style="background:${online(m) ? 'var(--green)' : '#444'}"></span>
           ${url ? `<a href="${url}" target="_blank" rel="noopener" style="color:${CLASS[m.class]};font-weight:600">${esc(m.name)}</a>` : `<span style="color:${CLASS[m.class]};font-weight:600">${esc(m.name)}</span>`}
           ${isAlt ? '<span class="sub">alt</span>' : m.main ? '<span class="pill o">Main</span>' : ''}</div>
@@ -547,14 +579,148 @@ footer a{color:var(--muted);text-decoration:underline}
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><input class="input" id="rq" style="flex:1;min-width:200px" placeholder="Name, rank or profession" value="${esc(rstate.q)}">
         <select class="input" id="rc"><option value="all">All classes</option>${Object.entries(CLASSNAME).map(([k, v]) => `<option value="${k}" ${rstate.cls === k ? 'selected' : ''}>${v}</option>`).join('')}</select>
         <select class="input" id="rr"><option value="all">All roles</option>${Object.entries(ROLE).map(([k, v]) => `<option value="${k}" ${rstate.role === k ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
-      <div class="panel tbl" style="margin:16px 0 40px"><table class="rtable"><thead><tr><th>Character</th><th class="hide-sm">Role</th><th class="hide-sm">Raid ready</th><th>Professions</th><th class="hide-sm">Lockouts</th><th></th></tr></thead><tbody id="rt"></tbody></table></div>`;
-    document.getElementById('rq').addEventListener('input', e => { rstate.q = e.target.value; draw(); });
-    document.getElementById('rc').onchange = e => { rstate.cls = e.target.value; draw(); };
-    document.getElementById('rr').onchange = e => { rstate.role = e.target.value; draw(); };
+      <div class="panel tbl" style="margin:16px 0 40px"><table class="rtable"><thead><tr><th>Character</th><th class="hide-sm">Role</th><th class="hide-sm">Raid ready</th><th>Professions</th><th class="hide-sm">Lockouts</th><th></th></tr></thead><tbody id="rt"></tbody></table><div id="rmore" class="sec" style="text-align:center"></div></div>`;
+    document.getElementById('rq').addEventListener('input', e => { rstate.q = e.target.value; rstate.show = 80; draw(); });
+    document.getElementById('rc').onchange = e => { rstate.cls = e.target.value; rstate.show = 80; draw(); };
+    document.getElementById('rr').onchange = e => { rstate.role = e.target.value; rstate.show = 80; draw(); };
+    if (key) { const all = D.members.filter(m => !m.alt).length; rstate.show = Math.max(rstate.show || 80, all + 50); }
     draw();
     if (key) { const el = document.getElementById('m-' + key); if (el) el.scrollIntoView({ block: 'center' }); }
   }
 
+
+  // ---------------------------------------------------------------- Join us (Dec 2026)
+  // From Guild Muster's export (info): the Discord link (Admin), recruiting (Guild manager's
+  // recruitment board), ranks and leaders (rank tiers and the public RL / EV tags).
+  const CURSEFORGE = 'https://www.curseforge.com/wow/addons/guild-muster';
+  const INFO = () => D.info || {};
+  const discordUrl = () => { const u = String(INFO().discord || '').trim(); return /^https?:\/\//i.test(u) ? u : (u && /^(discord\.gg|discord\.com)\//i.test(u) ? 'https://' + u : ''); };
+  const NEEDROLE = { tank: 'Tanks', healer: 'Healers', melee: 'Melee', ranged: 'Ranged' };
+  const recruiting = () => ['tank', 'healer', 'melee', 'ranged'].filter(k => String(INFO().needs || '').includes(k));
+  // until Guild Muster 0.33.12 publishes its leaders, go by rank names
+  const leadersOf = () => {
+    const l = INFO().leaders; const list = Array.isArray(l) ? l : (l && typeof l === 'object' ? Object.values(l) : []);
+    if (list.length) return list;
+    const lvl = r => /guild ?master/i.test(r) ? 4 : /council/i.test(r) ? 3 : /officer/i.test(r) ? 2 : 0;
+    return D.members.filter(m => lvl(m.rank)).map(m => ({ key: m.key, name: m.name, class: m.class, rank: m.rank, tier: m.rank, lvl: lvl(m.rank) })).sort((a, b) => b.lvl - a.lvl || a.name.localeCompare(b.name));
+  };
+  const ranksOf = () => { const l = INFO().ranks; return Array.isArray(l) ? l : (l && typeof l === 'object' ? Object.values(l) : []); };
+  // the next 7 days of raids, by day (your time)
+  function weekRaids() {
+    const from = new Date(NOW - 2 * 3600e3), to = new Date(NOW + 7 * 86400e3);
+    const by = {};
+    raids.filter(r => r.at >= from && r.at < to).forEach(r => { const k = r.at.toDateString(); (by[k] = by[k] || { d: r.at, l: [] }).l.push(r); });
+    return Object.values(by).sort((a, b) => a.d - b.d);
+  }
+  function scheduleHtml(limit) {
+    const days = weekRaids();
+    if (!days.length) return '<div class="sec sub">No raids posted for the next 7 days yet.</div>';
+    return days.slice(0, limit || 99).map(g => `<div class="sch"><div class="sd">${g.d.toLocaleDateString(undefined, { weekday: 'short' })}<b>${g.d.getDate()}</b></div><div class="grow">${g.l.map(r => `<a class="sr" href="#/raids/${r.id}"><span class="st">${g.d && r.at.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}</span><span class="ell" style="flex:1">${esc(r.title)}</span>${srcTag(r)}<span class="sub">${count(r)}${r.size ? '/' + r.size : ''}</span></a>`).join('')}</div></div>`).join('');
+  }
+  function joinCard() {
+    const rec = recruiting(), du = discordUrl(), pitch = INFO().pitch || '';
+    return `<div class="panel join"><div class="ph">Join ${esc(D.guild || 'the guild')}<a class="r" href="#/join">About us &rarr;</a></div><div class="sec">
+      ${pitch ? `<p style="margin:0 0 10px">${esc(pitch)}</p>` : `<p class="sub" style="margin:0 0 10px">A Horde guild on WoW Forever, run with Guild Muster.</p>`}
+      ${rec.length ? `<div class="sub" style="margin-bottom:6px">Recruiting</div><div>${rec.map(k => `<span class="pill o" style="margin:0 4px 4px 0">${NEEDROLE[k]}</span>`).join('')}${INFO().classes ? `<div class="sub" style="margin-top:4px">${esc(INFO().classes)}</div>` : ''}</div>` : ''}
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">${du ? `<a class="btn gold" href="${esc(du)}" target="_blank" rel="noopener">Join our Discord</a>` : ''}<a class="btn" href="#/guide">New here? Start with the guide</a></div></div></div>`;
+  }
+  function pageJoin() {
+    const rec = recruiting(), du = discordUrl(), L = leadersOf().filter(x => !(M[x.key] && M[x.key].alt));
+    const tiers = {}; L.forEach(x => { const t = x.lvl >= 2 ? (x.tier || 'Officer') : 'Raid leaders and event hosts'; (tiers[t] = tiers[t] || []).push(x); });
+    const order = Object.keys(tiers).sort((a, b) => Math.max(...tiers[b].map(x => x.lvl)) - Math.max(...tiers[a].map(x => x.lvl)));
+    const n60 = D.members.filter(m => m.level === 60 && !m.alt).length, nAddon = D.members.filter(m => m.addon).length;
+    const cls = {}; D.members.filter(m => !m.alt).forEach(m => { cls[m.class] = (cls[m.class] || 0) + 1; });
+    const clsMax = Math.max(1, ...Object.values(cls));
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>About ${esc(D.guild || 'the guild')}</h1><p>${esc(INFO().pitch || 'A Horde guild on WoW Forever.')}</p></div>
+      <div class="cols join2">
+        <div>
+          <div class="panel"><div class="ph">How to join</div><div class="sec"><ol class="steps">
+            ${du ? `<li><b>Join our Discord.</b> Say hi and tell us what you play. <a href="${esc(du)}" target="_blank" rel="noopener">Open the invite &#8599;</a></li>` : '<li><b>Whisper an officer in game</b> (listed on this page).</li>'}
+            <li><b>Ask for a guild invite</b> in game from any officer${L.length ? ` (${L.slice(0, 3).map(x => esc(x.name)).join(', ')} and others below)` : ''}.</li>
+            <li><b>Install Guild Muster</b> from <a href="${CURSEFORGE}" target="_blank" rel="noopener">CurseForge &#8599;</a> to see raids, sign up and find crafters.</li>
+            <li><b>Read the <a href="#/guide">guide</a></b>: five minutes and you'll know your way around.</li></ol></div></div>
+          <div class="panel" style="margin-top:16px"><div class="ph">Recruiting</div><div class="sec">${rec.length ? `${rec.map(k => `<span class="pill o" style="margin:0 6px 6px 0;font-size:13px;padding:3px 10px">${NEEDROLE[k]}</span>`).join('')}${INFO().classes ? `<div style="margin-top:6px">${esc(INFO().classes)}</div>` : ''}` : '<span class="sub">Every role is welcome. Ask an officer what the raids need right now.</span>'}</div></div>
+          <div class="panel" style="margin-top:16px"><div class="ph">This week's raids<a class="r" href="#/raids">All raids &rarr;</a></div>${scheduleHtml()}</div>
+          <div class="panel" style="margin-top:16px"><div class="ph">The guild in numbers</div><div class="sec">
+            <div class="stat" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>${D.members.length}</b><span>characters</span></div><div><b>${n60}</b><span>level 60 mains</span></div><div><b>${nAddon}</b><span>use Guild Muster</span></div></div>
+            <div style="margin-top:14px">${Object.entries(cls).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<div style="display:flex;align-items:center;gap:8px;font-size:13px;margin:4px 0"><span style="width:70px;color:${CLASS[c] || '#bbb'}">${esc(CLASSNAME[c] || c)}</span><div class="prog" style="flex:1;height:8px"><i style="width:${n / clsMax * 100}%;background:${CLASS[c] || '#888'}"></i></div><span class="sub" style="width:30px;text-align:right">${n}</span></div>`).join('')}</div></div></div>
+        </div>
+        <div>
+          <div class="panel"><div class="ph">Leadership</div>${order.length ? order.map(t => `<div class="sec"><h3>${esc(t)}</h3>${tiers[t].map(x => `<div class="who" style="padding:4px 0">${who(x.key)}<span class="sub">${esc(x.rank || '')}</span>${x.rl ? '<span class="pill b">Raid leader</span>' : ''}${x.ev ? '<span class="pill g">Event host</span>' : ''}</div>`).join('')}</div>`).join('') : '<div class="sec sub">Appears once Guild Muster publishes the guild\'s data.</div>'}</div>
+          ${ranksOf().length ? `<div class="panel" style="margin-top:16px"><div class="ph">Ranks</div><div class="sec">${ranksOf().map(r => `<div style="display:flex;justify-content:space-between;font-size:13px;padding:3px 0"><span>${esc(r.name)}</span><span class="sub">${esc(r.tier || '')}</span></div>`).join('')}</div></div>` : ''}
+          <div class="panel" style="margin-top:16px"><div class="ph">Guild Muster</div><div class="sec"><p style="margin:0 0 10px">Our guild addon: raids and sign-ups, events, fundraisers, crafters and recipes, a group finder and the guild bank shop, all shared in game.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn gold" href="${CURSEFORGE}" target="_blank" rel="noopener">Get it on CurseForge &#8599;</a><a class="btn" href="#/guide">How to use it</a></div></div></div>
+        </div>
+      </div>`;
+  }
+
+  // ---------------------------------------------------------------- Guide (static)
+  const GUIDE = [
+    ['start', 'Getting started', [
+      ['Install', ['Download Guild Muster from <a href="' + 'https://www.curseforge.com/wow/addons/guild-muster' + '" target="_blank" rel="noopener">CurseForge</a> (or the CurseForge app) and start WoW.', 'If the game says it is out of date, tick <b>Load out of date AddOns</b> on the character screen.']],
+      ['Open it', ['Type <code>/muster</code> (or <code>/rev</code>), or click the banner button on your minimap.', 'The tabs along the top are your map: <b>Overview</b>, <b>Raids &amp; Events</b>, <b>Members</b>, <b>My characters</b>, <b>Group finder</b>, <b>Crafting</b>, <b>Quartermaster</b>. Raid leaders, event hosts and officers see a few more.']],
+      ['First thing to do', ['Open <b>My characters</b> and set your main role (and a second role if you play one). Raid leaders use it to build teams.', 'Log in on each alt once so Guild Muster links them to your main.']],
+    ], 'Your gear, professions and attunements are read from the game automatically. You never type them in.'],
+    ['overview', 'Overview and the calendar', [
+      ['Home', ['<b>Overview &gt; Home</b> opens first: your next raid and whether you are signed up, guild events, fundraisers, polls, and anything waiting on you.']],
+      ['Calendar', ['<b>Overview &gt; Calendar</b> shows the month: in-game raids, Discord raids, guild events, fundraisers and the game\'s own calendar.', 'Click a day to list it; click an entry to open it.']],
+      ['Polls', ['<b>Overview &gt; Polls</b>: pick an answer to vote. One vote per account.']],
+    ]],
+    ['raids', 'Signing up for a raid', [
+      ['Find the raid', ['Open <b>Raids &amp; Events</b>. The week strip across the top shows each day and how many raids it has; a day you are signed up for says <i>you\'re in</i>.', 'Use <b>&lt;</b> <b>&gt;</b> to change week and <b>Today</b> to come back. Click a day, then a raid card.']],
+      ['Sign up', ['In the signup box pick your <b>Character</b>, <b>Role</b> (and spec) and <b>Status</b> (Signed, Late, Tentative...), then press <b>Sign up</b>.', 'Your signup then folds to one line. <b>Change</b> opens it again; <b>Withdraw</b> takes you off.']],
+      ['If you are placed in the comp', ['When the raid leader publishes the team, press <b>Confirm I\'m coming</b> so they know you saw it.']],
+      ['Discord raids', ['Raids tagged <b>Discord</b> come from Raid-Helper. They show the sign-ups, but you sign up on the Discord post itself.']],
+    ], 'Big rosters scroll: use the mouse wheel over the raid, or the ^ v buttons at the top of the list.'],
+    ['events', 'Guild events and fishing derbies', [
+      ['Join an event', ['Guild events are always listed at the bottom of the left side of <b>Raids &amp; Events</b>. Click one and press <b>I\'m in</b>. You get a reminder before it starts.']],
+      ['Fishing derbies', ['Press <b>I\'m in</b> before it starts, then fish. Your own Guild Muster counts your catches and your biggest fish; the catch board updates live.', 'Only fish you catch yourself during the derby count.']],
+      ['Winners', ['The host records the winners and can announce them in guild chat. Gold prizes can be paid from the guild\'s events fund.']],
+    ]],
+    ['fund', 'Fundraisers', [
+      ['Give gold', ['Open the fundraiser (Overview, or the Guild events list). Type an amount under <b>Donate</b> and press <b>Pledge</b>.', 'Then deposit <b>exactly</b> that amount in the guild vault. That deposit is what counts, so several fundraisers can run at once.']],
+      ['Raffles and tickets', ['For a raffle, choose how many and press <b>Reserve</b>, then deposit the amount shown.', 'Ticket fundraisers give a ticket for every set amount you give in total. Prizes drawn at the end can be checked by everyone\'s Guild Muster.']],
+    ], 'It updates whenever someone with bank access opens the vault, so it can take a little while to show.'],
+    ['craft', 'Getting things crafted', [
+      ['Find a crafter', ['<b>Crafting &gt; Recipes</b>: search for what you want (or a crafter\'s name). Crafters who are online are listed first, with their skill.']],
+      ['Ask', ['Press <b>Ask to craft</b> to send a quiet request they can accept or decline, or <b>Whisper</b> to open a chat with the item link already typed.']],
+      ['Cooldowns', ['<b>Crafting &gt; Cooldowns</b> lists transmutes, Mooncloth and Salt Shakers for the whole guild. Yours are at the top; tick one to count it on the tab when it\'s ready.']],
+      ['Sharing your recipes', ['Open each profession window once and your recipes are shared. Crafters who take orders can list themselves on <b>Crafting &gt; Worker board</b>.']],
+    ]],
+    ['chars', 'Your characters', [
+      ['Roles and main', ['<b>My characters</b>: main role, second role and which character is your main.']],
+      ['Attunements', ['Read from your quests and bags. Once verified they stay verified. Not showing? Type <code>/rev attune</code>.']],
+      ['Away for a while?', ['Use <b>Set away</b> with a return date. Raid leaders see it, and inactivity purges skip you. <b>I\'m back</b> clears it.']],
+      ['Settings', ['The <b>Settings</b> button (top right): alerts on or off, themes, window and text size (70% to 160%) and fonts.']],
+    ]],
+    ['groups', 'Group finder', [
+      ['Set up once', ['<b>Group finder &gt; Dungeons</b> (or <b>Battlegrounds</b>): tick the ones you want and your roles. <b>Pick ones for my level</b> helps.']],
+      ['Available', ['Turn <b>Available</b> on when you want a group. You are only pinged for groups that fit your picks, level and roles. Off means never listed or pinged.']],
+      ['Blacklist', ['<b>Group finder &gt; Blacklist</b>, or right-click a name. You get a private warning when they invite, whisper or join you. Nothing is ever sent to them.']],
+    ]],
+    ['shop', 'Guild bank shop', [
+      ['Buy', ['<b>Quartermaster</b>: set how many of each item, then place your order.', 'Deposit the total in the guild vault. Officers\' Guild Muster matches the deposit to your order.']],
+    ]],
+    ['community', 'Kudos and the community', [
+      ['Kudos', ['Thank someone for great tanking, healing or crafting: <b>Give kudos</b> on their profile. Five a day, with a monthly board.']],
+    ]],
+    ['lead', 'For raid leaders and event hosts', [
+      ['Post a raid or event', ['<b>Planner &gt; Build</b>: pick a template or event type, set the time, notes and prizes, and post. Everyone online gets the alert.']],
+      ['Run it', ['On the raid: <b>Send reminder</b>, <b>Invite signed</b>, and draft, publish and lock the comp.', 'Events: <b>Planner &gt; Results</b> to record winners, pay prizes and announce. <b>Close quietly</b> takes a finished event off your list.']],
+    ]],
+    ['help', 'Commands and troubleshooting', [
+      ['Commands', ['<code>/muster</code> open or close &middot; <code>/rev sync</code> ask the guild for anything you missed &middot; <code>/rev whoami</code> how Guild Muster sees you &middot; <code>/rev crafts</code> recipes read &middot; <code>/rev cds</code> cooldowns &middot; <code>/rev attune</code> attunements &middot; <code>/rev lfg</code> group finder availability &middot; <code>/rev buffs</code> raid buffs &middot; <code>/rev minimap</code> minimap button']],
+      ['Something looks wrong?', ['Press <b>Sync</b> (top right) and give it a minute.', 'Still wrong: <code>/muster feedback</code> sends it to the guild\'s admins. A screenshot of <code>/rev whoami</code> helps.']],
+    ]],
+  ];
+  function pageGuide(sec) {
+    app.innerHTML = `<div class="pagehead"><h1>How to use Guild Muster</h1><p>Short lessons with the clicks to make in game. New to the guild? Start at the top.</p></div>
+      <div class="guide"><nav class="toc">${GUIDE.map(([id, t], i) => `<a href="#/guide/${id}" class="${sec === id ? 'on' : ''}"><span>${i + 1}</span>${esc(t)}</a>`).join('')}</nav>
+      <div>${GUIDE.map(([id, t, items, tip], i) => `<section class="panel lesson" id="g-${id}"><div class="ph"><span class="ln">${i + 1}</span>${esc(t)}</div>
+        ${items.map(([h, steps]) => `<div class="sec"><h3>${esc(h)}</h3><ol class="steps">${steps.map(s => `<li>${s}</li>`).join('')}</ol></div>`).join('')}
+        ${tip ? `<div class="sec tip"><b>Tip:</b> ${tip}</div>` : ''}</section>`).join('')}</div></div>`;
+    if (sec) { const el = document.getElementById('g-' + sec); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 0); }
+  }
 
   // ---------------------------------------------------------------- Money and small helpers
   const gold = c => { c = Math.max(0, Math.round(+c || 0)); const g = Math.floor(c / 10000), si = Math.floor(c % 10000 / 100), co = c % 100; return g ? `${g.toLocaleString()}g${si ? ' ' + si + 's' : ''}` : si ? `${si}s${co ? ' ' + co + 'c' : ''}` : co + 'c'; };
@@ -651,8 +817,18 @@ footer a{color:var(--muted);text-decoration:underline}
     else if (p === 'fundraisers') pageFundraisers();
     else if (p === 'community') pageCommunity();
     else if (p === 'roster') pageRoster(arg);
+    else if (p === 'join') pageJoin();
+    else if (p === 'guide') pageGuide(arg);
     else pageHome();
-    if (p !== 'roster' || !arg) scrollTo(0, 0);
+    if ((p !== 'roster' && p !== 'guide') || !arg) scrollTo(0, 0);
+  }
+  // Discord button in the header once the guild's link is known
+  function headerDiscord() {
+    const u = discordUrl(), nav = document.getElementById('nav');
+    let b = document.getElementById('hdisc');
+    if (!u) { if (b) b.remove(); return; }
+    if (!b) { b = document.createElement('a'); b.id = 'hdisc'; b.className = 'btn gold hdisc'; b.target = '_blank'; b.rel = 'noopener'; b.textContent = 'Discord'; nav.appendChild(b); }
+    b.href = u;
   }
   addEventListener('hashchange', route);
   route();
@@ -676,6 +852,7 @@ footer a{color:var(--muted);text-decoration:underline}
       if (D.sample) { gameRaids = []; D.recentRaids = []; }
     }
     mergeRaids();
+    headerDiscord();
     route();
   });
 })();
