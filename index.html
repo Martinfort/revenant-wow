@@ -41,7 +41,7 @@ nav a.on{color:var(--gold);background:#2a1d08;box-shadow:inset 0 0 0 1px var(--e
 .sec:last-child{border-bottom:0}
 .sec h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--gold2)}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;margin:16px 0 40px;align-items:start}
-.raidcols{grid-template-columns:320px minmax(0,1fr)}
+.raidcols{grid-template-columns:360px minmax(0,1fr)}
 .cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin:16px 0 40px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
@@ -107,6 +107,32 @@ select.input{padding:9px 10px}
 .groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .grp{background:var(--panel2);border:1px solid #1d2228;border-radius:8px;padding:8px}
 .grp b{font-size:11px;color:var(--gold2)}
+/* raids: week strip + day cards (Dec 2026, as in game) */
+.wk{display:grid;grid-template-columns:200px repeat(7,minmax(0,1fr));gap:6px;margin:14px 0 16px;align-items:stretch}
+.wk .ctl{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.wk .ctl b{font-family:Cinzel,serif;font-size:15px;color:var(--text)}
+.wk .ctl div{display:flex;gap:6px}
+.wk .ctl a{font-size:12px;border:1px solid #2b2f36;border-radius:6px;padding:2px 9px;color:var(--muted)}
+.wk .ctl a:hover{color:var(--gold);border-color:var(--hi)}
+.day{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 10px;display:block;color:var(--text);min-width:0}
+.day:hover{border-color:var(--hi)}
+.day.on{border-color:var(--gold);background:#1c170c}
+.day .k{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--gold2)}
+.day b{display:block;font-size:18px;margin:2px 0}
+.day .n{font-size:11px;color:var(--muted)}
+.day.none{opacity:.55}
+.rcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;color:var(--text)}
+.rcard:hover{border-color:var(--hi)}
+.rcard.sel{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+.rcard .t{font-size:15px;font-weight:600;margin:6px 0 2px}
+.rmini{display:flex;gap:10px;margin-top:8px;font-size:12px;color:var(--muted)}
+.rmini b{color:var(--text);font-weight:600}
+.need{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.need div{background:var(--panel2);border:1px solid #1d2228;border-radius:8px;padding:8px 10px}
+.need b{display:block;font-size:20px;color:var(--gold)}
+.need span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.evbox .row{align-items:flex-start}
+@media (max-width:900px){.wk{grid-template-columns:repeat(4,minmax(0,1fr))}.wk .ctl{grid-column:1/-1}.need{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* worker board */
 .wcard h3{font-size:15px}
 .rec{display:flex;align-items:center;gap:7px;padding:3px 0;font-size:13px}
@@ -324,26 +350,65 @@ footer a{color:var(--muted);text-decoration:underline}
       return `${head}<div class="who"><span class="dot" style="background:${col}"></span>${nameHtml}${spec ? `<span class="sub">${esc(spec)}</span>` : ''}${m && m.flex && !r.rh ? `<span class="sub" title="can also play">+${ROLE[m.flex][0]}</span>` : ''}${src === 'd' && !r.rh ? '<span class="src d" title="signed up in Discord">Discord</span>' : ''}</div>`;
     }).join('') : '<div class="sub">nobody yet</div>'}</div>`;
   }
+  // Dec 2026: same layout as in game (0.33.x): a week strip across the top, the day's raids as cards on the left,
+  // guild events (often running for days) always in their own section under them, the picked raid on the right.
+  // Links: #/raids/<raid id> picks a raid (and its day); #/raids/d-YYYY-MM-DD picks a day. Days are in your local time.
+  const dayKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const keyDate = k => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); };
+  const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const sunday = d => addDays(d, -d.getDay());
+  const tfmt = d => d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+  const raidState = { day: null };
+  function eventsBox() {
+    const funds = (D.fundraisers || []).filter(f => f.open);
+    const evs = events.filter(e => e.at >= addDays(new Date(NOW), -1));
+    const rows = [
+      ...funds.map(f => { const nt = nextTarget(f); const pct = nt ? (f.total || 0) / nt[0] * 100 : 0; return `<a class="row" href="#/fundraisers"><span class="pill g">Fundraiser</span><div class="grow"><div class="nm ell">${esc(f.title)}</div>
+        <div class="sub ell">${(f.total || 0).toLocaleString()}g${f.goal ? ' of ' + f.goal.toLocaleString() + 'g' : ''}${f.ends ? ' · ends ' + fmt(when(f.ends)) : ''}</div>${nt ? `<div style="margin-top:5px">${bar(pct)}</div>` : ''}</div></a>`; }),
+      ...evs.map(e => `<a class="row" href="#/events"><span class="pill b">${esc(e.kind || 'Event')}</span><div class="grow"><div class="nm ell">${esc(e.title)}</div><div class="sub ell">${fmt(e.at)}${e.host ? ' · ' + esc(e.host) : ''}${e.going ? ' · ' + e.going.length + ' going' : ''}</div></div></a>`)];
+    return `<div class="panel evbox" style="margin-top:6px"><div class="ph">Guild events<a class="r" href="#/events">All events &rarr;</a></div>${rows.join('') || '<div class="sec sub">No guild events running.</div>'}</div>`;
+  }
+  function needCards(r) {
+    const n = role => (r.signups[role] || []).length;
+    return `<div class="need">${['tank', 'healer', 'melee', 'ranged'].map(x => `<div><b>${n(x)}</b><span>${ROLE[x]}${x === 'melee' || x === 'ranged' ? '' : 's'}</span></div>`).join('')}</div>`;
+  }
   function pageRaids(id) {
-    const sel = raids.find(r => r.id === id) || raids[0];
+    let sel = null;
+    if (id && id.startsWith('d-')) raidState.day = id.slice(2);
+    else if (id) { sel = raids.find(r => r.id === id) || null; if (sel) raidState.day = dayKey(sel.at); }
+    const today = dayKey(new Date(NOW));
+    if (!raidState.day) { const nx = raids.find(r => r.at >= new Date(NOW - 3 * 3600e3)); raidState.day = nx && dayKey(nx.at) <= dayKey(addDays(sunday(new Date(NOW)), 6)) ? dayKey(nx.at) : today; }
+    const dayD = keyDate(raidState.day), wk0 = sunday(dayD);
+    const onDay = k => raids.filter(r => dayKey(r.at) === k);
+    const list = onDay(raidState.day);
+    if (!sel || dayKey(sel.at) !== raidState.day) sel = list[0] || null;
+    const days = [...Array(7)].map((_, i) => addDays(wk0, i));
+    const md = d => d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+    const nextRaid = raids.find(r => dayKey(r.at) > raidState.day);
     const rhStamp = stamp().replace('</div>', rhInfo ? ` · Discord raids from <b>Raid-Helper</b>, changed <b>${ago(rhInfo.updated)}</b></div>` : '</div>');
-    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>${rhInfo ? '<span class="src g">In game</span> raids are posted with Guild Muster: sign up in game. <span class="src d">Discord</span> raids are Raid-Helper posts: sign up on Discord.' : 'Raids posted in game with Guild Muster: sign up in game.'} Times shown in server time and yours.</p></div>
+    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>${rhInfo ? '<span class="src g">In game</span> raids are posted with Guild Muster: sign up in game. <span class="src d">Discord</span> raids are Raid-Helper posts: sign up on Discord.' : 'Raids posted in game with Guild Muster: sign up in game.'} Days are in your time.</p></div>
+      <div class="wk"><div class="ctl"><b>${md(wk0)} - ${md(days[6])}</b><div><a href="#/raids/d-${dayKey(addDays(dayD, -7))}" title="Previous week">&lt;</a><a href="#/raids/d-${dayKey(addDays(dayD, 7))}" title="Next week">&gt;</a><a href="#/raids/d-${today}">Today</a></div></div>
+        ${days.map(d => { const k = dayKey(d), n = onDay(k).length; return `<a class="day ${k === raidState.day ? 'on' : ''} ${n ? '' : 'none'}" href="#/raids/d-${k}"><div class="k">${k === today ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' })}</div><b>${d.getDate()}</b><div class="n">${n ? n + ' raid' + (n === 1 ? '' : 's') : 'no raids'}</div></a>`; }).join('')}</div>
       <div class="cols raidcols">
-        <div><div class="panel"><div class="ph">Upcoming</div>${raids.map(r => `<a class="row ${r === sel ? 'sel' : ''}" href="#/raids/${r.id}">
-            <span class="pill ${r.kind === 'PvP' ? 'r' : 'o'}">${esc(r.kind)}</span><div class="grow"><div class="nm ell">${esc(r.title)}</div><div class="sub ell">${srcTag(r)}${fmt(r.at, D.serverTZ)} Server</div></div><span class="sub">${count(r)}${r.size ? '/' + r.size : ''}</span></a>`).join('')}</div>
+        <div><div class="ph" style="padding:0 2px 8px">${raidState.day === today ? 'Today, ' : ''}${dayD.toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' })}</div>
+          ${list.length ? list.map(r => { const n = role => (r.signups[role] || []).length; return `<a class="rcard ${r === sel ? 'sel' : ''}" href="#/raids/${r.id}">
+            <div style="display:flex;gap:6px;align-items:center"><span class="pill ${r.kind === 'PvP' ? 'r' : 'o'}">${esc(r.kind)}</span>${srcTag(r)}<span class="sub" style="margin-left:auto">${tfmt(r.at)}</span></div>
+            <div class="t">${esc(r.title)}</div><div class="sub ell">led by ${esc(r.leader)} · ${fmt(r.at, D.serverTZ)} Server</div>
+            <div class="rmini"><span><b>${count(r)}</b>${r.size ? '/' + r.size : ''} signed</span><span>T <b>${n('tank')}</b></span><span>H <b>${n('healer')}</b></span><span>M <b>${n('melee')}</b></span><span>R <b>${n('ranged')}</b></span></div></a>`; }).join('')
+            : `<div class="panel sec sub" style="margin-bottom:10px">No raids on this day.${nextRaid ? ` <a class="btn" style="margin-left:6px" href="#/raids/${nextRaid.id}">Next: ${esc(nextRaid.title.length > 28 ? nextRaid.title.slice(0, 27) + '...' : nextRaid.title)}, ${md(nextRaid.at)}</a>` : ''}</div>`}
+          ${eventsBox()}
           ${D.recentRaids.length ? `<div class="panel" style="margin-top:16px"><div class="ph">Recent</div>${D.recentRaids.map(r => `<div class="row"><div class="grow"><div class="nm">${esc(r.title)}</div><div class="sub">${fmt(when(r.when), D.serverTZ)} · ${r.count} went · ${esc(r.leader)}</div></div></div>`).join('')}</div>` : ''}
-          ${rhInfo || !D.sample ? '' : `<div class="panel" style="margin-top:16px"><div class="ph">Lockouts<span class="r">who's saved</span></div><div class="sec">${['MC', 'Ony'].map(id => { const saved = D.members.filter(m => m.locks.includes(id)); const free = D.members.filter(m => m.level === 60 && !m.locks.includes(id)); return `<div style="margin-bottom:10px"><b>${id === 'MC' ? 'Molten Core' : 'Onyxia'}</b> <span class="sub">· ${saved.length} saved · ${free.length} level 60s free</span><div class="sub" style="margin-top:3px">Free: ${free.map(m => who(m.key)).join(', ') || 'nobody'}</div></div>`; }).join('')}</div></div>`}
         </div>
         ${sel ? `<div class="panel"><div class="sec" style="padding:16px 14px">
-            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${sel.kind === 'PvP' ? 'r' : 'o'}">${esc(sel.kind)} raid</span>${srcTag(sel)}<span class="sub">${sel.size ? sel.size + '-player · ' : ''}led by ${esc(sel.leader)}${sel.channel ? ' · #' + esc(sel.channel) : ''}</span></div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${sel.kind === 'PvP' ? 'r' : 'o'}">${esc(sel.kind)} raid</span>${srcTag(sel)}<span class="sub">${sel.size ? sel.size + '-player · ' : ''}led by ${esc(sel.leader)}${sel.channel ? ' · #' + esc(sel.channel) : ''}</span><span class="sub" style="margin-left:auto"><b style="color:var(--gold)">${count(sel)}</b>${sel.size ? ' of ' + sel.size : ''} signed up</span></div>
             <h2 style="font-family:Cinzel,serif;font-size:24px;margin:8px 0 4px">${esc(sel.title)}</h2><div>${both(sel.at)}</div>
-            <div class="sub" style="margin-top:6px">${count(sel)}${sel.size ? ' of ' + sel.size : ''} signed up${sel.late.length ? ` · ${sel.late.length} late` : ''}${(sel.tentative || []).length ? ` · ${sel.tentative.length} tentative` : ''}${sel.absent.length ? ` · ${sel.absent.length} can't make it` : ''}</div>
+            ${sel.late.length || (sel.tentative || []).length || sel.absent.length ? `<div class="sub" style="margin-top:6px">${[sel.late.length ? sel.late.length + ' late' : '', (sel.tentative || []).length ? sel.tentative.length + ' tentative' : '', sel.absent.length ? sel.absent.length + " can't make it" : ''].filter(Boolean).join(' · ')}</div>` : ''}
             ${sel.note ? `<p class="note" style="margin:10px 0 0">"${esc(sel.note)}"</p>` : ''}</div>
-          <div class="sec"><h3>Signed up</h3><div class="roles">${['tank', 'healer', 'melee', 'ranged'].map(x => roleCol(sel, x)).join('')}</div>
+          <div class="sec">${needCards(sel)}<h3>Everyone signed up</h3><div class="roles">${['tank', 'healer', 'melee', 'ranged'].map(x => roleCol(sel, x)).join('')}</div>
             ${sel.late.length || sel.absent.length || (sel.tentative || []).length || sel.bench.length ? `<div class="sub" style="margin-top:10px">${[sel.late.length ? 'Late: ' + sel.late.map(who).join(', ') : '', (sel.tentative || []).length ? 'Tentative: ' + sel.tentative.map(who).join(', ') : '', sel.bench.length ? 'Bench: ' + sel.bench.map(who).join(', ') : '', sel.absent.length ? "Can't make it: " + sel.absent.map(who).join(', ') : ''].filter(Boolean).join(' · ')}</div>` : ''}</div>
           ${sel.comp ? `<div class="sec"><h3>Groups <span class="pill g" style="margin-left:6px;text-transform:none;letter-spacing:0">Published</span></h3><div class="groups">${sel.comp.map(([g, list]) => `<div class="grp"><b>${esc(g)}</b>${list.map(k => `<div class="who">${who(k)}</div>`).join('')}</div>`).join('')}</div></div>` : ''}
           ${sel.walkthrough ? `<div class="sec"><h3>Walkthrough</h3><div style="white-space:pre-wrap">${esc(sel.walkthrough)}</div></div>` : ''}
-          <div class="sec sub">${howToSign(sel)}</div></div>` : '<div class="panel empty">No raids posted.</div>'}
+          <div class="sec sub">${howToSign(sel)}</div></div>` : `<div class="panel empty">${raids.length ? 'Pick a day with raids above.' : 'No raids posted.'}</div>`}
       </div>`;
   }
 
