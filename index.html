@@ -62,6 +62,10 @@ a.row:hover,.row.click:hover{background:#ffffff06;cursor:pointer}
 .pill.m{background:#1a1d22;color:var(--muted)}
 .pill.r{background:#3a1010;color:#ff8a7a}
 .pill.b{background:#0e2140;color:var(--blue)}
+/* where a raid was posted (Dec 2026) */
+.src{font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:1px 6px;border-radius:8px;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.src.d{background:#1c2050;color:#aab4ff;border:1px solid #3b44a8}
+.src.g{background:#2a2410;color:var(--gold);border:1px solid #5a4a1c}
 .note{font-size:12px;color:#c9c3a8;font-style:italic}
 .empty{padding:28px 14px;color:var(--muted);text-align:center}
 .dot{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block}
@@ -137,7 +141,7 @@ footer a{color:var(--muted);text-decoration:underline}
   </nav>
 </div></header>
 <main class="wrap" id="app"></main>
-<footer><div class="wrap">Guild Muster, outside the game. Read-only: sign up and change things in game. <span id="foot"></span> Tooltips by <a href="https://www.wowhead.com/classic" target="_blank" rel="noopener">Wowhead</a>.</div></footer>
+<footer><div class="wrap">Guild Muster, outside the game. Read-only: sign up in game, or on Discord for Discord raids. <span id="foot"></span> Tooltips by <a href="https://www.wowhead.com/classic" target="_blank" rel="noopener">Wowhead</a>.</div></footer>
 
 <script id="gm-data" type="application/json">
 {
@@ -250,6 +254,9 @@ footer a{color:var(--muted);text-decoration:underline}
   let gameRaids = raids, rhRaids = [];
   const mergeRaids = () => { raids = [...gameRaids, ...rhRaids].sort((a, b) => a.at - b.at); };
   const count = r => Object.values(r.signups).reduce((n, l) => n + l.length, 0);
+  // where a raid was posted: Discord (Raid-Helper) or in game (Guild Muster)
+  const srcTag = r => r.rh ? '<span class="src d" title="Posted on Discord (Raid-Helper). Sign up on the Discord post.">Discord</span>' : '<span class="src g" title="Posted in game with Guild Muster. Sign up in game.">In game</span>';
+  const howToSign = r => r.rh ? 'Posted on Discord. To sign up or change your role, use the Raid-Helper post in Discord.' : 'Posted in game with Guild Muster. To sign up or change your role, use Raids &amp; Events in game.';
 
   // ---------------------------------------------------------------- Home
   function pageHome() {
@@ -259,7 +266,7 @@ footer a{color:var(--muted);text-decoration:underline}
     const crafters = D.crafters.filter(c => c.featured.length).length;
     app.innerHTML = `${stamp()}
       <div class="hero">
-        <div class="next">${next ? `<div class="k">Next up · ${next.type === 'raid' ? esc(next.kind) + ' raid' : esc(next.kind)}</div>
+        <div class="next">${next ? `<div class="k">Next up · ${next.type === 'raid' ? esc(next.kind) + ' raid' : esc(next.kind)}</div>${next.type === 'raid' ? `<div style="margin-top:6px">${srcTag(next)}</div>` : ''}
           <h2>${esc(next.title)}</h2><div>${both(next.at)}</div>
           <div class="count"><div><b>${u.dd}</b><span>days</span></div><div><b>${u.hh}</b><span>hours</span></div><div><b>${u.mm}</b><span>min</span></div></div>
           <div class="sub">${next.type === 'raid' ? `${count(next)}${next.size ? ' / ' + next.size : ''} signed up · led by ${esc(next.leader)}` : `${next.going.length} going · hosted by ${esc(next.host)}`}</div>
@@ -267,7 +274,7 @@ footer a{color:var(--muted);text-decoration:underline}
         <div class="panel"><div class="ph">Coming up<a class="r" href="#/raids">All raids &rarr;</a></div>
           ${[...raids.map(r => ({ ...r, type: 'raid' })), ...events.map(e => ({ ...e, type: 'event' }))].sort((a, b) => a.at - b.at).slice(0, 5).map(x => `
             <a class="row" href="#/${x.type === 'raid' ? 'raids/' + x.id : 'events'}"><span class="pill ${x.type === 'raid' ? (x.kind === 'PvP' ? 'r' : 'o') : 'b'}">${x.type === 'raid' ? esc(x.kind) : 'Event'}</span>
-              <div class="grow"><div class="nm ell">${esc(x.title)}</div><div class="sub ell">${fmt(x.at, D.serverTZ)} Server · ${fmt(x.at)} Local</div></div>
+              <div class="grow"><div class="nm ell">${esc(x.title)}</div><div class="sub ell">${x.type === 'raid' ? srcTag(x) : ''}${fmt(x.at, D.serverTZ)} Server · ${fmt(x.at)} Local</div></div>
               <span class="sub">${x.type === 'raid' ? (count(x) + (x.size ? '/' + x.size : ' signed up')) : x.going.length + ' going'}</span></a>`).join('')}
         </div>
       </div>
@@ -300,16 +307,16 @@ footer a{color:var(--muted);text-decoration:underline}
   }
   function pageRaids(id) {
     const sel = raids.find(r => r.id === id) || raids[0];
-    const rhStamp = rhInfo ? `<div class="stamp">From <b>Raid-Helper</b> · changed <b>${ago(rhInfo.updated)}</b> · checked every 15 minutes</div>` : stamp();
-    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>Sign up in Discord on the Raid-Helper post${rhInfo ? '' : ' or in game'}. Times shown in server time and yours.</p></div>
+    const rhStamp = stamp().replace('</div>', rhInfo ? ` · Discord raids from <b>Raid-Helper</b>, changed <b>${ago(rhInfo.updated)}</b></div>` : '</div>');
+    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>${rhInfo ? '<span class="src g">In game</span> raids are posted with Guild Muster: sign up in game. <span class="src d">Discord</span> raids are Raid-Helper posts: sign up on Discord.' : 'Raids posted in game with Guild Muster: sign up in game.'} Times shown in server time and yours.</p></div>
       <div class="cols raidcols">
         <div><div class="panel"><div class="ph">Upcoming</div>${raids.map(r => `<a class="row ${r === sel ? 'sel' : ''}" href="#/raids/${r.id}">
-            <span class="pill ${r.kind === 'PvP' ? 'r' : 'o'}">${esc(r.kind)}</span><div class="grow"><div class="nm ell">${esc(r.title)}</div><div class="sub ell">${fmt(r.at, D.serverTZ)} Server</div></div><span class="sub">${count(r)}${r.size ? '/' + r.size : ''}</span></a>`).join('')}</div>
+            <span class="pill ${r.kind === 'PvP' ? 'r' : 'o'}">${esc(r.kind)}</span><div class="grow"><div class="nm ell">${esc(r.title)}</div><div class="sub ell">${srcTag(r)}${fmt(r.at, D.serverTZ)} Server</div></div><span class="sub">${count(r)}${r.size ? '/' + r.size : ''}</span></a>`).join('')}</div>
           ${D.recentRaids.length ? `<div class="panel" style="margin-top:16px"><div class="ph">Recent</div>${D.recentRaids.map(r => `<div class="row"><div class="grow"><div class="nm">${esc(r.title)}</div><div class="sub">${fmt(when(r.when), D.serverTZ)} · ${r.count} went · ${esc(r.leader)}</div></div></div>`).join('')}</div>` : ''}
           ${rhInfo || !D.sample ? '' : `<div class="panel" style="margin-top:16px"><div class="ph">Lockouts<span class="r">who's saved</span></div><div class="sec">${['MC', 'Ony'].map(id => { const saved = D.members.filter(m => m.locks.includes(id)); const free = D.members.filter(m => m.level === 60 && !m.locks.includes(id)); return `<div style="margin-bottom:10px"><b>${id === 'MC' ? 'Molten Core' : 'Onyxia'}</b> <span class="sub">· ${saved.length} saved · ${free.length} level 60s free</span><div class="sub" style="margin-top:3px">Free: ${free.map(m => who(m.key)).join(', ') || 'nobody'}</div></div>`; }).join('')}</div></div>`}
         </div>
         ${sel ? `<div class="panel"><div class="sec" style="padding:16px 14px">
-            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${sel.kind === 'PvP' ? 'r' : 'o'}">${esc(sel.kind)} raid</span><span class="sub">${sel.size ? sel.size + '-player · ' : ''}led by ${esc(sel.leader)}${sel.channel ? ' · #' + esc(sel.channel) : ''}</span></div>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${sel.kind === 'PvP' ? 'r' : 'o'}">${esc(sel.kind)} raid</span>${srcTag(sel)}<span class="sub">${sel.size ? sel.size + '-player · ' : ''}led by ${esc(sel.leader)}${sel.channel ? ' · #' + esc(sel.channel) : ''}</span></div>
             <h2 style="font-family:Cinzel,serif;font-size:24px;margin:8px 0 4px">${esc(sel.title)}</h2><div>${both(sel.at)}</div>
             <div class="sub" style="margin-top:6px">${count(sel)}${sel.size ? ' of ' + sel.size : ''} signed up${sel.late.length ? ` · ${sel.late.length} late` : ''}${(sel.tentative || []).length ? ` · ${sel.tentative.length} tentative` : ''}${sel.absent.length ? ` · ${sel.absent.length} can't make it` : ''}</div>
             ${sel.note ? `<p class="note" style="margin:10px 0 0">"${esc(sel.note)}"</p>` : ''}</div>
@@ -317,7 +324,7 @@ footer a{color:var(--muted);text-decoration:underline}
             ${sel.late.length || sel.absent.length || (sel.tentative || []).length || sel.bench.length ? `<div class="sub" style="margin-top:10px">${[sel.late.length ? 'Late: ' + sel.late.map(who).join(', ') : '', (sel.tentative || []).length ? 'Tentative: ' + sel.tentative.map(who).join(', ') : '', sel.bench.length ? 'Bench: ' + sel.bench.map(who).join(', ') : '', sel.absent.length ? "Can't make it: " + sel.absent.map(who).join(', ') : ''].filter(Boolean).join(' · ')}</div>` : ''}</div>
           ${sel.comp ? `<div class="sec"><h3>Groups <span class="pill g" style="margin-left:6px;text-transform:none;letter-spacing:0">Published</span></h3><div class="groups">${sel.comp.map(([g, list]) => `<div class="grp"><b>${esc(g)}</b>${list.map(k => `<div class="who">${who(k)}</div>`).join('')}</div>`).join('')}</div></div>` : ''}
           ${sel.walkthrough ? `<div class="sec"><h3>Walkthrough</h3><div style="white-space:pre-wrap">${esc(sel.walkthrough)}</div></div>` : ''}
-          <div class="sec sub">To sign up or change your role: in game (Raids &amp; Events), or on the Raid-Helper post in Discord.</div></div>` : '<div class="panel empty">No raids posted.</div>'}
+          <div class="sec sub">${howToSign(sel)}</div></div>` : '<div class="panel empty">No raids posted.</div>'}
       </div>`;
   }
 
