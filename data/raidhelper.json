@@ -152,7 +152,7 @@
    "channelName": "Week 1 - Onyxia Day 1 Guild Run - Lead: Shining Bind - 12/9 Weds 9PM EST",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796563879,
+   "lastUpdated": 1796592810,
    "signUps": [
     {
      "name": "Gigachadzug",
@@ -198,6 +198,15 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1795088416
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 39,
+     "entryTime": 1796588111
     },
     {
      "name": "Gunda",
@@ -270,6 +279,14 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1795486573
+    },
+    {
+     "name": "Noxygen",
+     "className": "Tentative",
+     "specName": "Feral",
+     "status": "primary",
+     "position": 40,
+     "entryTime": 1796592810
     },
     {
      "name": "Varcoo",
@@ -682,8 +699,17 @@
    "channelName": "ZerxSpeed Wed 10:00pm EST (after Onyxia) - 10 man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796529582,
+   "lastUpdated": 1796588145,
    "signUps": [
+    {
+     "name": "bgbox",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1796580993
+    },
     {
      "name": "Savage (Trollanda)",
      "className": "Healer",
@@ -775,6 +801,15 @@
      "entryTime": 1795718040
     },
     {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1796588145
+    },
+    {
      "name": "Moopain",
      "className": "Tank",
      "specName": "Protection",
@@ -782,6 +817,15 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1794624222
+    },
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1796582085
     },
     {
      "name": "PhantomJack",
@@ -813,7 +857,7 @@
    "channelName": "WEEK 1 - Mareeza, Thu, 12/10, 10AM EST, Hyjal Summit",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796577461,
+   "lastUpdated": 1796595292,
    "signUps": [
     {
      "name": "Søsørry",
@@ -1033,7 +1077,7 @@
    "channelName": "Peek Thu - Progression 10PM 20man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796575024,
+   "lastUpdated": 1796598639,
    "signUps": [
     {
      "name": "corruptx",
@@ -1187,6 +1231,24 @@
      "entryTime": 1796575024
     },
     {
+     "name": "LadyEight",
+     "className": "Ranged",
+     "specName": "Frost",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 28,
+     "entryTime": 1796598639
+    },
+    {
+     "name": "Søsørry",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 27,
+     "entryTime": 1796582323
+    },
+    {
      "name": "Uncle Wally/Skudush",
      "className": "Healer",
      "specName": "Holy1",
@@ -1277,7 +1339,7 @@
    "channelName": "ZerxSpeed Friday 9:30pm EST - 20 man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796535781,
+   "lastUpdated": 1796588180,
    "signUps": [
     {
      "name": "Trazyn Infinitus (Halorain)",
@@ -1303,6 +1365,113 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1795443149
+    },
+    {
+     "name": "Huge Hooves",
+     "className": "Tentative",
+     "specName": "Protection",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1796168516
+    },
+    {
+     "name": "Tinkerbell",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 22,
+     "entryTime": 1796523305
+    },
+    {
+     "name": "bgbox",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 24,
+     "entryTime": 1796585845
+    },
+    {
+     "name": "moshcraft",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1795718025
+    },
+    {
+     "name": "RawdawgyuJimbo",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1794666525
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1795919750
+    },
+    {
+     "name": "SPEED",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1794623919
+    },
+    {
+     "name": "Freddy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1796503906
+    },
+    {
+     "name": "Frãñk",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1796477463
+    },
+    {
+     "name": "MightyBoosh",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1794631161
+    },
+    {
+     "name": "Savage (Trollanda)",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1795486024
+    },
+    {
+     "name": "jawbe Droopy",
+     "className": "Ranged",
+     "specName": "Frost",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1796335660
     },
     {
      "name": "DejaVudu",
@@ -1349,23 +1518,6 @@
      "entryTime": 1794626333
     },
     {
-     "name": "Huge Hooves",
-     "className": "Tentative",
-     "specName": "Protection",
-     "status": "primary",
-     "position": 13,
-     "entryTime": 1796168516
-    },
-    {
-     "name": "Tinkerbell",
-     "className": "Healer",
-     "specName": "Restoration1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 22,
-     "entryTime": 1796523305
-    },
-    {
      "name": "Achilles Bones",
      "className": "Healer",
      "specName": "Holy1",
@@ -1384,33 +1536,6 @@
      "entryTime": 1796454351
     },
     {
-     "name": "moshcraft",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1795718025
-    },
-    {
-     "name": "RawdawgyuJimbo",
-     "className": "Ranged",
-     "specName": "Beastmastery",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1794666525
-    },
-    {
-     "name": "Skyborne Identity",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1795919750
-    },
-    {
      "name": "Kiumo",
      "className": "Melee",
      "specName": "Combat",
@@ -1420,22 +1545,13 @@
      "entryTime": 1795874044
     },
     {
-     "name": "SPEED",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1794623919
-    },
-    {
-     "name": "Freddy",
+     "name": "Jeffy Sprinkles",
      "className": "Ranged",
-     "specName": "Demonology",
+     "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
-     "entryTime": 1796503906
+     "position": 25,
+     "entryTime": 1796588180
     },
     {
      "name": "Zerxy(Lawd)",
@@ -1445,56 +1561,20 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1794623912
-    },
-    {
-     "name": "Frãñk",
-     "className": "Healer",
-     "specName": "Holy",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 18,
-     "entryTime": 1796477463
-    },
-    {
-     "name": "MightyBoosh",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1794631161
-    },
-    {
-     "name": "Savage (Trollanda)",
-     "className": "Healer",
-     "specName": "Holy",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1795486024
-    },
-    {
-     "name": "jawbe Droopy",
-     "className": "Ranged",
-     "specName": "Frost",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 15,
-     "entryTime": 1796335660
     }
    ]
   },
   {
-   "id": "1578986492984828008",
+   "id": "1579271055225389103",
    "title": "10 Man Barrow Deeps",
    "description": "Zone: Mount Hyjal\nEntrance: 3 Entrances, Mount Hyjal, Winterspring and Blackmaw Hold\nBosses: 8\nRequired Level: 60\nPlayers: 10-Player Raid\nTier Set Drops: TBD\nAttunement: None",
    "startTime": 1797049800,
    "endTime": 1797060600,
    "leaderName": "Mister Hojers",
-   "channelName": "📅・raid-schedule",
+   "channelName": "Mister Hojer's Neighborhood 10 Man Barrow Deeps Friday@9:30 Server Time",
    "templateId": "wowforever2",
    "color": "183,28,28",
-   "lastUpdated": 1796541448,
+   "lastUpdated": 1796599970,
    "signUps": [
     {
      "name": "Mister Hojers",
@@ -1506,6 +1586,15 @@
      "entryTime": 1796530872
     },
     {
+     "name": "sm0kE-ss-",
+     "className": "Hunter",
+     "specName": "Beastmastery",
+     "roleName": "Ranged",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1796599950
+    },
+    {
      "name": "Anti/Furinex/Mageulook",
      "className": "Rogue",
      "specName": "Subtlety",
@@ -1515,6 +1604,19 @@
      "entryTime": 1796541448
     }
    ]
+  },
+  {
+   "id": "1579279310785880155",
+   "title": "Mount Hyjal 20 man",
+   "description": "Opens: Wednesday, December 9, 2026 — unlock hour not announced\nSize: 20 players, fixed. No flex sizing\nDifficulty: One\nLevel: 60\nBosses: 13\nAttunement: None\nLockout: Weekly. Reset day not announced\nLocation: Peak of Mount Hyjal, near Nordrassil\nThere's no flying on Mount Hyjal, and meeting stones won't summon at level 60 there. The walk is intended.\n\nFlight points: Tainted Foothills (about 55, 82), connected to Everlook, and Summit of Eternity (about 69, 44). Both factions can use them.\n\nLegacy reward: Conqueror of the Wilds — kill all 13 for 1 Legacy Point\n\nHyjal Summit sits at the top of Mount Hyjal, near the World Tree Nordrassil. In the game files its portal is at about 85, 33 on the Summit of Eternity, and the Summit of Eternity flight path is at about 68.6, 44.1. \n\nInside, the raid opens with a fight against an ancient guardian. After that, three paths open across the mountain, through ruins above and below ground, and all three have to be cleared before the final part.\n\nWhere it is\tKalimdor, south of Winterspring and east of Felwood\nThe only way in is on foot or mounted through Darkwhisper Gorge in southern Winterspring. \nStart of the trip is in Everlook\nFlight path is in Winterspring \nTunnel into Hyjal: Winterspring 50.2, 83.1, comes out at Mount Hyjal 84.7, 73.3 First flight path is Bluebell, Tainted Foothills, 55.0, 82.8 Second flight path\tFayran Elthas, Summit of Eternity, 68.6, 44.0. Both flight paths are open to the Alliance and the Horde. \nWhat helps\tPotion of Winterspring Shrouding from the quest Shroud of the Winter Wilds in Everlook.",
+   "startTime": 1797136200,
+   "endTime": 1797136200,
+   "leaderName": "Mister Hojers",
+   "channelName": "Mister Hojer's Neighborhood 20 Man Mount Hyjal Saturday@9:30 Server Time",
+   "templateId": "wowforever2",
+   "color": "183,28,28",
+   "lastUpdated": 1796599929,
+   "signUps": []
   },
   {
    "id": "1572901388927639643",
@@ -2266,5 +2368,5 @@
    "userId"
   ]
  },
- "updated": 1796578067
+ "updated": 1796599999
 }
