@@ -433,8 +433,18 @@ footer a{color:var(--muted);text-decoration:underline}
   // character, class and spec for each. Characters are grouped under their main when Guild Muster knows
   // the alt link; Discord names are matched to guild members where possible. Raids starting within
   // 3 hours of each other are flagged as a clash.
-  const CLASH_H = 3;
-  const ms2 = { days: 7, clashOnly: false, size: 0 };
+    const ms2 = { days: 7, everyone: false, size: 0 };
+  // Lockout weeks: from Guild Muster's export (weeklyReset, the next reset in epoch seconds) when it has
+  // it; otherwise Tuesday 15:00 UTC, the usual US reset.
+  function nextReset() {
+    if (D.weeklyReset) return D.weeklyReset * 1000;
+    const d = new Date(NOW); const t = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 15));
+    while (t.getUTCDay() !== 2 || t <= d) t.setUTCDate(t.getUTCDate() + 1);
+    return +t;
+  }
+  const WEEK = 7 * 86400e3;
+  const lockWeek = at => Math.floor((+at - nextReset()) / WEEK);
+  const resetText = () => new Date(nextReset()).toLocaleString(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' });
   // raid size: the in-game template's size; for Discord raids, "20man" / "10 man" / "40-Man" in the title
   // or channel, else the raid's usual size on Forever (Onyxia 40, Hyjal 20, Barrow Deeps 10)
   function sizeOf(r) {
@@ -476,7 +486,9 @@ footer a{color:var(--muted);text-decoration:underline}
       p.clash = false;
       for (let i = 0; i < p.list.length; i++) for (let j = i + 1; j < p.list.length; j++) {
         const a = p.list[i], b = p.list[j];
-        if (a.r.id !== b.r.id && Math.abs(b.r.at - a.r.at) < CLASH_H * 3600e3) { a.clash = b.clash = p.clash = true; }
+        // a clash: the same character in two raids of the same size in one lockout week
+        const sa = sizeOf(a.r);
+        if (a.r.id !== b.r.id && sa && sa === sizeOf(b.r) && squash(a.name) === squash(b.name) && lockWeek(a.r.at) === lockWeek(b.r.at)) { a.clash = b.clash = p.clash = true; }
       }
       p.raids = ids.size;
       out.push(p);
@@ -486,14 +498,14 @@ footer a{color:var(--muted);text-decoration:underline}
   const ROLEWORD = { tank: 'Tank', healer: 'Healer', melee: 'Melee', ranged: 'Ranged', late: 'Late', tentative: 'Tentative', bench: 'Bench' };
   function pageMulti() {
     const all = multiSignups();
-    const list = ms2.clashOnly ? all.filter(p => p.clash) : all;
+    const list = ms2.everyone ? all : all.filter(p => p.clash);
     const nClash = all.filter(p => p.clash).length;
-    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Signed up more than once</h1><p>Everyone signed up to two or more ${ms2.size ? ms2.size + '-man ' : ''}raids in the next ${ms2.days} days, in game and on Discord, with the character, class and spec for each. Raids that start within ${CLASH_H} hours of each other are marked <span class="pill r">Clash</span>.</p></div>
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Signed up more than once</h1><p>${ms2.everyone ? 'Everyone signed up to two or more' : 'People with a lockout clash: signed up to two or more'} ${ms2.size ? ms2.size + '-man ' : ''}raids in the next ${ms2.days} days, in game and on Discord, with the character, class and spec for each. Being on a 40, a 20 and a 10 is fine. A <span class="pill r">Clash</span> is the same character signed up to two raids of the same size in one lockout week (it resets ${esc(resetText())} your time). Different characters don't clash: lockouts are per character.</p></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0">
         <a class="btn" href="#/raids">&larr; Raids</a>
         ${[3, 7, 14].map(d => `<button class="btn ${ms2.days === d ? 'gold' : ''}" data-days="${d}">Next ${d} days</button>`).join('')}
         <span class="sub" style="margin-left:6px">Size</span>${[[0, 'All'], [40, '40-man'], [20, '20-man'], [10, '10-man']].map(([n, l]) => `<button class="btn ${ms2.size === n ? 'gold' : ''}" data-size="${n}">${l}</button>`).join('')}
-        <button class="btn ${ms2.clashOnly ? 'gold' : ''}" id="mclash">Clashes only (${nClash})</button>
+        <button class="btn ${ms2.everyone ? 'gold' : ''}" id="mclash">${ms2.everyone ? 'Showing everyone on 2+ raids' : 'Show everyone on 2+ raids'} (${all.length})</button>
         <span class="sub" style="margin-left:auto">${all.length} people · ${nClash} with a clash</span></div>
       ${list.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));margin-bottom:40px">${list.map(p => `<div class="card multi ${p.clash ? 'clash' : ''}">
         <div style="display:flex;align-items:center;gap:8px"><h3 style="font-size:16px">${p.main ? who(p.main) : esc(p.label)}</h3>${p.main ? '' : '<span class="src d" title="Discord name, not matched to a guild member">Discord name</span>'}
@@ -503,10 +515,11 @@ footer a{color:var(--muted);text-decoration:underline}
           <td><a href="#/raids/${x.r.id}" class="ell" style="display:block;max-width:220px;color:var(--text)">${esc(x.r.title)}</a>${srcTag(x.r)}${sizeOf(x.r) ? ` <span class="pill m">${sizeOf(x.r)}-man</span>` : ''}</td>
           <td><span style="color:${CLASS[x.cls] || '#bbb'};font-weight:600">${esc(x.name)}</span><div class="sub">${esc(CLASSNAME[x.cls] || '')}${x.spec ? ' · ' + esc(x.spec) : ''}</div></td>
           <td class="sub">${ROLEWORD[x.role] || ''}</td></tr>`).join('')}</tbody></table></div>`).join('')}</div>`
-        : `<div class="panel empty" style="margin-bottom:40px">${ms2.clashOnly ? 'No clashes in this window.' : 'Nobody is signed up to more than one raid in this window.'}</div>`}`;
+        : `<div class="panel empty" style="margin-bottom:40px">${ms2.everyone ? 'Nobody is signed up to more than one raid in this window.' : 'No clashes: nobody has the same character in two raids of the same size in one lockout week.'}</div>`}`;
     app.querySelectorAll('[data-days]').forEach(b => b.onclick = () => { ms2.days = +b.dataset.days; pageMulti(); });
     app.querySelectorAll('[data-size]').forEach(b => b.onclick = () => { ms2.size = +b.dataset.size; pageMulti(); });
-    document.getElementById('mclash').onclick = () => { ms2.clashOnly = !ms2.clashOnly; pageMulti(); };
+    document.getElementById('mclash').onclick = () => { ms2.everyone = !ms2.everyone; pageMulti(); };
+
   }
 
   function pageRaids(id) {
@@ -524,7 +537,7 @@ footer a{color:var(--muted);text-decoration:underline}
     const md = d => d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
     const nextRaid = raids.find(r => dayKey(r.at) > raidState.day);
     const rhStamp = stamp().replace('</div>', rhInfo ? ` · Discord raids from <b>Raid-Helper</b>, changed <b>${ago(rhInfo.updated)}</b></div>` : '</div>');
-    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>${rhInfo ? '<span class="src g">In game</span> raids are posted with Guild Muster: sign up in game. <span class="src d">Discord</span> raids are Raid-Helper posts: sign up on Discord.' : 'Raids posted in game with Guild Muster: sign up in game.'} Days are in your time.</p>${(() => { const a = multiSignups(); const c = a.filter(p => p.clash).length; return a.length ? `<a class="btn" style="margin-top:10px" href="#/raids/multi">Signed up more than once: ${a.length}${c ? ` <span class="pill r" style="margin-left:4px">${c} clash${c === 1 ? '' : 'es'}</span>` : ''}</a>` : ''; })()}</div>
+    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>${rhInfo ? '<span class="src g">In game</span> raids are posted with Guild Muster: sign up in game. <span class="src d">Discord</span> raids are Raid-Helper posts: sign up on Discord.' : 'Raids posted in game with Guild Muster: sign up in game.'} Days are in your time.</p>${(() => { const a = multiSignups(); const c = a.filter(p => p.clash).length; return a.length ? `<a class="btn" style="margin-top:10px" href="#/raids/multi">${c ? `<span class="pill r" style="margin-right:6px">${c} clash${c === 1 ? '' : 'es'}</span>Same character, same size, same lockout week` : 'Signed up more than once: no clashes'}</a>` : ''; })()}</div>
       <div class="wk"><div class="ctl"><b>${md(wk0)} - ${md(days[6])}</b><div><a href="#/raids/d-${dayKey(addDays(dayD, -7))}" title="Previous week">&lt;</a><a href="#/raids/d-${dayKey(addDays(dayD, 7))}" title="Next week">&gt;</a><a href="#/raids/d-${today}">Today</a></div></div>
         ${days.map(d => { const k = dayKey(d), n = onDay(k).length; return `<a class="day ${k === raidState.day ? 'on' : ''} ${n ? '' : 'none'}" href="#/raids/d-${k}"><div class="k">${k === today ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' })}</div><b>${d.getDate()}</b><div class="n">${n ? n + ' raid' + (n === 1 ? '' : 's') : 'no raids'}</div></a>`; }).join('')}</div>
       <div class="cols raidcols">
