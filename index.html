@@ -156,6 +156,13 @@ select.input{padding:9px 10px}
 .happening{color:var(--green);font-weight:600;letter-spacing:.5px;margin:12px 0 8px}
 @media (max-width:900px){.join2,.guide,.cols2{grid-template-columns:minmax(0,1fr)}.toc{position:static;flex-direction:row;flex-wrap:wrap}.toc a{padding:4px 8px}}
 /* signed up more than once */
+.mrows{margin-top:8px}
+.mrow{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,.9fr) 64px;gap:4px 10px;padding:7px 8px;border-top:1px solid #15181d;align-items:start;min-width:0}
+.mrow.cl{background:#1a0a08}
+.mrow .mo{text-align:right}
+.mt{display:block}
+@media (max-width:600px){.mrow{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"w o" "r r" "c c"}.mw{grid-area:w}.mo{grid-area:o}.mr{grid-area:r}.mc{grid-area:c}.mt{display:inline}.mt::before{content:"· "}}
+
 .multi.clash{border-color:#5a1a14}
 .multi tr.cl td{background:#1a0a08}
 .multi .rtable td{padding:6px 8px}
@@ -488,7 +495,7 @@ footer a{color:var(--muted);text-decoration:underline}
         const a = p.list[i], b = p.list[j];
         // a clash: the same character in two raids of the same size in one lockout week
         const sa = sizeOf(a.r);
-        if (a.r.id !== b.r.id && sa && sa === sizeOf(b.r) && squash(a.name) === squash(b.name) && lockWeek(a.r.at) === lockWeek(b.r.at)) { a.clash = b.clash = p.clash = true; }
+        if (a.r.id !== b.r.id && sa && sa === sizeOf(b.r) && squash(a.name) === squash(b.name) && (!a.cls || !b.cls || a.cls === b.cls) && lockWeek(a.r.at) === lockWeek(b.r.at)) { a.clash = b.clash = p.clash = true; }
       }
       p.raids = ids.size;
       out.push(p);
@@ -510,11 +517,11 @@ footer a{color:var(--muted);text-decoration:underline}
       ${list.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(440px,100%),1fr));margin-bottom:40px">${list.map(p => `<div class="card multi ${p.clash ? 'clash' : ''}">
         <div style="display:flex;align-items:center;gap:8px"><h3 style="font-size:16px">${p.main ? who(p.main) : esc(p.label)}</h3>${p.main ? '' : '<span class="src d" title="Discord name, not matched to a guild member">Discord name</span>'}
           <span class="sub" style="margin-left:auto">${p.raids} raids</span>${p.clash ? '<span class="pill r">Clash</span>' : ''}</div>
-        <table class="rtable" style="margin-top:8px"><tbody>${p.list.map(x => `<tr class="${x.clash ? 'cl' : ''}">
-          <td style="white-space:nowrap" class="sub">${x.r.at.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })}<br>${x.r.at.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}</td>
-          <td><a href="#/raids/${x.r.id}" class="ell" style="display:block;max-width:220px;color:var(--text)">${esc(x.r.title)}</a>${srcTag(x.r)}${sizeOf(x.r) ? ` <span class="pill m">${sizeOf(x.r)}-man</span>` : ''}</td>
-          <td><span style="color:${CLASS[x.cls] || '#bbb'};font-weight:600">${esc(x.name)}</span><div class="sub">${esc(CLASSNAME[x.cls] || '')}${x.spec ? ' · ' + esc(x.spec) : ''}</div></td>
-          <td class="sub">${ROLEWORD[x.role] || ''}</td></tr>`).join('')}</tbody></table></div>`).join('')}</div>`
+        <div class="mrows">${p.list.map(x => `<div class="mrow ${x.clash ? 'cl' : ''}">
+          <div class="mw sub">${x.r.at.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })} <span class="mt">${x.r.at.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })}</span></div>
+          <div class="mr"><a href="#/raids/${x.r.id}" class="ell" style="display:block;color:var(--text)">${esc(x.r.title)}</a>${srcTag(x.r)}${sizeOf(x.r) ? ` <span class="pill m">${sizeOf(x.r)}-man</span>` : ''}</div>
+          <div class="mc"><span style="color:${CLASS[x.cls] || '#bbb'};font-weight:600">${esc(x.name)}</span><div class="sub">${esc(CLASSNAME[x.cls] || '')}${x.spec ? ' · ' + esc(x.spec) : ''}</div></div>
+          <div class="mo sub">${ROLEWORD[x.role] || ''}</div></div>`).join('')}</div></div>`).join('')}</div>`
         : `<div class="panel empty" style="margin-bottom:40px">${ms2.everyone ? 'Nobody is signed up to more than one raid in this window.' : 'No clashes: nobody has the same character in two raids of the same size in one lockout week.'}</div>`}`;
     app.querySelectorAll('[data-days]').forEach(b => b.onclick = () => { ms2.days = +b.dataset.days; pageMulti(); });
     app.querySelectorAll('[data-size]').forEach(b => b.onclick = () => { ms2.size = +b.dataset.size; pageMulti(); });
