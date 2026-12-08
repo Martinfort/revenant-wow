@@ -207,9 +207,17 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:12px;padding:
 footer a{color:var(--muted);text-decoration:underline}
 @media (max-width:900px){.cols,.hero,.raidcols{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.roles,.groups{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{grid-template-columns:repeat(2,minmax(0,1fr))}.brand span{display:none}}
 @media (max-width:560px){.rtable td,.rtable th{padding:8px 7px}.rtable tr.alt td:first-child{padding-left:20px}.bar{height:auto;flex-wrap:wrap;padding:10px 16px;gap:6px}nav{margin-left:0;width:100%}.grid{grid-template-columns:minmax(0,1fr)}.hide-sm{display:none}.ph .r{font-size:11px}}
-.hbw{outline:none;border-radius:6px;cursor:default}.hbw:hover,.hbw:focus{background:rgba(255,255,255,.03)}
-.hbx{display:none;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted);padding:2px 0 8px}.hbw:hover .hbx,.hbw:focus .hbx{display:flex}
-.hbx span{display:inline-flex;align-items:center;gap:5px}.hbx i{width:9px;height:9px;border-radius:2px;display:inline-block}.hbx b{color:var(--text)}.hbx em{font-style:normal;opacity:.7}
+.lvt{font-size:13px}.lvh,.lvr{display:grid;grid-template-columns:minmax(0,1.7fr) repeat(5,minmax(0,.55fr));gap:4px;align-items:center}
+.lvh{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.05em;padding:0 0 6px;border-bottom:1px solid var(--line)}.lvh span:not(:first-child){text-align:center}
+.lvr{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.04);color:var(--text);text-decoration:none;border-radius:4px}a.lvr:hover{background:rgba(255,255,255,.04)}
+.lvc{display:flex;flex-direction:column;gap:4px;min-width:0;padding-left:4px}.lvc b{font-weight:600}
+.lvbar{display:flex;height:4px;border-radius:2px;overflow:hidden;background:#14171b;width:92%}.lvbar i{display:block;height:100%}
+.lvr .n{text-align:center;border-radius:4px;padding:3px 0;font-variant-numeric:tabular-nums}.lvr .n.z{color:var(--dim)}.lvr .tot{font-weight:700}
+.lvf{border-bottom:0;border-top:1px solid var(--line);margin-top:2px;color:var(--muted)}.lvf b{color:var(--text)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.chip{background:var(--panel2);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:4px 11px;font-size:12px;cursor:pointer;font:inherit;font-size:12px}
+.chip.on{border-color:var(--hi);color:var(--gold);background:rgba(168,118,30,.15)}
+.pr2{color:var(--dim);font-size:11px;margin-top:2px}
+@media (max-width:560px){.cu .nm.ell,.cu .sub.ell{white-space:normal}nav{flex-wrap:wrap;overflow:visible}nav a{padding:6px 9px;font-size:13px}.lvh,.lvr{grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,.6fr))}}
 </style>
 <script>const whTooltips = { colorLinks: false, iconizeLinks: false, renameLinks: false };</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" defer></script>
@@ -308,6 +316,7 @@ footer a{color:var(--muted);text-decoration:underline}
     d.setHours(+m[3], +m[4], 0, 0);
     return d;
   }
+  const fmtS = d => d.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   const fmt = (d, tz) => d.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: tz });
   const localTZ = (() => { try { return new Intl.DateTimeFormat(undefined, { timeZoneName: 'short' }).formatToParts(new Date()).find(p => p.type === 'timeZoneName').value; } catch (e) { return 'Local'; } })();
   const both = d => `${fmt(d, D.serverTZ)} Server (${D.serverTZLabel}) <span class="sub">· ${fmt(d)} Local (${localTZ})</span>`;
@@ -397,11 +406,11 @@ footer a{color:var(--muted);text-decoration:underline}
           ${next.at <= new Date(NOW) ? '<div class="happening">HAPPENING NOW</div>' : `<div class="count"><div><b>${u.dd}</b><span>days</span></div><div><b>${u.hh}</b><span>hours</span></div><div><b>${u.mm}</b><span>min</span></div></div>`}
           <div class="sub">${next.type === 'raid' ? `${count(next)}${next.size ? ' / ' + next.size : ''} signed up · led by ${esc(next.leader)}` : `${next.going.length} going · hosted by ${esc(next.host)}`}</div>
           <div style="margin-top:12px"><a class="btn gold" href="#/${next.type === 'raid' ? 'raids/' + next.id : 'events'}">See the ${next.type}</a></div>` : '<div class="empty">Nothing planned yet.</div>'}</div>
-        <div class="panel"><div class="ph">Coming up<a class="r" href="#/raids">All raids &rarr;</a></div>
+        <div class="panel cu"><div class="ph">Coming up<a class="r" href="#/raids">All raids &rarr;</a></div>
           ${upcoming.slice(0, 5).map(x => `
             <a class="row" href="#/${x.type === 'raid' ? 'raids/' + x.id : 'events'}"><span class="pill ${x.type === 'raid' ? (x.kind === 'PvP' ? 'r' : 'o') : 'b'}">${x.type === 'raid' ? esc(x.kind) : 'Event'}</span>
-              <div class="grow"><div class="nm ell">${esc(x.title)}</div><div class="sub ell">${x.type === 'raid' ? srcTag(x) : ''}${fmt(x.at, D.serverTZ)} Server · ${fmt(x.at)} Local</div></div>
-              <span class="sub">${x.type === 'raid' ? (count(x) + (x.size ? '/' + x.size : ' signed up')) : x.going.length + ' going'}</span></a>`).join('')}
+              <div class="grow"><div class="nm ell">${esc(x.title)}</div><div class="sub ell" title="${esc(fmt(x.at, D.serverTZ))} server time">${x.type === 'raid' ? srcTag(x) : ''}${fmtS(x.at)} <span style="opacity:.7">your time</span></div></div>
+              <span class="sub" style="white-space:nowrap">${x.type === 'raid' ? (count(x) + (x.size ? '/' + x.size : ' signed')) : x.going.length + ' going'}</span></a>`).join('')}
         </div>
       </div>
       ${(D.fundraisers || []).filter(f => f.open).slice(0, 1).map(f => { const nt = nextTarget(f); const top = nt ? nt[0] : 0; const next = nt && (f.total || 0) < nt[0] ? nt : null; return `<a class="panel" href="#/fundraisers" style="display:block;padding:14px;margin:0 0 16px">
@@ -682,12 +691,21 @@ footer a{color:var(--muted);text-decoration:underline}
 
   // ---------------------------------------------------------------- Roster
   const rstate = { q: '', cls: 'all', role: 'all' };
+  const SECONDARY = ['Cooking', 'First Aid', 'Fishing', 'Lockpicking', 'Poisons'];
+  const skillTxt = (r, mx) => +r >= +mx && +mx >= 300 ? `<b style="color:var(--gold);font-weight:600">${r}</b>` : `${r}<span class="sub">/${mx}</span>`;
+  function profCell(m) {
+    const main = m.profs.filter(p => !SECONDARY.includes(p[0])), sec = m.profs.filter(p => SECONDARY.includes(p[0]));
+    if (!m.profs.length) return '<span class="sub">-</span>';
+    return `<div style="font-size:12px;line-height:1.5">${main.map(([p, r, mx]) => `<span style="white-space:nowrap"><a href="#/crafting/find" data-prof="${esc(p)}">${esc(p)}</a> ${skillTxt(r, mx)}</span>`).join(' &middot; ') || ''}</div>
+      ${sec.length ? `<div class="pr2">${sec.map(([p, r]) => `<span style="white-space:nowrap">${esc(p)} ${r}</span>`).join(' &middot; ')}</div>` : ''}`;
+  }
   function pageRoster(key) {
     const draw = () => {
       const q = fold(rstate.q);
       const mains = D.members.filter(m => !m.alt);
       const altsOf = k => D.members.filter(m => m.alt === k);
-      const match = m => (!q || fold(m.name).includes(q) || fold(m.rank).includes(q) || m.profs.some(p => fold(p[0]).includes(q))) && (rstate.cls === 'all' || m.class === rstate.cls) && (rstate.role === 'all' || m.role === rstate.role || m.flex === rstate.role);
+      const match = m => (!q || fold(m.name).includes(q) || fold(m.rank).includes(q) || m.profs.some(p => fold(p[0]).includes(q))) && (rstate.cls === 'all' || m.class === rstate.cls) && (rstate.role === 'all' || m.role === rstate.role || m.flex === rstate.role)
+        && (!rstate.l60 || +m.level >= 60) && (!rstate.on || online(m)) && (!rstate.addon || m.addon) && (!rstate.ready || m.ready);
       const rows = [];
       mains.sort((a, b) => !!b.online - !!a.online || a.name.localeCompare(b.name)).forEach(m => {
         const alts = altsOf(m.key);
@@ -697,6 +715,8 @@ footer a{color:var(--muted);text-decoration:underline}
       let cut = rows.length;
       if (rows.length > lim) { cut = lim; while (cut < rows.length && rows[cut][1]) cut++; }   // never split a main from its alts
       const more = rows.length - cut;
+      const shown = rows.filter(r => match(r[0])).length;
+      const cnt = document.getElementById('rcount'); if (cnt) cnt.textContent = `${shown} character${shown === 1 ? '' : 's'}`;
       document.getElementById('rmore').innerHTML = more > 0 ? `<button class="btn" id="rmb">Show more (${more} left)</button>` : '';
       const rb = document.getElementById('rmb'); if (rb) rb.onclick = () => { rstate.show = lim + 160; draw(); };
       document.getElementById('rt').innerHTML = rows.slice(0, cut).map(([m, isAlt]) => { const url = armory(m); return `<tr class="${isAlt ? 'alt' : ''}" id="m-${m.key}" ${m.key === key ? 'style="outline:1px solid var(--hi)"' : ''}>
@@ -706,19 +726,23 @@ footer a{color:var(--muted);text-decoration:underline}
           <div class="sub" style="margin-top:2px">${m.level} ${CLASSNAME[m.class]} · ${esc(m.rank)}</div></td>
         <td class="hide-sm">${ROLE[m.role] || ''}${m.flex ? `<div class="sub">also ${ROLE[m.flex]}</div>` : ''}</td>
         <td class="hide-sm">${m.ready ? '<span class="pill g">Raid ready</span>' : m.level === 60 ? '<span class="pill m">Not yet</span>' : ''}${attLine(m)}${(m.gear || []).length ? `<div class="sub" style="margin-top:3px"><a href="#/member/${m.key}">Gear saved</a> ${m.gearAt ? ago(m.gearAt) : ''}</div>` : ''}</td>
-        <td>${m.profs.map(([p, r, mx]) => `<div style="font-size:12px"><a href="#/crafting/find" data-prof="${esc(p)}">${esc(p)}</a> <span class="sub">${r}/${mx}</span></div>`).join('') || '<span class="sub">-</span>'}</td>
+        <td>${profCell(m)}</td>
         <td class="hide-sm sub">${m.locks.length ? 'Saved: ' + m.locks.map(l => esc(Array.isArray(l) ? l[0] : l)).join(', ') : ''}${m.kudos ? `<div>${m.kudos} kudos</div>` : ''}</td>
-        <td style="text-align:right">${url ? `<a class="arm" href="${url}" target="_blank" rel="noopener">Armory &#8599;</a>` : '<span class="arm" title="Paste the official armory link format into armoryUrl to turn these on" style="opacity:.5">Armory &#8599;</span>'}<div class="sub" style="margin-top:4px">${online(m) ? '<span style="color:var(--green)">online</span>' : esc(m.seen)}</div></td></tr>`; }).join('') || '<tr><td colspan="6" class="empty">Nobody matches.</td></tr>';
+        <td class="hide-sm" style="text-align:right">${url ? `<a class="arm" href="${url}" target="_blank" rel="noopener">Armory &#8599;</a>` : '<span class="arm" title="Paste the official armory link format into armoryUrl to turn these on" style="opacity:.5">Armory &#8599;</span>'}<div class="sub" style="margin-top:4px">${online(m) ? '<span style="color:var(--green)">online</span>' : esc(m.seen)}</div></td></tr>`; }).join('') || '<tr><td colspan="6" class="empty">Nobody matches.</td></tr>';
       document.querySelectorAll('[data-prof]').forEach(a => a.onclick = () => { cstate.prof = a.dataset.prof; cstate.q = ''; });
     };
     app.innerHTML = `${stamp()}<div class="pagehead"><h1>Roster</h1><p>Everyone in the guild, mains with their alts. Click a name for their gear, attunements, talents, lockouts and loot.</p></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><input class="input" id="rq" style="flex:1;min-width:200px" placeholder="Name, rank or profession" value="${esc(rstate.q)}">
         <select class="input" id="rc"><option value="all">All classes</option>${Object.entries(CLASSNAME).map(([k, v]) => `<option value="${k}" ${rstate.cls === k ? 'selected' : ''}>${v}</option>`).join('')}</select>
         <select class="input" id="rr"><option value="all">All roles</option>${Object.entries(ROLE).map(([k, v]) => `<option value="${k}" ${rstate.role === k ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
-      <div class="panel tbl" style="margin:16px 0 40px"><table class="rtable"><thead><tr><th>Character</th><th class="hide-sm">Role</th><th class="hide-sm">Raid ready</th><th>Professions</th><th class="hide-sm">Lockouts</th><th></th></tr></thead><tbody id="rt"></tbody></table><div id="rmore" class="sec" style="text-align:center"></div></div>`;
+      <div class="chips">${[['l60', 'Level 60'], ['on', 'Online'], ['ready', 'Raid ready'], ['addon', 'Uses Guild Muster']].map(([k, l]) => `<button class="chip${rstate[k] ? ' on' : ''}" data-chip="${k}">${l}</button>`).join('')}
+        ${rstate.cls !== 'all' || rstate.role !== 'all' || rstate.q || rstate.l60 || rstate.on || rstate.ready || rstate.addon ? '<button class="chip" id="rclear">Clear filters</button>' : ''}<span class="sub" id="rcount" style="margin-left:auto;align-self:center"></span></div>
+      <div class="panel tbl" style="margin:16px 0 40px"><table class="rtable"><thead><tr><th>Character</th><th class="hide-sm">Role</th><th class="hide-sm">Raid ready</th><th>Professions</th><th class="hide-sm">Lockouts</th><th class="hide-sm"></th></tr></thead><tbody id="rt"></tbody></table><div id="rmore" class="sec" style="text-align:center"></div></div>`;
     document.getElementById('rq').addEventListener('input', e => { rstate.q = e.target.value; rstate.show = 80; draw(); });
     document.getElementById('rc').onchange = e => { rstate.cls = e.target.value; rstate.show = 80; draw(); };
     document.getElementById('rr').onchange = e => { rstate.role = e.target.value; rstate.show = 80; draw(); };
+    document.querySelectorAll('[data-chip]').forEach(b => b.onclick = () => { const k = b.dataset.chip; rstate[k] = !rstate[k]; rstate.show = 80; pageRoster(); });
+    const rcl = document.getElementById('rclear'); if (rcl) rcl.onclick = () => { Object.assign(rstate, { cls: 'all', role: 'all', q: '', l60: false, on: false, ready: false, addon: false, show: 80 }); pageRoster(); };
     if (key) { const all = D.members.filter(m => !m.alt).length; rstate.show = Math.max(rstate.show || 80, all + 50); }
     draw();
     if (key) { const el = document.getElementById('m-' + key); if (el) el.scrollIntoView({ block: 'center' }); }
@@ -917,8 +941,8 @@ footer a{color:var(--muted);text-decoration:underline}
         ${fam.length ? `<p class="sub" style="margin-top:4px">${main && main.key !== m.key ? 'Alt of ' : 'Alts: '}${fam.map(x => who(x.key)).join(', ')}</p>` : ''}</div>
       <div class="cols mem">
         <div>
-          <div class="panel"><div class="ph">Gear${m.gearAt ? `<span class="r">saved ${ago(m.gearAt)}</span>` : ''}</div>
-            ${arr(m.gear).length ? `<div class="gear">${SLOTORDER.map(sl => { const g = gear[sl]; return `<div class="gs"><span class="sub">${SLOTNAME[sl]}</span>${g ? itemLink(g[1], g[2], g[2] ? ' <span class="sub" title="enchanted">&#10022;</span>' : '', g[3], g[4]) : '<span class="sub">-</span>'}</div>`; }).join('')}</div>`
+          <div class="panel"><div class="ph">Gear${(() => { const g = gearOf(m); return g ? `<span class="r">${g.score ? `gear score <b style="color:var(--text)">${g.score}</b> · ` : ''}${g.ench ? `${g.enchDone}/${g.ench} enchanted · ` : ''}saved ${m.gearAt ? ago(m.gearAt) : ''}</span>` : (m.gearAt ? `<span class="r">saved ${ago(m.gearAt)}</span>` : ''); })()}</div>
+            ${arr(m.gear).length ? `<div class="gear">${SLOTORDER.map(sl => { const g = gear[sl]; return `<div class="gs"><span class="sub">${SLOTNAME[sl]}${g && +g[5] ? ` <span style="float:right;color:var(--dim)" title="item level">${g[5]}</span>` : ''}</span>${g ? itemLink(g[1], g[2], g[2] ? ' <span class="sub" title="enchanted">&#10022;</span>' : (ENCHANTABLE.includes(+sl) ? ' <span style="color:var(--orange);font-size:11px" title="not enchanted">no enchant</span>' : ''), g[3], g[4]) : '<span class="sub">-</span>'}</div>`; }).join('')}</div>`
               : `<div class="sec sub">${m.addon ? 'No gear saved yet. It saves when they log in with Guild Muster.' : 'Not running Guild Muster, so no gear is saved.'}</div>`}</div>
           <div class="panel" style="margin-top:16px"><div class="ph">Loot</div>${arr(m.loot).length ? arr(m.loot).map(l => `<div class="row"><div class="grow">${itemLink(l[0], 0, '', l[4], l[5])}${l[3] ? ` <span class="pill o" style="margin-left:6px">${esc(String(l[3]).replace(/,/g, ' · '))}</span>` : ''}<div class="sub">${esc(l[2] || '')}</div></div><span class="sub">${l[1] ? new Date(l[1] * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : ''}</span></div>`).join('') : '<div class="sec sub">No loot recorded.</div>'}</div>
         </div>
@@ -1032,13 +1056,17 @@ footer a{color:var(--muted);text-decoration:underline}
           <div class="sub" style="margin-top:10px">Enough for <b style="color:var(--text)">${fit40}</b> 40-man and <b style="color:var(--text)">${fit20}</b> 20-man raid${fit20 === 1 ? '' : 's'} at once by role.${noRole ? ` ${noRole} we can't place.` : ''}</div>
           <div class="sub" style="margin-top:4px">Roles: ${how.set} set in Guild Muster, ${how.signup} from raid signups, ${how.talents} from talents, ${how.class} from class alone. Feral druids count as melee.</div></div></div>
         <div class="panel"><div class="ph">Level spread by class<span class="r">mains</span></div><div class="sec">
-          <div class="sub" style="margin-bottom:8px">${BANDS.map(([, , l], i) => `<span style="display:inline-flex;align-items:center;gap:4px;margin-right:10px"><i style="width:10px;height:10px;border-radius:2px;background:${bandCol[i]};display:inline-block"></i>${l}</span>`).join('')}</div>
-          ${spread.map(x => { const tot = x.b.reduce((a, b) => a + b, 0); return `<div class="hbw" tabindex="0"><div class="hb"><span class="hl" style="color:${CLASS[x.c]}">${CLASSNAME[x.c]}</span><div class="ht" style="display:flex">${x.b.map((n, i) => n ? `<i style="width:${n / spreadMax * 100}%;background:${bandCol[i]}" title="${BANDS[i][2]}: ${n}"></i>` : '').join('')}</div><b>${tot}</b></div>
-            <div class="hbx">${x.b.map((n, i) => `<span><i style="background:${bandCol[i]}"></i>${BANDS[i][2]} <b>${n}</b> <em>${tot ? Math.round(n / tot * 100) : 0}%</em></span>`).join('')}</div></div>`; }).join('')}
-          <div class="sub" style="margin-top:6px">Bars show each class's mains by level band; the number is the total. Hover a class (tap on a phone) for the counts.</div></div></div>
+          ${(() => { const rows = spread.map(x => ({ ...x, tot: x.b.reduce((a, b) => a + b, 0) })).filter(x => x.tot).sort((a, b) => b.b[3] - a.b[3] || b.tot - a.tot);
+            const all = [0, 1, 2, 3].map(i => rows.reduce((a, x) => a + x.b[i], 0)), allT = all.reduce((a, b) => a + b, 0);
+            const cell = (n, tot, i) => `<span class="n${n ? '' : ' z'}" style="background:${n ? (i === 3 ? `rgba(255,184,56,${(.08 + .5 * n / Math.max(1, tot)).toFixed(2)})` : `rgba(140,150,165,${(.05 + .35 * n / Math.max(1, tot)).toFixed(2)})`) : 'transparent'}">${n || '-'}</span>`;
+            const stackBar = b => { const t = Math.max(1, b.reduce((a, c) => a + c, 0)); return `<i class="lvbar">${[3, 2, 1, 0].map(i => b[i] ? `<i style="width:${b[i] / t * 100}%;background:${bandCol[i]}"></i>` : '').join('')}</i>`; };
+            return `<div class="lvt"><div class="lvh"><span>Class</span><span>60</span><span>40-59</span><span>20-39</span><span>1-19</span><span>Total</span></div>
+              ${rows.map(x => `<a class="lvr" href="#/roster" data-cls="${x.c}" title="Show ${esc(CLASSNAME[x.c])} on the roster"><span class="lvc"><b style="color:${CLASS[x.c]}">${CLASSNAME[x.c]}</b>${stackBar(x.b)}</span>${[3, 2, 1, 0].map(i => cell(x.b[i], x.tot, i)).join('')}<span class="n tot">${x.tot}</span></a>`).join('')}
+              <div class="lvr lvf"><span class="lvc"><b>All classes</b>${stackBar(all)}</span>${[3, 2, 1, 0].map(i => `<span class="n">${all[i]}</span>`).join('')}<span class="n tot">${allT}</span></div></div>
+              <div class="sub" style="margin-top:8px">Mains by level. ${allT ? Math.round(all[3] / allT * 100) : 0}% are level 60. Click a class to see them on the roster.</div></div></div>`; })()}
       </div>
       <div class="panel" style="margin-top:16px"><div class="ph">Attunements<span class="r">level 60 mains</span></div>
-        <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));padding:14px">${funnel.map(f => `<div class="card" style="padding:12px">
+        <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));padding:14px;margin:0">${funnel.map(f => `<div class="card" style="padding:12px">
           <h3 style="font-size:15px">${esc(f.a.name)}</h3>
           ${hbar(m60.length, m60.length, '#59606b', 'Level 60')}${hbar(f.att.length, m60.length, 'var(--gold)', 'Attuned')}${hbar(f.ver.length, m60.length, 'var(--green)', 'Verified')}
           <div class="sub" style="margin-top:6px">Attuned by role: ${roles.map(r => `${ROLE[r]} ${f.rolesA[r]}`).join(' · ')}</div>
@@ -1061,6 +1089,7 @@ footer a{color:var(--muted);text-decoration:underline}
         <div class="panel"><div class="ph">Lowest gear scores<span class="r">gear these first</span></div>${sorted.slice(-10).reverse().map(x => `<a class="row" href="#/member/${x.m.key}"><div class="grow"><span style="color:${CLASS[x.m.class]};font-weight:600">${esc(x.m.name)}</span> <span class="sub">${ROLE[roleOf(x.m)[0]] || ''}</span></div><b>${x.g.score}</b></a>`).join('') || '<div class="sec sub">No scores yet.</div>'}</div>
         <div class="panel"><div class="ph">Missing enchants<span class="r">level 60 mains</span></div>${needEnch.slice(0, 12).map(x => `<a class="row" href="#/member/${x.m.key}"><div class="grow"><span style="color:${CLASS[x.m.class]};font-weight:600">${esc(x.m.name)}</span><div class="sub ell">${x.g.missing.join(', ')}</div></div><span class="sub">${x.g.enchDone}/${x.g.ench}</span></a>`).join('') || '<div class="sec sub">Everyone with gear saved is fully enchanted.</div>'}</div>
       </div>` : '<div style="height:40px"></div>'}`;
+    document.querySelectorAll('[data-cls]').forEach(a => a.onclick = () => { rstate.cls = a.dataset.cls; rstate.q = ''; rstate.show = 80; });
   }
 
   // ---------------------------------------------------------------- Money and small helpers
