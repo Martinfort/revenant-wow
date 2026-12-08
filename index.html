@@ -207,6 +207,9 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:12px;padding:
 footer a{color:var(--muted);text-decoration:underline}
 @media (max-width:900px){.cols,.hero,.raidcols{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.roles,.groups{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{grid-template-columns:repeat(2,minmax(0,1fr))}.brand span{display:none}}
 @media (max-width:560px){.rtable td,.rtable th{padding:8px 7px}.rtable tr.alt td:first-child{padding-left:20px}.bar{height:auto;flex-wrap:wrap;padding:10px 16px;gap:6px}nav{margin-left:0;width:100%}.grid{grid-template-columns:minmax(0,1fr)}.hide-sm{display:none}.ph .r{font-size:11px}}
+.hbw{outline:none;border-radius:6px;cursor:default}.hbw:hover,.hbw:focus{background:rgba(255,255,255,.03)}
+.hbx{display:none;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted);padding:2px 0 8px}.hbw:hover .hbx,.hbw:focus .hbx{display:flex}
+.hbx span{display:inline-flex;align-items:center;gap:5px}.hbx i{width:9px;height:9px;border-radius:2px;display:inline-block}.hbx b{color:var(--text)}.hbx em{font-style:normal;opacity:.7}
 </style>
 <script>const whTooltips = { colorLinks: false, iconizeLinks: false, renameLinks: false };</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" defer></script>
@@ -1030,8 +1033,9 @@ footer a{color:var(--muted);text-decoration:underline}
           <div class="sub" style="margin-top:4px">Roles: ${how.set} set in Guild Muster, ${how.signup} from raid signups, ${how.talents} from talents, ${how.class} from class alone. Feral druids count as melee.</div></div></div>
         <div class="panel"><div class="ph">Level spread by class<span class="r">mains</span></div><div class="sec">
           <div class="sub" style="margin-bottom:8px">${BANDS.map(([, , l], i) => `<span style="display:inline-flex;align-items:center;gap:4px;margin-right:10px"><i style="width:10px;height:10px;border-radius:2px;background:${bandCol[i]};display:inline-block"></i>${l}</span>`).join('')}</div>
-          ${spread.map(x => { const tot = x.b.reduce((a, b) => a + b, 0); return `<div class="hb"><span class="hl" style="color:${CLASS[x.c]}">${CLASSNAME[x.c]}</span><div class="ht" style="display:flex">${x.b.map((n, i) => n ? `<i style="width:${n / spreadMax * 100}%;background:${bandCol[i]}" title="${BANDS[i][2]}: ${n}"></i>` : '').join('')}</div><b>${tot}</b></div>`; }).join('')}
-          <div class="sub" style="margin-top:6px">Bars show each class's mains by level band; the number is the total.</div></div></div>
+          ${spread.map(x => { const tot = x.b.reduce((a, b) => a + b, 0); return `<div class="hbw" tabindex="0"><div class="hb"><span class="hl" style="color:${CLASS[x.c]}">${CLASSNAME[x.c]}</span><div class="ht" style="display:flex">${x.b.map((n, i) => n ? `<i style="width:${n / spreadMax * 100}%;background:${bandCol[i]}" title="${BANDS[i][2]}: ${n}"></i>` : '').join('')}</div><b>${tot}</b></div>
+            <div class="hbx">${x.b.map((n, i) => `<span><i style="background:${bandCol[i]}"></i>${BANDS[i][2]} <b>${n}</b> <em>${tot ? Math.round(n / tot * 100) : 0}%</em></span>`).join('')}</div></div>`; }).join('')}
+          <div class="sub" style="margin-top:6px">Bars show each class's mains by level band; the number is the total. Hover a class (tap on a phone) for the counts.</div></div></div>
       </div>
       <div class="panel" style="margin-top:16px"><div class="ph">Attunements<span class="r">level 60 mains</span></div>
         <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));padding:14px">${funnel.map(f => `<div class="card" style="padding:12px">
