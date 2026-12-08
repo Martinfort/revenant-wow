@@ -11,7 +11,7 @@
    "channelName": "Tue, 12/8, 10PM EST, Last Chance Ony Attunement",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796660228,
+   "lastUpdated": 1796701351,
    "signUps": [
     {
      "name": "RustyManhood",
@@ -23,6 +23,32 @@
      "entryTime": 1796351476
     },
     {
+     "name": "Ragemachinee/JuJuJunkie",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1796685562
+    },
+    {
+     "name": "Noxygen",
+     "className": "Bench",
+     "specName": "Feral",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1796701351
+    },
+    {
+     "name": "Nick Falzon",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1796687754
+    },
+    {
      "name": "Moshcraft",
      "className": "Ranged",
      "specName": "Marksmanship",
@@ -32,22 +58,22 @@
      "entryTime": 1796625222
     },
     {
-     "name": "Noxygen",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1796626397
-    },
-    {
      "name": "Bayo",
      "className": "Melee",
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1796660228
+    },
+    {
+     "name": "ShamaMaamu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1796668831
     },
     {
      "name": "Peek",
@@ -55,7 +81,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1796659997
     },
     {
@@ -64,7 +90,7 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1796643656
     },
     {
@@ -88,7 +114,7 @@
    "channelName": "Week 1 - Onyxia Day 1 Guild Run - Lead: Shining Bind - 12/9 Weds 9PM EST",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796657511,
+   "lastUpdated": 1796699834,
    "signUps": [
     {
      "name": "Gigachadzug",
@@ -96,7 +122,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 34,
      "entryTime": 1796526339
     },
     {
@@ -105,17 +131,8 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 41,
+     "position": 39,
      "entryTime": 1796600078
-    },
-    {
-     "name": "Søsørry",
-     "className": "Tank",
-     "specName": "Guardian",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 32,
-     "entryTime": 1796485298
     },
     {
      "name": "Dittzy",
@@ -150,7 +167,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 39,
+     "position": 37,
      "entryTime": 1796588111
     },
     {
@@ -159,17 +176,8 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 33,
      "entryTime": 1796511559
-    },
-    {
-     "name": "Trazyn Infinitus (Halorain)",
-     "className": "Ranged",
-     "specName": "Arcane",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 22,
-     "entryTime": 1796309976
     },
     {
      "name": "Shaedow",
@@ -199,6 +207,15 @@
      "entryTime": 1795091174
     },
     {
+     "name": "Mike Kielbasa",
+     "className": "Melee",
+     "specName": "Survival",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 45,
+     "entryTime": 1796673539
+    },
+    {
      "name": "Absaloom",
      "className": "Tank",
      "specName": "Protection1",
@@ -206,32 +223,6 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1796474771
-    },
-    {
-     "name": "Gladstone -  'Buttons'",
-     "className": "Ranged",
-     "specName": "Balance",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 37,
-     "entryTime": 1796557977
-    },
-    {
-     "name": "sm0kE-ss-",
-     "className": "Ranged",
-     "specName": "Beastmastery",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1795486573
-    },
-    {
-     "name": "Noxygen",
-     "className": "Tentative",
-     "specName": "Feral",
-     "status": "primary",
-     "position": 40,
-     "entryTime": 1796592810
     },
     {
      "name": "Varcoo",
@@ -243,15 +234,6 @@
      "entryTime": 1796435045
     },
     {
-     "name": "Zuriel",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 26,
-     "entryTime": 1796416363
-    },
-    {
      "name": "Bluejay Dread",
      "className": "Ranged",
      "specName": "Affliction",
@@ -259,42 +241,6 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1795525042
-    },
-    {
-     "name": "Daddy \"Little Spoon\" Dalian",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 16,
-     "entryTime": 1796244652
-    },
-    {
-     "name": "Dillinger",
-     "className": "Healer",
-     "specName": "Holy",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1795919740
-    },
-    {
-     "name": "Droobie",
-     "className": "Healer",
-     "specName": "Restoration1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 42,
-     "entryTime": 1796600673
-    },
-    {
-     "name": "Moopain",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 23,
-     "entryTime": 1796344693
     },
     {
      "name": "neno",
@@ -306,40 +252,13 @@
      "entryTime": 1795487848
     },
     {
-     "name": "Daweeki",
-     "className": "Ranged",
-     "specName": "Destruction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 33,
-     "entryTime": 1796495349
-    },
-    {
-     "name": "Bumpken -         Tank",
+     "name": "Søsørry",
      "className": "Tank",
-     "specName": "Protection",
+     "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 20,
-     "entryTime": 1796249368
-    },
-    {
-     "name": "Kiumo",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 21,
-     "entryTime": 1796303398
-    },
-    {
-     "name": "Sovamere - Pulls Ass",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 17,
-     "entryTime": 1796245435
+     "position": 46,
+     "entryTime": 1796677065
     },
     {
      "name": "Birdmaster",
@@ -351,28 +270,10 @@
      "entryTime": 1795097420
     },
     {
-     "name": "moshcraft",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 34,
-     "entryTime": 1796509261
-    },
-    {
-     "name": "Pappa Preach",
-     "className": "Ranged",
-     "specName": "Shadow",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 44,
-     "entryTime": 1796643751
-    },
-    {
      "name": "WhoAteMyPoptarts",
      "className": "Absence",
      "status": "primary",
-     "position": 45,
+     "position": 43,
      "entryTime": 1796657511
     },
     {
@@ -385,31 +286,22 @@
      "entryTime": 1796249163
     },
     {
-     "name": "fuggle",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 38,
-     "entryTime": 1796563879
-    },
-    {
      "name": "Trollanda (Savage)",
      "className": "Healer",
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 43,
+     "position": 41,
      "entryTime": 1796602474
     },
     {
-     "name": "SPEED",
+     "name": "Ragemachinee/JuJuJunkie",
      "className": "Melee",
-     "specName": "Retribution",
+     "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
-     "entryTime": 1795919945
+     "position": 47,
+     "entryTime": 1796693778
     },
     {
      "name": "Haliax Stormblessed",
@@ -439,23 +331,6 @@
      "entryTime": 1795919916
     },
     {
-     "name": "Zerxy (Lawd)",
-     "className": "Tank",
-     "specName": "Protection1",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 18,
-     "entryTime": 1796247235
-    },
-    {
-     "name": "Ghulthar",
-     "className": "Tentative",
-     "specName": "Protection",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1795533889
-    },
-    {
      "name": "Frãñk",
      "className": "Healer",
      "specName": "Holy",
@@ -483,6 +358,200 @@
      "entryTime": 1796411197
     },
     {
+     "name": "Deanzo",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 48,
+     "entryTime": 1796694227
+    },
+    {
+     "name": "Trazyn Infinitus (Halorain)",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 22,
+     "entryTime": 1796309976
+    },
+    {
+     "name": "Gladstone -  'Buttons'",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 35,
+     "entryTime": 1796557977
+    },
+    {
+     "name": "sm0kE-ss-",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1795486573
+    },
+    {
+     "name": "Noxygen",
+     "className": "Tentative",
+     "specName": "Feral",
+     "status": "primary",
+     "position": 38,
+     "entryTime": 1796592810
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1796416363
+    },
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1796244652
+    },
+    {
+     "name": "Dillinger",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1795919740
+    },
+    {
+     "name": "Ranzo",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 49,
+     "entryTime": 1796697285
+    },
+    {
+     "name": "Moopain",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 23,
+     "entryTime": 1796344693
+    },
+    {
+     "name": "Droobie",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 40,
+     "entryTime": 1796600673
+    },
+    {
+     "name": "Bumpken -         Tank",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1796249368
+    },
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1796303398
+    },
+    {
+     "name": "Sovamere - Pulls Ass",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1796245435
+    },
+    {
+     "name": "moshcraft",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 32,
+     "entryTime": 1796509261
+    },
+    {
+     "name": "Pappa Preach",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 42,
+     "entryTime": 1796643751
+    },
+    {
+     "name": "fuggle",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 36,
+     "entryTime": 1796563879
+    },
+    {
+     "name": "Daweeki",
+     "className": "Absence",
+     "status": "primary",
+     "position": 50,
+     "entryTime": 1796699834
+    },
+    {
+     "name": "Mcmoon",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 44,
+     "entryTime": 1796663422
+    },
+    {
+     "name": "SPEED",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1795919945
+    },
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1796247235
+    },
+    {
+     "name": "Ghulthar",
+     "className": "Tentative",
+     "specName": "Protection",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1795533889
+    },
+    {
      "name": "corruptx",
      "className": "Ranged",
      "specName": "Demonology",
@@ -503,24 +572,24 @@
    "channelName": "Dalian Weds - Progression 10PM 20man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796657528,
+   "lastUpdated": 1796693677,
    "signUps": [
-    {
-     "name": "Tanador",
-     "className": "Healer",
-     "specName": "Restoration1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1796465959
-    },
     {
      "name": "DejaVudu",
      "className": "Tentative",
      "specName": "Marksmanship",
      "status": "primary",
-     "position": 14,
+     "position": 11,
      "entryTime": 1796507894
+    },
+    {
+     "name": "Ragemachinee/JuJuJunkie",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1796693677
     },
     {
      "name": "Bleedspell",
@@ -532,6 +601,15 @@
      "entryTime": 1795299707
     },
     {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1796690374
+    },
+    {
      "name": "Absaloom",
      "className": "Tank",
      "specName": "Protection1",
@@ -541,12 +619,37 @@
      "entryTime": 1795293077
     },
     {
+     "name": "Mareeza",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1796670194
+    },
+    {
+     "name": "Tanador",
+     "className": "Absence",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1796684243
+    },
+    {
+     "name": "Deanzo",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1796678627
+    },
+    {
      "name": "corruptx",
      "className": "Ranged",
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 13,
      "entryTime": 1796540757
     },
     {
@@ -555,17 +658,8 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1796435065
-    },
-    {
-     "name": "Kiumo",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1796066236
     },
     {
      "name": "Uncle Wally/Skudush",
@@ -573,7 +667,7 @@
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1796306818
     },
     {
@@ -591,17 +685,8 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 12,
+     "position": 10,
      "entryTime": 1796487056
-    },
-    {
-     "name": "Mareeza",
-     "className": "Ranged",
-     "specName": "Shadow",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 13,
-     "entryTime": 1796504034
     },
     {
      "name": "Gladstone -  'Buttons'",
@@ -609,7 +694,7 @@
      "specName": "Balance",
      "roleName": "Dps",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1796191057
     },
     {
@@ -618,7 +703,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 12,
      "entryTime": 1796528918
     },
     {
@@ -627,14 +712,14 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
+     "position": 14,
      "entryTime": 1796568310
     },
     {
      "name": "WhoAteMyPoptarts",
      "className": "Absence",
      "status": "primary",
-     "position": 18,
+     "position": 15,
      "entryTime": 1796657528
     },
     {
@@ -643,7 +728,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1796417763
     },
     {
@@ -661,7 +746,7 @@
      "specName": "Elemental",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1796411303
     }
    ]
@@ -676,25 +761,25 @@
    "channelName": "ZerxSpeed Wed 10:00pm EST (after Onyxia) - 10 man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796658626,
+   "lastUpdated": 1796702070,
    "signUps": [
-    {
-     "name": "bgbox",
-     "className": "Melee",
-     "specName": "Assassination",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1796580993
-    },
     {
      "name": "SquishDG",
      "className": "Ranged",
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
+     "position": 15,
      "entryTime": 1796658626
+    },
+    {
+     "name": "bgbox",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1796580993
     },
     {
      "name": "Skyborne Identity",
@@ -702,7 +787,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 8,
      "entryTime": 1796468871
     },
     {
@@ -711,21 +796,21 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 9,
      "entryTime": 1796529582
     },
     {
      "name": "Trollanda (Savage)",
      "className": "Absence",
      "status": "primary",
-     "position": 15,
+     "position": 13,
      "entryTime": 1796600255
     },
     {
      "name": "sm0kE-ss-",
      "className": "Absence",
      "status": "primary",
-     "position": 16,
+     "position": 14,
      "entryTime": 1796602380
     },
     {
@@ -743,7 +828,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 9,
+     "position": 7,
      "entryTime": 1796304050
     },
     {
@@ -766,21 +851,10 @@
     },
     {
      "name": "Daweeki",
-     "className": "Ranged",
-     "specName": "Destruction",
-     "roleName": "Dps",
+     "className": "Absence",
      "status": "primary",
-     "position": 7,
-     "entryTime": 1795525686
-    },
-    {
-     "name": "moshcraft",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1795718040
+     "position": 16,
+     "entryTime": 1796699777
     },
     {
      "name": "Jeffy Sprinkles",
@@ -788,7 +862,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 12,
      "entryTime": 1796588145
     },
     {
@@ -806,8 +880,15 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 11,
      "entryTime": 1796582085
+    },
+    {
+     "name": "Moshcraft",
+     "className": "Absence",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1796702070
     },
     {
      "name": "PhantomJack",
@@ -839,7 +920,7 @@
    "channelName": "WEEK 1 - Mareeza, Thu, 12/10, 10AM EST, Hyjal Summit",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796659325,
+   "lastUpdated": 1796691876,
    "signUps": [
     {
      "name": "MongwuArak",
@@ -985,6 +1066,15 @@
      "entryTime": 1795122009
     },
     {
+     "name": "Pappa Preach",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1796680634
+    },
+    {
      "name": "Bluejay Dread",
      "className": "Ranged",
      "specName": "Affliction",
@@ -1001,6 +1091,15 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1795282695
+    },
+    {
+     "name": "Rooka Spooka",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 27,
+     "entryTime": 1796691876
     },
     {
      "name": "Silicone",
@@ -1077,7 +1176,7 @@
    "channelName": "Peek Thu - Progression 10PM 20man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796658970,
+   "lastUpdated": 1796703915,
    "signUps": [
     {
      "name": "corruptx",
@@ -1085,7 +1184,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1796366388
     },
     {
@@ -1121,8 +1220,17 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1796657236
+    },
+    {
+     "name": "extra",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 32,
+     "entryTime": 1796703915
     },
     {
      "name": "Jayvid Gilstein",
@@ -1139,7 +1247,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1796417221
     },
     {
@@ -1165,7 +1273,7 @@
      "className": "Tentative",
      "specName": "Marksmanship",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1796507733
     },
     {
@@ -1201,7 +1309,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1796609657
     },
     {
@@ -1219,7 +1327,7 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1796603571
     },
     {
@@ -1246,7 +1354,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1796562345
     },
     {
@@ -1254,7 +1362,7 @@
      "className": "Bench",
      "specName": "Elemental",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1796575024
     },
     {
@@ -1263,7 +1371,7 @@
      "specName": "Frost",
      "roleName": "Dps",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1796598639
     },
     {
@@ -1272,17 +1380,8 @@
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1796582323
-    },
-    {
-     "name": "Uncle Wally/Skudush",
-     "className": "Healer",
-     "specName": "Holy1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 20,
-     "entryTime": 1796345384
     },
     {
      "name": "Semi",
@@ -1351,8 +1450,15 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1796434974
+    },
+    {
+     "name": "Uncle Wally/Skudush",
+     "className": "Absence",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1796684278
     }
    ]
   },
@@ -1366,7 +1472,7 @@
    "channelName": "ZerxSpeed Friday 9:30pm EST - 20 man",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796648019,
+   "lastUpdated": 1796701428,
    "signUps": [
     {
      "name": "Trazyn Infinitus (Halorain)",
@@ -1376,13 +1482,13 @@
      "entryTime": 1796313459
     },
     {
-     "name": "Daweeki",
-     "className": "Ranged",
-     "specName": "Destruction",
+     "name": "CBOOGiE509",
+     "className": "Melee",
+     "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
-     "entryTime": 1796495428
+     "position": 27,
+     "entryTime": 1796701428
     },
     {
      "name": "Mareeza",
@@ -1390,7 +1496,7 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1796648019
     },
     {
@@ -1407,7 +1513,7 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1796523305
     },
     {
@@ -1416,7 +1522,7 @@
      "specName": "Assassination",
      "roleName": "Dps",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1796585845
     },
     {
@@ -1461,7 +1567,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1796503906
     },
     {
@@ -1486,7 +1592,7 @@
      "name": "sm0kE-ss-",
      "className": "Absence",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1796600337
     },
     {
@@ -1499,11 +1605,18 @@
      "entryTime": 1796335660
     },
     {
+     "name": "Daweeki",
+     "className": "Absence",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1796699816
+    },
+    {
      "name": "DejaVudu",
      "className": "Tentative",
      "specName": "Marksmanship",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1796510846
     },
     {
@@ -1548,7 +1661,7 @@
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1796535781
     },
     {
@@ -1575,7 +1688,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1796588180
     },
     {
@@ -1591,7 +1704,7 @@
      "name": "Trollanda (Savage)",
      "className": "Absence",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1796600232
     }
    ]
@@ -1606,7 +1719,7 @@
    "channelName": "Mister Hojer's Neighborhood 10 Man Barrow Deeps Friday@9:30 Server Time",
    "templateId": "wowforever2",
    "color": "183,28,28",
-   "lastUpdated": 1796657186,
+   "lastUpdated": 1796701184,
    "signUps": [
     {
      "name": "Mister Hojers",
@@ -1618,20 +1731,40 @@
      "entryTime": 1796530872
     },
     {
-     "name": "Moshcraft",
-     "className": "Absence",
+     "name": "sm0kE-ss-",
+     "className": "Hunter",
+     "specName": "Beastmastery",
+     "roleName": "Ranged",
      "status": "primary",
-     "position": 8,
-     "entryTime": 1796624968
+     "position": 3,
+     "entryTime": 1796599950
     },
     {
-     "name": "Drake DarkBlade",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
+     "name": "Trazyn Infinitus (Halorain)",
+     "className": "Mage",
+     "specName": "Arcane",
+     "roleName": "Ranged",
      "status": "primary",
-     "position": 6,
-     "entryTime": 1796606142
+     "position": 9,
+     "entryTime": 1796655810
+    },
+    {
+     "name": "WhoAteMyPoptarts",
+     "className": "Priest",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1796657186
+    },
+    {
+     "name": "corruptx",
+     "className": "Warlock",
+     "specName": "Demonology",
+     "roleName": "Ranged",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1796693001
     },
     {
      "name": "Daromard",
@@ -1643,13 +1776,29 @@
      "entryTime": 1796600302
     },
     {
-     "name": "sm0kE-ss-",
-     "className": "Hunter",
-     "specName": "Beastmastery",
-     "roleName": "Ranged",
+     "name": "Drake DarkBlade",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
      "status": "primary",
-     "position": 3,
-     "entryTime": 1796599950
+     "position": 6,
+     "entryTime": 1796606142
+    },
+    {
+     "name": "Moshcraft",
+     "className": "Absence",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1796624968
+    },
+    {
+     "name": "Miss Medic",
+     "className": "Priest",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1796671232
     },
     {
      "name": "Noxygen",
@@ -1670,22 +1819,22 @@
      "entryTime": 1796600295
     },
     {
-     "name": "Trazyn Infinitus (Halorain)",
-     "className": "Mage",
-     "specName": "Arcane",
-     "roleName": "Ranged",
+     "name": "CBOOGiE509",
+     "className": "Paladin",
+     "specName": "Retribution",
+     "roleName": "Melee",
      "status": "primary",
-     "position": 9,
-     "entryTime": 1796655810
+     "position": 14,
+     "entryTime": 1796701169
     },
     {
-     "name": "WhoAteMyPoptarts",
-     "className": "Priest",
-     "specName": "Holy",
-     "roleName": "Healers",
+     "name": "Kiumo",
+     "className": "Rogue",
+     "specName": "Combat",
+     "roleName": "Melee",
      "status": "primary",
-     "position": 10,
-     "entryTime": 1796657186
+     "position": 12,
+     "entryTime": 1796691863
     },
     {
      "name": "Anti/Furinex/Mageulook",
@@ -1708,16 +1857,16 @@
    "channelName": "Mister Hojer's Neighborhood 20 Man Mount Hyjal Saturday@9:30 Server Time",
    "templateId": "wowforever2",
    "color": "183,28,28",
-   "lastUpdated": 1796654829,
+   "lastUpdated": 1796701257,
    "signUps": [
     {
-     "name": "Drakkthan",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
+     "name": "Miss Medic",
+     "className": "Priest",
+     "specName": "Holy",
+     "roleName": "Healers",
      "status": "primary",
-     "position": 9,
-     "entryTime": 1796635166
+     "position": 11,
+     "entryTime": 1796671162
     },
     {
      "name": "Noxygen",
@@ -1725,24 +1874,6 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1796618717
-    },
-    {
-     "name": "SkullBeard",
-     "className": "Tank",
-     "specName": "Guardian",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1796654739
-    },
-    {
-     "name": "Drake DarkBlade",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1796608212
     },
     {
      "name": "Mister Hojers",
@@ -1754,15 +1885,6 @@
      "entryTime": 1796601967
     },
     {
-     "name": "Junginator",
-     "className": "Shaman",
-     "specName": "Enhancement",
-     "roleName": "Melee",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1796609777
-    },
-    {
      "name": "sm0kE-ss-",
      "className": "Hunter",
      "specName": "Beastmastery",
@@ -1772,13 +1894,13 @@
      "entryTime": 1796601257
     },
     {
-     "name": "Anti/Furinex/Mageulook",
+     "name": "Kiumo",
      "className": "Rogue",
-     "specName": "Subtlety",
+     "specName": "Combat",
      "roleName": "Melee",
      "status": "primary",
-     "position": 5,
-     "entryTime": 1796603282
+     "position": 13,
+     "entryTime": 1796691888
     },
     {
      "name": "Daromard",
@@ -1797,6 +1919,69 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1796601264
+    },
+    {
+     "name": "Drakkthan",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1796635166
+    },
+    {
+     "name": "Drake DarkBlade",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1796608212
+    },
+    {
+     "name": "SkullBeard",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1796654739
+    },
+    {
+     "name": "Junginator",
+     "className": "Shaman",
+     "specName": "Enhancement",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1796609777
+    },
+    {
+     "name": "CBOOGiE509",
+     "className": "Paladin",
+     "specName": "Retribution",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1796701257
+    },
+    {
+     "name": "Rahs Klaht",
+     "className": "Shaman",
+     "specName": "Elemental",
+     "roleName": "Ranged",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1796684004
+    },
+    {
+     "name": "Anti/Furinex/Mageulook",
+     "className": "Rogue",
+     "specName": "Subtlety",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1796603282
     }
    ]
   },
@@ -1810,7 +1995,7 @@
    "channelName": "Week 1 - Onyxia Guild Run - Lead: Peek/Dalian - 12/14 Mon 10PM EST",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1796643683,
+   "lastUpdated": 1796697336,
    "signUps": [
     {
      "name": "Trollanda (Savage)",
@@ -1884,6 +2069,15 @@
      "entryTime": 1796526076
     },
     {
+     "name": "Ranzo",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 38,
+     "entryTime": 1796697336
+    },
+    {
      "name": "Peek",
      "className": "Tank",
      "specName": "Protection",
@@ -1891,6 +2085,15 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1795098655
+    },
+    {
+     "name": "extra",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 37,
+     "entryTime": 1796691062
     },
     {
      "name": "Tanador",
@@ -2586,5 +2789,5 @@
    "userId"
   ]
  },
- "updated": 1796660392
+ "updated": 1796707102
 }
