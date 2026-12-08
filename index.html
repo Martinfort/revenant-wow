@@ -155,6 +155,19 @@ select.input{padding:9px 10px}
 .hdisc{margin-left:10px;font-size:12px;padding:5px 10px}
 .happening{color:var(--green);font-weight:600;letter-spacing:.5px;margin:12px 0 8px}
 @media (max-width:900px){.join2,.guide,.cols2{grid-template-columns:minmax(0,1fr)}.toc{position:static;flex-direction:row;flex-wrap:wrap}.toc a{padding:4px 8px}}
+/* stats */
+.st2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hb{display:flex;align-items:center;gap:8px;font-size:13px;margin:4px 0}
+.hb .hl{width:80px;flex:none}
+.ht{flex:1;height:10px;background:#14171b;border-radius:5px;overflow:hidden}
+.ht i{display:block;height:100%}
+.hb b{width:34px;text-align:right;font-weight:600}
+.stack{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:4px;gap:1px}
+.histo{display:flex;align-items:flex-end;gap:4px;height:90px;padding-top:4px}
+.histo div{flex:1;display:flex;flex-direction:column;align-items:center;height:100%;justify-content:flex-end}
+.histo i{display:block;width:100%;background:linear-gradient(180deg,var(--gold),#8a5d14);border-radius:3px 3px 0 0;min-height:2px}
+.histo span{font-size:10px;color:var(--muted);margin-top:3px}
+@media (max-width:900px){.st2{grid-template-columns:minmax(0,1fr)}}
 /* member page */
 .mem{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .gear{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;padding:6px 14px 12px}
@@ -209,6 +222,7 @@ footer a{color:var(--muted);text-decoration:underline}
     <a href="#/crafting" data-p="crafting">Crafting</a>
     <a href="#/community" data-p="community">Community</a>
     <a href="#/roster" data-p="roster">Roster</a>
+    <a href="#/stats" data-p="stats">Stats</a>
     <a href="#/join" data-p="join">Join us</a>
     <a href="#/guide" data-p="guide">Guide</a>
   </nav>
@@ -917,6 +931,134 @@ footer a{color:var(--muted);text-decoration:underline}
     try { if (window.$WowheadPower) $WowheadPower.refreshLinks(); } catch (e) {}
   }
 
+  // ---------------------------------------------------------------- Stats (Dec 2026)
+  // Raid readiness from the guild's own data: level spread per class, bench depth by role, the
+  // attunement funnel, spec spread (talent points), gear score (average item level of saved gear)
+  // and enchant coverage. "Mains" are characters Guild Muster doesn't know as someone's alt.
+  const NEED40 = { tank: 4, healer: 10, melee: 12, ranged: 14 }, NEED20 = { tank: 2, healer: 5, melee: 6, ranged: 7 };
+  const ENCHANTABLE = [1, 3, 15, 5, 9, 10, 7, 8, 16];   // head, shoulder, back, chest, wrist, hands, legs, feet, main hand
+  const CLASSES = ['WARRIOR', 'PALADIN', 'HUNTER', 'ROGUE', 'PRIEST', 'SHAMAN', 'MAGE', 'WARLOCK', 'DRUID'];
+  const BANDS = [[1, 19, '1-19'], [20, 39, '20-39'], [40, 59, '40-59'], [60, 60, '60']];
+  const daysSeen = m => m.online || m.seen === 'online' || m.seen === 'today' ? 0 : (/(\d+) days? ago/.exec(m.seen || '') || [])[1] ? +(/(\d+) days? ago/.exec(m.seen)[1]) : 999;
+  function gearOf(m) {
+    const g = arr(m.gear);
+    if (!g.length) return null;
+    const lv = g.filter(x => x[0] !== 4 && x[0] !== 19 && (+x[5] || 0) > 0).map(x => +x[5]);
+    const by = {}; g.forEach(x => { by[x[0]] = x; });
+    const ench = ENCHANTABLE.filter(sl => by[sl]);
+    const done = ench.filter(sl => +by[sl][2] > 0);
+    return { score: lv.length >= 8 ? Math.round(lv.reduce((a, b) => a + b, 0) / lv.length) : null, pieces: g.length, ench: ench.length, enchDone: done.length,
+      missing: ench.filter(sl => !(+by[sl][2] > 0)).map(sl => SLOTNAME[sl]) };
+  }
+  function mainSpec(m) {
+    const t = arr((m.talents || {}).class);
+    if (!t.length) return null;
+    const best = t.slice().sort((a, b) => b[1] - a[1])[0];
+    return best && best[1] > 0 ? best[0] : null;
+  }
+  // a role for everyone: the one they set in Guild Muster; else the role they signed up as (in game or
+  // on Discord); else worked out from their talents (most points) or their class
+  const SPECROLE2 = { Protection: 'tank', Holy: 'healer', Discipline: 'healer', Restoration: 'healer', Shadow: 'ranged', 'Shadow Magic': 'ranged', Balance: 'ranged', Elemental: 'ranged', 'Elemental Combat': 'ranged',
+    Arms: 'melee', Fury: 'melee', Retribution: 'melee', Enhancement: 'melee', 'Feral Combat': 'melee', Feral: 'melee', Assassination: 'melee', Combat: 'melee', Subtlety: 'melee' };
+  const CLASSROLE2 = { MAGE: 'ranged', WARLOCK: 'ranged', HUNTER: 'ranged', ROGUE: 'melee', WARRIOR: 'melee', PRIEST: 'healer' };
+  let signedRole = null;
+  function roleOf(m) {
+    if (m.role) return [m.role, 'set'];
+    if (!signedRole) {
+      signedRole = {};
+      raids.forEach(r => ['tank', 'healer', 'melee', 'ranged'].forEach(role => (r.signups[role] || []).forEach(([k]) => { const mm = M[k] || (r.rh ? matchMember(k) : null); if (mm && !signedRole[mm.key]) signedRole[mm.key] = role; })));
+    }
+    if (signedRole[m.key]) return [signedRole[m.key], 'signup'];
+    const sp = mainSpec(m);
+    if (sp && SPECROLE2[sp]) return [SPECROLE2[sp], 'talents'];
+    if (sp && CLASSROLE2[m.class]) return [CLASSROLE2[m.class], 'talents'];
+    if (CLASSROLE2[m.class]) return [CLASSROLE2[m.class], 'class'];
+    return [null, 'none'];
+  }
+  const hbar = (n, max, col, label) => `<div class="hb"><span class="hl">${label}</span><div class="ht"><i style="width:${max ? n / max * 100 : 0}%;background:${col}"></i></div><b>${n}</b></div>`;
+  function pageStats() {
+    const mains = D.members.filter(m => !m.alt);
+    const m60 = mains.filter(m => +m.level === 60);
+    const active = m => daysSeen(m) <= 14;
+    // level spread per class
+    const spread = CLASSES.map(c => ({ c, b: BANDS.map(([lo, hi]) => mains.filter(m => m.class === c && +m.level >= lo && +m.level <= hi).length) }));
+    const spreadMax = Math.max(1, ...spread.map(x => x.b.reduce((a, b) => a + b, 0)));
+    const bandCol = ['#3a3f47', '#59606b', '#8a7340', 'var(--gold)'];
+    // bench depth: level 60 mains by role, active in the last 14 days
+    const pool = m60.filter(active);
+    const roles = ['tank', 'healer', 'melee', 'ranged'];
+    signedRole = null;
+    const rmap = {}, how = { set: 0, signup: 0, talents: 0, class: 0, none: 0 };
+    m60.forEach(m => { const [r, h] = roleOf(m); rmap[m.key] = r; how[h] = (how[h] || 0) + 1; });
+    const roleK = m => rmap[m.key] || null;
+    const byRole = {}; roles.forEach(r => { byRole[r] = pool.filter(m => roleK(m) === r); });
+    const noRole = pool.filter(m => !roles.includes(roleK(m))).length;
+    const fit40 = Math.min(...roles.map(r => Math.floor(byRole[r].length / NEED40[r])));
+    const fit20 = Math.min(...roles.map(r => Math.floor(byRole[r].length / NEED20[r])));
+    // attunements
+    const attList = arr((D.info || {}).attunements).length ? arr(D.info.attunements) : [{ id: 'onyxia', name: "Onyxia's Lair" }, { id: 'hyjal', name: 'Hyjal Summit' }, { id: 'barrow', name: 'Barrow Deeps' }];
+    const funnel = attList.map(a => {
+      const att = m60.filter(m => arr(m.att).includes(a.id) || arr(m.attv).includes(a.id));
+      const ver = m60.filter(m => arr(m.attv).includes(a.id));
+      const close = m60.filter(m => active(m) && !arr(m.att).includes(a.id) && !arr(m.attv).includes(a.id));
+      const rolesA = {}; roles.forEach(r => { rolesA[r] = att.filter(m => (roleOf(m)[0]) === r).length; });
+      return { a, att, ver, close, rolesA };
+    });
+    // specs
+    const specs = {}; let withTal = 0;
+    m60.forEach(m => { const sp = mainSpec(m); if (sp) { withTal++; (specs[m.class] = specs[m.class] || {})[sp] = (specs[m.class][sp] || 0) + 1; } });
+    // gear
+    const geared = m60.map(m => ({ m, g: gearOf(m) })).filter(x => x.g);
+    const scored = geared.filter(x => x.g.score);
+    const avg = l => l.length ? Math.round(l.reduce((a, x) => a + x.g.score, 0) / l.length) : null;
+    const enchPct = geared.length ? Math.round(geared.reduce((a, x) => a + (x.g.ench ? x.g.enchDone / x.g.ench : 0), 0) / geared.length * 100) : null;
+    const scoreBy = fn => { const o = {}; scored.forEach(x => { const k = fn(x.m) || '?'; (o[k] = o[k] || []).push(x); }); return o; };
+    const byClassG = scoreBy(m => m.class), byRoleG = scoreBy(m => roleOf(m)[0]);
+    const sorted = scored.slice().sort((a, b) => b.g.score - a.g.score);
+    const hist = {}; scored.forEach(x => { const b = Math.floor(x.g.score / 5) * 5; hist[b] = (hist[b] || 0) + 1; });
+    const histKeys = Object.keys(hist).map(Number).sort((a, b) => a - b), histMax = Math.max(1, ...Object.values(hist));
+    const needEnch = geared.filter(x => x.g.missing.length).sort((a, b) => b.g.missing.length - a.g.missing.length);
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Guild stats</h1><p>Raid readiness from the guild's own data. Mains only (alts Guild Muster knows about are left out); "active" means seen in the last 14 days.</p></div>
+      <div class="stat" style="margin:6px 0 16px"><div><b>${mains.length}</b><span>main characters</span></div><div><b>${m60.length}</b><span>level 60 mains</span></div><div><b>${pool.length}</b><span>active level 60s</span></div><div><b>${mains.filter(m => m.addon).length}</b><span>use Guild Muster</span></div></div>
+      <div class="cols st2">
+        <div class="panel"><div class="ph">Bench depth<span class="r">active level 60 mains by role</span></div><div class="sec">
+          ${roles.map(r => { const l = byRole[r]; const cls = {}; l.forEach(m => { cls[m.class] = (cls[m.class] || 0) + 1; });
+            return `<div style="margin:8px 0"><div style="display:flex;justify-content:space-between"><b>${ROLE[r]}s</b><span class="sub">${l.length} · a 40-man needs ${NEED40[r]}${l.length < NEED40[r] ? ' <span style="color:var(--orange)">short ' + (NEED40[r] - l.length) + '</span>' : ''}</span></div>
+              <div class="stack">${Object.entries(cls).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<i style="flex:${n};background:${CLASS[c] || '#888'}" title="${esc(CLASSNAME[c] || c)}: ${n}"></i>`).join('') || '<i style="flex:1;background:#1a1d22"></i>'}</div>
+              <div class="sub" style="margin-top:3px">${Object.entries(cls).sort((a, b) => b[1] - a[1]).map(([c, n]) => `<span style="color:${CLASS[c]}">${esc(CLASSNAME[c] || c)}</span> ${n}`).join(' · ') || 'nobody'}</div></div>`; }).join('')}
+          <div class="sub" style="margin-top:10px">Enough for <b style="color:var(--text)">${fit40}</b> 40-man and <b style="color:var(--text)">${fit20}</b> 20-man raid${fit20 === 1 ? '' : 's'} at once by role.${noRole ? ` ${noRole} we can't place.` : ''}</div>
+          <div class="sub" style="margin-top:4px">Roles: ${how.set} set in Guild Muster, ${how.signup} from raid signups, ${how.talents} from talents, ${how.class} from class alone. Feral druids count as melee.</div></div></div>
+        <div class="panel"><div class="ph">Level spread by class<span class="r">mains</span></div><div class="sec">
+          <div class="sub" style="margin-bottom:8px">${BANDS.map(([, , l], i) => `<span style="display:inline-flex;align-items:center;gap:4px;margin-right:10px"><i style="width:10px;height:10px;border-radius:2px;background:${bandCol[i]};display:inline-block"></i>${l}</span>`).join('')}</div>
+          ${spread.map(x => { const tot = x.b.reduce((a, b) => a + b, 0); return `<div class="hb"><span class="hl" style="color:${CLASS[x.c]}">${CLASSNAME[x.c]}</span><div class="ht" style="display:flex">${x.b.map((n, i) => n ? `<i style="width:${n / spreadMax * 100}%;background:${bandCol[i]}" title="${BANDS[i][2]}: ${n}"></i>` : '').join('')}</div><b>${tot}</b></div>`; }).join('')}
+          <div class="sub" style="margin-top:6px">Bars show each class's mains by level band; the number is the total.</div></div></div>
+      </div>
+      <div class="panel" style="margin-top:16px"><div class="ph">Attunements<span class="r">level 60 mains</span></div>
+        <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));padding:14px">${funnel.map(f => `<div class="card" style="padding:12px">
+          <h3 style="font-size:15px">${esc(f.a.name)}</h3>
+          ${hbar(m60.length, m60.length, '#59606b', 'Level 60')}${hbar(f.att.length, m60.length, 'var(--gold)', 'Attuned')}${hbar(f.ver.length, m60.length, 'var(--green)', 'Verified')}
+          <div class="sub" style="margin-top:6px">Attuned by role: ${roles.map(r => `${ROLE[r]} ${f.rolesA[r]}`).join(' · ')}</div>
+          ${f.close.length ? `<details style="margin-top:6px"><summary class="sub" style="cursor:pointer">${f.close.length} active level 60s not attuned</summary><div class="sub" style="margin-top:4px">${f.close.slice(0, 60).map(m => who(m.key)).join(', ')}${f.close.length > 60 ? ' and more' : ''}</div></details>` : ''}
+        </div>`).join('')}</div>
+        <div class="sec sub">Verified = read from the game (quests and items). Attuned also counts ones ticked by hand.</div></div>
+      <div class="cols st2" style="margin-top:16px">
+        <div class="panel"><div class="ph">Gear score<span class="r">average item level of saved gear</span></div><div class="sec">
+          ${scored.length ? `<div class="stat" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:12px"><div><b>${avg(scored)}</b><span>guild average (level 60s)</span></div><div><b>${scored.length}</b><span>with gear saved</span></div><div><b>${enchPct != null ? enchPct + '%' : '-'}</b><span>enchantable slots enchanted</span></div></div>
+            <div class="sub" style="margin-bottom:4px">By role</div>${roles.map(r => byRoleG[r] ? hbar(avg(byRoleG[r]), sorted[0].g.score, 'var(--gold)', ROLE[r]) : '').join('')}
+            <div class="sub" style="margin:10px 0 4px">By class</div>${CLASSES.filter(c => byClassG[c]).map(c => hbar(avg(byClassG[c]), sorted[0].g.score, CLASS[c], CLASSNAME[c])).join('')}
+            <div class="sub" style="margin:10px 0 4px">Spread</div><div class="histo">${histKeys.map(k => `<div title="${k}-${k + 4}: ${hist[k]}"><i style="height:${hist[k] / histMax * 100}%"></i><span>${k}</span></div>`).join('')}</div>`
+            : `<span class="sub">No gear scores yet. They appear once Guild Muster 0.33.21 publishes (item levels come from the game).${geared.length ? ` ${geared.length} level 60s have gear saved, without item levels.` : ''}</span>`}</div></div>
+        <div class="panel"><div class="ph">Spec spread<span class="r">level 60 mains, by most talent points</span></div><div class="sec">
+          ${withTal ? CLASSES.filter(c => specs[c]).map(c => { const tot = Object.values(specs[c]).reduce((a, b) => a + b, 0); return `<div style="margin:6px 0"><div style="display:flex;justify-content:space-between"><b style="color:${CLASS[c]}">${CLASSNAME[c]}</b><span class="sub">${tot}</span></div>
+            <div class="sub">${Object.entries(specs[c]).sort((a, b) => b[1] - a[1]).map(([sp, n]) => `${esc(sp)} <b style="color:var(--text)">${n}</b>`).join(' · ')}</div></div>`; }).join('') + `<div class="sub" style="margin-top:8px">${withTal} of ${m60.length} level 60 mains have talents saved.</div>`
+            : '<span class="sub">No talents saved yet. They appear once Guild Muster 0.33.17 or newer publishes.</span>'}</div></div>
+      </div>
+      ${scored.length || needEnch.length ? `<div class="cols st2" style="margin:16px 0 40px">
+        <div class="panel"><div class="ph">Lowest gear scores<span class="r">gear these first</span></div>${sorted.slice(-10).reverse().map(x => `<a class="row" href="#/member/${x.m.key}"><div class="grow"><span style="color:${CLASS[x.m.class]};font-weight:600">${esc(x.m.name)}</span> <span class="sub">${ROLE[roleOf(x.m)[0]] || ''}</span></div><b>${x.g.score}</b></a>`).join('') || '<div class="sec sub">No scores yet.</div>'}</div>
+        <div class="panel"><div class="ph">Missing enchants<span class="r">level 60 mains</span></div>${needEnch.slice(0, 12).map(x => `<a class="row" href="#/member/${x.m.key}"><div class="grow"><span style="color:${CLASS[x.m.class]};font-weight:600">${esc(x.m.name)}</span><div class="sub ell">${x.g.missing.join(', ')}</div></div><span class="sub">${x.g.enchDone}/${x.g.ench}</span></a>`).join('') || '<div class="sec sub">Everyone with gear saved is fully enchanted.</div>'}</div>
+      </div>` : '<div style="height:40px"></div>'}`;
+  }
+
   // ---------------------------------------------------------------- Money and small helpers
   const gold = c => { c = Math.max(0, Math.round(+c || 0)); const g = Math.floor(c / 10000), si = Math.floor(c % 10000 / 100), co = c % 100; return g ? `${g.toLocaleString()}g${si ? ' ' + si + 's' : ''}` : si ? `${si}s${co ? ' ' + co + 'c' : ''}` : co + 'c'; };
   const nameOf = k => (M[k] ? M[k].name : k);
@@ -1014,6 +1156,7 @@ footer a{color:var(--muted);text-decoration:underline}
     else if (p === 'community') pageCommunity();
     else if (p === 'roster') pageRoster(arg);
     else if (p === 'member') pageMember(arg);
+    else if (p === 'stats') pageStats();
     else if (p === 'join') pageJoin();
     else if (p === 'guide') pageGuide(arg);
     else pageHome();
