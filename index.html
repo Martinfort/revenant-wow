@@ -918,7 +918,10 @@ footer a{color:var(--muted);text-decoration:underline}
     const main = m.alt ? M[m.alt] : m;
     const alts = D.members.filter(x => x.alt === (main && main.key) && x.key !== m.key);
     const fam = main && main.key !== m.key ? [main, ...alts] : alts;
-    const gear = {}; arr(m.gear).forEach(g => { gear[g[0]] = g; });
+    // Guild Muster 0.33.28+: a saved set per spec ([spec, label, savedAt, gear])
+    const sets = arr(m.sets), pickSet = sets.find(x => x[0] === memSet[key]);
+    const gearList = pickSet ? arr(pickSet[3]) : arr(m.gear);
+    const gear = {}; gearList.forEach(g => { gear[g[0]] = g; });
     const att = arr(m.att), attv = new Set(arr(m.attv));
     const attIds = [...new Set([...arr((D.info && D.info.attunements) || []).map(a => a.id), ...att, ...attv])];
     ['onyxia', 'hyjal', 'barrow'].forEach(a => { if (!attIds.includes(a)) attIds.push(a); });
@@ -941,8 +944,9 @@ footer a{color:var(--muted);text-decoration:underline}
         ${fam.length ? `<p class="sub" style="margin-top:4px">${main && main.key !== m.key ? 'Alt of ' : 'Alts: '}${fam.map(x => who(x.key)).join(', ')}</p>` : ''}</div>
       <div class="cols mem">
         <div>
-          <div class="panel"><div class="ph">Gear${(() => { const g = gearOf(m); return g ? `<span class="r">${g.score ? `gear score <b style="color:var(--text)">${g.score}</b> · ` : ''}${g.ench ? `${g.enchDone}/${g.ench} enchanted · ` : ''}saved ${m.gearAt ? ago(m.gearAt) : ''}</span>` : (m.gearAt ? `<span class="r">saved ${ago(m.gearAt)}</span>` : ''); })()}</div>
-            ${arr(m.gear).length ? `<div class="gear">${SLOTORDER.map(sl => { const g = gear[sl]; return `<div class="gs"><span class="sub">${SLOTNAME[sl]}${g && +g[5] ? ` <span style="float:right;color:var(--dim)" title="item level">${g[5]}</span>` : ''}</span>${g ? itemLink(g[1], g[2], g[2] ? ' <span class="sub" title="enchanted">&#10022;</span>' : (ENCHANTABLE.includes(+sl) ? ' <span style="color:var(--orange);font-size:11px" title="not enchanted">no enchant</span>' : ''), g[3], g[4]) : '<span class="sub">-</span>'}</div>`; }).join('')}</div>`
+          <div class="panel"><div class="ph">Gear${(() => { const g = gearOf({ gear: gearList }); const at = pickSet ? pickSet[2] : m.gearAt; return g ? `<span class="r">${g.score ? `gear score <b style="color:var(--text)">${g.score}</b> · ` : ''}${g.ench ? `${g.enchDone}/${g.ench} enchanted · ` : ''}saved ${at ? ago(at) : ''}</span>` : (at ? `<span class="r">saved ${ago(at)}</span>` : ''); })()}</div>
+            ${sets.length ? `<div class="chips" style="padding:10px 14px 0;margin:0"><button class="chip${pickSet ? '' : ' on'}" data-set="">Wearing</button>${sets.map(x => `<button class="chip${pickSet && pickSet[0] === x[0] ? ' on' : ''}" data-set="${esc(x[0])}">${esc(x[1])}</button>`).join('')}</div>` : ''}
+            ${gearList.length ? `<div class="gear">${SLOTORDER.map(sl => { const g = gear[sl]; return `<div class="gs"><span class="sub">${SLOTNAME[sl]}${g && +g[5] ? ` <span style="float:right;color:var(--dim)" title="item level">${g[5]}</span>` : ''}</span>${g ? itemLink(g[1], g[2], g[2] ? ' <span class="sub" title="enchanted">&#10022;</span>' : (ENCHANTABLE.includes(+sl) ? ' <span style="color:var(--orange);font-size:11px" title="not enchanted">no enchant</span>' : ''), g[3], g[4]) : '<span class="sub">-</span>'}</div>`; }).join('')}</div>`
               : `<div class="sec sub">${m.addon ? 'No gear saved yet. It saves when they log in with Guild Muster.' : 'Not running Guild Muster, so no gear is saved.'}</div>`}</div>
           <div class="panel" style="margin-top:16px"><div class="ph">Loot</div>${arr(m.loot).length ? arr(m.loot).map(l => `<div class="row"><div class="grow">${itemLink(l[0], 0, '', l[4], l[5])}${l[3] ? ` <span class="pill o" style="margin-left:6px">${esc(String(l[3]).replace(/,/g, ' · '))}</span>` : ''}<div class="sub">${esc(l[2] || '')}</div></div><span class="sub">${l[1] ? new Date(l[1] * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : ''}</span></div>`).join('') : '<div class="sec sub">No loot recorded.</div>'}</div>
         </div>
@@ -955,8 +959,10 @@ footer a{color:var(--muted);text-decoration:underline}
           ${kud.length ? `<div class="panel" style="margin-top:16px"><div class="ph">Kudos</div>${kud.map(k => `<div class="row"><div class="grow"><div class="sub"><b style="color:var(--text)">${esc(k[0])}</b> · <span style="color:var(--gold)">${esc(k[2])}</span></div>${k[3] ? `<div class="sub">"${esc(k[3])}"</div>` : ''}</div></div>`).join('')}</div>` : ''}
         </div>
       </div>`;
+    document.querySelectorAll('[data-set]').forEach(b => b.onclick = () => { memSet[key] = b.dataset.set || null; pageMember(key); });
     try { if (window.$WowheadPower) $WowheadPower.refreshLinks(); } catch (e) {}
   }
+  const memSet = {};
 
   // ---------------------------------------------------------------- Stats (Dec 2026)
   // Raid readiness from the guild's own data: level spread per class, bench depth by role, the
