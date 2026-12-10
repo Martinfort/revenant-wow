@@ -903,11 +903,14 @@ footer a{color:var(--muted);text-decoration:underline}
   // (verified from the game, or ticked by hand), professions, talents, lockouts, loot, raids, kudos.
   const SLOTNAME = { 1: 'Head', 2: 'Neck', 3: 'Shoulder', 15: 'Back', 5: 'Chest', 9: 'Wrist', 10: 'Hands', 6: 'Waist', 7: 'Legs', 8: 'Feet', 11: 'Ring', 12: 'Ring', 13: 'Trinket', 14: 'Trinket', 16: 'Main hand', 17: 'Off hand', 18: 'Ranged' };
   const SLOTORDER = [1, 2, 3, 15, 5, 9, 10, 6, 7, 8, 11, 12, 13, 14, 16, 17, 18];
+  // Hyjal Summit and Barrow Deeps need no attunement: only these are shown
+  const ATT_ONLY = ['onyxia'];
+  const attP = (m, id) => { const p = m && m.attp && m.attp[id]; return p ? { done: p[0] || p['1'] || 0, total: p[1] || p['2'] || 0, cur: p[2] || p['3'] || '' } : null; };
   const ATTNAME = id => { const l = (D.info && D.info.attunements) || []; const a = (Array.isArray(l) ? l : Object.values(l)).find(x => x.id === id); return a ? a.name : ({ onyxia: "Onyxia's Lair", hyjal: 'Hyjal Summit', barrow: 'Barrow Deeps' })[id] || id; };
   const arr = v => Array.isArray(v) ? v : (v && typeof v === 'object' ? Object.values(v) : []);
   function attLine(m) {
     const att = arr(m.att), v = new Set(arr(m.attv));
-    const all = [...new Set([...att, ...v])];
+    const all = [...new Set([...att, ...v])].filter(a => ATT_ONLY.includes(a));
     return all.length ? `<div class="sub" style="margin-top:3px">${all.map(a => `${esc(ATTNAME(a))}${v.has(a) ? ' <span style="color:var(--green)" title="verified from the game">&#10003;</span>' : ''}`).join(' · ')}</div>` : '';
   }
   // the name and quality come from Guild Muster when the exporting copy knew them; otherwise Wowhead renames the link
@@ -923,8 +926,7 @@ footer a{color:var(--muted);text-decoration:underline}
     const gearList = pickSet ? arr(pickSet[3]) : arr(m.gear);
     const gear = {}; gearList.forEach(g => { gear[g[0]] = g; });
     const att = arr(m.att), attv = new Set(arr(m.attv));
-    const attIds = [...new Set([...arr((D.info && D.info.attunements) || []).map(a => a.id), ...att, ...attv])];
-    ['onyxia', 'hyjal', 'barrow'].forEach(a => { if (!attIds.includes(a)) attIds.push(a); });
+    const attIds = ATT_ONLY.slice();
     const kud = arr(D.kudos).filter(k => squash(k[1]) === squash(m.name));
     // upcoming raids this character is signed up for (in game by key; Discord by matching the name)
     const mine = [];
@@ -951,7 +953,7 @@ footer a{color:var(--muted);text-decoration:underline}
           <div class="panel" style="margin-top:16px"><div class="ph">Loot</div>${arr(m.loot).length ? arr(m.loot).map(l => `<div class="row"><div class="grow">${itemLink(l[0], 0, '', l[4], l[5])}${l[3] ? ` <span class="pill o" style="margin-left:6px">${esc(String(l[3]).replace(/,/g, ' · '))}</span>` : ''}<div class="sub">${esc(l[2] || '')}</div></div><span class="sub">${l[1] ? new Date(l[1] * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : ''}</span></div>`).join('') : '<div class="sec sub">No loot recorded.</div>'}</div>
         </div>
         <div>
-          <div class="panel"><div class="ph">Attunements</div><div class="sec">${attIds.map(a => `<div style="display:flex;justify-content:space-between;padding:4px 0;font-size:13px"><span>${esc(ATTNAME(a))}</span>${attv.has(a) ? '<span style="color:var(--green)">&#10003; Verified</span>' : att.includes(a) ? '<span style="color:var(--gold)">Ticked</span>' : '<span class="sub">Not yet</span>'}</div>`).join('')}<div class="sub" style="margin-top:6px">Verified = read from the game (quests and items). Ticked = marked by hand.</div></div></div>
+          <div class="panel"><div class="ph">Attunements</div><div class="sec">${attIds.map(a => `<div style="display:flex;justify-content:space-between;padding:4px 0;font-size:13px"><span>${esc(ATTNAME(a))}</span>${attv.has(a) ? '<span style="color:var(--green)">&#10003; Verified</span>' : att.includes(a) ? '<span style="color:var(--gold)">Ticked</span>' : attP(m, a) && attP(m, a).done > 0 ? `<span style="color:var(--orange,#ffb838)" title="${esc(attP(m, a).cur ? 'Working on ' + attP(m, a).cur : '')}">Quest ${attP(m, a).done} of ${attP(m, a).total}</span>` : '<span class="sub">Not yet</span>'}</div>${(() => { const p = attP(m, a); return (!attv.has(a) && p && p.done > 0) ? `<div style="height:6px;background:#22262b;border-radius:3px;margin:2px 0 6px"><div style="height:6px;width:${Math.round(p.done / Math.max(1, p.total) * 100)}%;background:var(--orange,#ffb838);border-radius:3px"></div></div>${p.cur ? `<div class="sub">Working on: ${esc(p.cur)}</div>` : ''}` : ''; })()}`).join('')}<div class="sub" style="margin-top:6px">Verified = read from the game (quests and items). Ticked = marked by hand. Quest progress comes from their quest log.</div></div></div>
           <div class="panel" style="margin-top:16px"><div class="ph">Professions</div><div class="sec">${m.profs.length ? m.profs.map(([p, r, mx]) => `<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:13px"><span>${esc(p)}</span><span class="sub">${r}/${mx}</span></div><div class="skill"><i style="width:${mx ? r / mx * 100 : 0}%"></i></div></div>`).join('') : '<span class="sub">None saved.</span>'}</div></div>
           ${tal.class || tal.legacy ? `<div class="panel" style="margin-top:16px"><div class="ph">Talents</div><div class="sec">${talHtml('class')}${talHtml('legacy')}</div></div>` : ''}
           <div class="panel" style="margin-top:16px"><div class="ph">Lockouts</div><div class="sec">${arr(m.locks).length ? arr(m.locks).map(l => `<div style="display:flex;justify-content:space-between;font-size:13px;padding:3px 0"><span>${esc(Array.isArray(l) ? l[0] : l)}</span><span class="sub">${Array.isArray(l) && l[3] ? `${l[2]}/${l[3]} · ` : ''}${Array.isArray(l) && l[1] ? 'resets ' + new Date(l[1] * 1000).toLocaleDateString(undefined, { weekday: 'short' }) : ''}</span></div>`).join('') : '<span class="sub">Not saved anywhere.</span>'}</div></div>
@@ -1029,13 +1031,14 @@ footer a{color:var(--muted);text-decoration:underline}
     const fit40 = Math.min(...roles.map(r => Math.floor(byRole[r].length / NEED40[r])));
     const fit20 = Math.min(...roles.map(r => Math.floor(byRole[r].length / NEED20[r])));
     // attunements
-    const attList = arr((D.info || {}).attunements).length ? arr(D.info.attunements) : [{ id: 'onyxia', name: "Onyxia's Lair" }, { id: 'hyjal', name: 'Hyjal Summit' }, { id: 'barrow', name: 'Barrow Deeps' }];
+    const attList = (arr((D.info || {}).attunements).length ? arr(D.info.attunements) : [{ id: 'onyxia', name: "Onyxia's Lair" }]).filter(a => ATT_ONLY.includes(a.id));
     const funnel = attList.map(a => {
       const att = m60.filter(m => arr(m.att).includes(a.id) || arr(m.attv).includes(a.id));
       const ver = m60.filter(m => arr(m.attv).includes(a.id));
       const close = m60.filter(m => active(m) && !arr(m.att).includes(a.id) && !arr(m.attv).includes(a.id));
       const rolesA = {}; roles.forEach(r => { rolesA[r] = att.filter(m => (roleOf(m)[0]) === r).length; });
-      return { a, att, ver, close, rolesA };
+      const prog = close.filter(m => attP(m, a.id) && attP(m, a.id).done > 0).sort((x, y) => attP(y, a.id).done - attP(x, a.id).done);
+      return { a, att, ver, close, rolesA, prog };
     });
     // specs
     const specs = {}; let withTal = 0;
@@ -1074,8 +1077,9 @@ footer a{color:var(--muted);text-decoration:underline}
       <div class="panel" style="margin-top:16px"><div class="ph">Attunements<span class="r">level 60 mains</span></div>
         <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));padding:14px;margin:0">${funnel.map(f => `<div class="card" style="padding:12px">
           <h3 style="font-size:15px">${esc(f.a.name)}</h3>
-          ${hbar(m60.length, m60.length, '#59606b', 'Level 60')}${hbar(f.att.length, m60.length, 'var(--gold)', 'Attuned')}${hbar(f.ver.length, m60.length, 'var(--green)', 'Verified')}
+          ${hbar(m60.length, m60.length, '#59606b', 'Level 60')}${hbar(f.att.length, m60.length, 'var(--gold)', 'Attuned')}${hbar(f.ver.length, m60.length, 'var(--green)', 'Verified')}${hbar(f.prog.length, m60.length, 'var(--orange,#ffb838)', 'On the quests')}
           <div class="sub" style="margin-top:6px">Attuned by role: ${roles.map(r => `${ROLE[r]} ${f.rolesA[r]}`).join(' · ')}</div>
+          ${f.prog.length ? `<details style="margin-top:6px" open><summary class="sub" style="cursor:pointer">${f.prog.length} working on the quests</summary><div style="margin-top:4px">${f.prog.slice(0, 40).map(m => { const p = attP(m, f.a.id); return `<div class="sub" style="display:flex;justify-content:space-between;gap:8px"><span>${who(m.key)}</span><span title="${esc(p.cur ? 'Working on ' + p.cur : '')}">${p.done} of ${p.total}</span></div>`; }).join('')}</div></details>` : ''}
           ${f.close.length ? `<details style="margin-top:6px"><summary class="sub" style="cursor:pointer">${f.close.length} active level 60s not attuned</summary><div class="sub" style="margin-top:4px">${f.close.slice(0, 60).map(m => who(m.key)).join(', ')}${f.close.length > 60 ? ' and more' : ''}</div></details>` : ''}
         </div>`).join('')}</div>
         <div class="sec sub">Verified = read from the game (quests and items). Attuned also counts ones ticked by hand.</div></div>
