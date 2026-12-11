@@ -677,7 +677,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
       const col = CLASS[c] || '#bbb';
       const head = (c || '?') !== last ? (last = c || '?', `<div class="clshead" style="color:${col};border-color:${col}40">${esc(CLASSNAME[c] || 'Other')}<span>${counts[c || '?']}</span></div>`) : '';
       const nameHtml = m ? `<a href="#/roster/${m.key}" style="color:${col}" title="${esc(k)}${r.rh ? ' in Discord' : ''}">${esc(m.name)}</a>` : `<span style="color:${col}">${esc(k)}</span>`;
-      return `${head}<div class="who"><span class="dot" style="background:${col}"></span>${nameHtml}${spec ? `<span class="sub">${esc(spec)}</span>` : ''}${m && m.flex && !r.rh ? `<span class="sub" title="can also play">+${ROLE[m.flex][0]}</span>` : ''}${src === 'd' && !r.rh ? '<span class="src d" title="signed up in Discord">Discord</span>' : ''}</div>`;
+      return `${head}<div class="who"><span class="dot" style="background:${col}"></span>${nameHtml}${spec ? `<span class="sub">${esc(spec)}</span>` : ''}${m && m.flex && !r.rh ? `<span class="sub" title="can also play">+${ROLE[m.flex][0]}</span>` : ''}${src === 'd' && !r.rh ? '<span class="src d" title="signed up in Discord">Discord</span>' : ''}${arr(r.confirmed).includes(k) ? '<span style="color:var(--green)" title="placed in the comp and confirmed they\'re coming">&#10003;</span>' : ''}</div>`;
     }).join('') : '<div class="sub">nobody yet</div>'}</div>`;
   }
   // Dec 2026: same layout as in game (0.33.x): a week strip across the top, the day's raids as cards on the left,
@@ -700,7 +700,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
   }
   function needCards(r) {
     const n = role => (r.signups[role] || []).length;
-    return `<div class="need">${['tank', 'healer', 'melee', 'ranged'].map(x => `<div><b>${n(x)}</b><span>${ROLE[x]}${x === 'melee' || x === 'ranged' ? '' : 's'}</span></div>`).join('')}</div>`;
+    return `<div class="need">${['tank', 'healer', 'melee', 'ranged'].map(x => `<div><b>${n(x)}${r.need && r.need[x] ? `<span class="sub" style="font-size:13px;font-weight:400"> / ${r.need[x]}</span>` : ''}</b><span>${ROLE[x]}${x === 'melee' || x === 'ranged' ? '' : 's'}</span></div>`).join('')}</div>`;
   }
   // ---------------------------------------------------------------- Signed up more than once (Dec 2026)
   // For raid leaders: everyone signed up to two or more upcoming raids (in game and Discord), with the
@@ -831,7 +831,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
             ${sel.note ? `<p class="note" style="margin:10px 0 0">"${esc(sel.note)}"</p>` : ''}</div>
           <div class="sec">${needCards(sel)}<h3>Everyone signed up</h3><div class="roles">${['tank', 'healer', 'melee', 'ranged'].map(x => roleCol(sel, x)).join('')}</div>
             ${sel.late.length || sel.absent.length || (sel.tentative || []).length || sel.bench.length ? `<div class="sub" style="margin-top:10px">${[sel.late.length ? 'Late: ' + sel.late.map(who).join(', ') : '', (sel.tentative || []).length ? 'Tentative: ' + sel.tentative.map(who).join(', ') : '', sel.bench.length ? 'Bench: ' + sel.bench.map(who).join(', ') : '', sel.absent.length ? "Can't make it: " + sel.absent.map(who).join(', ') : ''].filter(Boolean).join(' · ')}</div>` : ''}</div>
-          ${sel.comp ? `<div class="sec"><h3>Groups <span class="pill g" style="margin-left:6px;text-transform:none;letter-spacing:0">Published</span></h3><div class="groups">${sel.comp.map(([g, list]) => `<div class="grp"><b>${esc(g)}</b>${list.map(k => `<div class="who">${who(k)}</div>`).join('')}</div>`).join('')}</div></div>` : ''}
+          ${sel.comp ? `<div class="sec"><h3>${sel.compState ? 'Comp' : 'Groups'} <span class="pill g" style="margin-left:6px;text-transform:none;letter-spacing:0">${sel.compState === 'locked' ? 'Locked' : 'Published'}</span></h3><div class="groups">${sel.comp.map(([g, list]) => `<div class="grp"><b>${esc(g)}</b>${list.map(k => `<div class="who">${who(k)}</div>`).join('')}</div>`).join('')}</div></div>` : ''}
           ${sel.walkthrough ? `<div class="sec"><h3>Walkthrough</h3><div style="white-space:pre-wrap">${esc(sel.walkthrough)}</div></div>` : ''}
           <div class="sec sub">${howToSign(sel)}</div></div>` : `<div class="panel empty">${raids.length ? 'Pick a day with raids above.' : 'No raids posted.'}</div>`}
       </div>`;
@@ -1179,6 +1179,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
         <div>
           <div class="panel"><div class="ph">Gear${(() => { const g = gearOf({ gear: gearList }); const at = pickSet ? pickSet[2] : m.gearAt; return g ? `<span class="r">${g.score ? `gear score <b style="color:var(--text)">${g.score}</b> · ` : ''}${g.ench ? `${g.enchDone}/${g.ench} enchanted · ` : ''}saved ${at ? ago(at) : ''}</span>` : (at ? `<span class="r">saved ${ago(at)}</span>` : ''); })()}</div>
             ${sets.length ? `<div class="chips" style="padding:10px 14px 0;margin:0"><button class="chip${pickSet ? '' : ' on'}" data-set="">Wearing</button>${sets.map(x => `<button class="chip${pickSet && pickSet[0] === x[0] ? ' on' : ''}" data-set="${esc(x[0])}">${esc(x[1])}</button>`).join('')}</div>` : ''}
+            ${statsHtml(pickSet ? pickSet[4] : m.stats)}
             ${gearList.length ? `<div class="gear">${SLOTORDER.map(sl => { const g = gear[sl]; return `<div class="gs"><span class="sub">${SLOTNAME[sl]}${g && +g[5] ? ` <span style="float:right;color:var(--dim)" title="item level">${g[5]}</span>` : ''}</span>${g ? itemLink(g[1], g[2], g[2] ? ' <span class="sub" title="enchanted">&#10022;</span>' : (ENCHANTABLE.includes(+sl) ? ' <span style="color:var(--orange);font-size:11px" title="not enchanted">no enchant</span>' : ''), g[3], g[4]) : '<span class="sub">-</span>'}</div>`; }).join('')}</div>`
               : `<div class="sec sub">${m.addon ? 'No gear saved yet. It saves when they log in with Guild Muster.' : 'Not running Guild Muster, so no gear is saved.'}</div>`}</div>
           <div class="panel" style="margin-top:16px"><div class="ph">Loot</div>${arr(m.loot).length ? arr(m.loot).filter((l, i, all) => !all.slice(0, i).some(o => o[0] === l[0] && Math.abs((o[1] || 0) - (l[1] || 0)) < 2700)).map(l => `<div class="row"><div class="grow">${itemLink(l[0], 0, '', l[4], l[5])}${l[3] ? ` <span class="pill o" style="margin-left:6px">${esc(String(l[3]).replace(/,/g, ' · '))}</span>` : ''}<div class="sub">${esc(l[2] || '')}</div></div><span class="sub">${l[1] ? new Date(l[1] * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : ''}</span></div>`).join('') : '<div class="sec sub">No loot recorded.</div>'}</div>
@@ -1196,6 +1197,21 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     try { if (window.$WowheadPower) $WowheadPower.refreshLinks(); } catch (e) {}
   }
   const memSet = {};
+  // Guild Muster 0.36.2+: each set's stats, as the gear viewer in game shows them
+  const STATF = [['ilvl', 'Item level'], ['armor', 'Armor'], ['sta', 'Stamina'], ['str', 'Strength'], ['agi', 'Agility'], ['int', 'Intellect'], ['spi', 'Spirit'], ['def', 'Defense'], ['dodge', 'Dodge', 1], ['parry', 'Parry', 1], ['block', 'Block', 1], ['blockv', 'Block value'],
+    ['ap', 'Attack power'], ['rap', 'Ranged attack power'], ['hit', 'Hit', 1], ['crit', 'Crit', 1], ['rcrit', 'Ranged crit', 1], ['spd', 'Spell damage'], ['heal', 'Healing'], ['shit', 'Spell hit', 1], ['scrit', 'Spell crit', 1], ['haste', 'Haste', 1], ['mp5', 'Mana per 5'],
+    ['regen', 'Mana per 5 while casting'], ['holy', 'Holy damage'], ['fire', 'Fire damage'], ['nature', 'Nature damage'], ['frost', 'Frost damage'], ['shadow', 'Shadow damage'], ['arcane', 'Arcane damage'], ['fr', 'Fire resistance'], ['nr', 'Nature resistance'], ['frr', 'Frost resistance'], ['sr', 'Shadow resistance'], ['ar', 'Arcane resistance']];
+  const STATL = Object.fromEntries(STATF.map(f => [f[0], f])), STATSHORT = { ilvl: 'iLvl', armor: 'Armor', sta: 'Sta', str: 'Str', agi: 'Agi', int: 'Int', spi: 'Spi', def: 'Def', dodge: 'Dodge', parry: 'Parry', block: 'Block', blockv: 'Block val', ap: 'AP', rap: 'RAP', hit: 'Hit', crit: 'Crit', rcrit: 'Crit', spd: 'Spell dmg', heal: 'Healing', shit: 'Spell hit', scrit: 'Spell crit', haste: 'Haste', mp5: 'MP5', regen: 'Casting regen' };
+  const statV = (k, v) => v == null ? '-' : k === 'ilvl' ? (+v).toFixed(2) : STATL[k] && STATL[k][2] ? (Math.abs(v - Math.round(v)) < .05 ? Math.round(v) : (+v).toFixed(1)) + '%' : Math.round(v);
+  function statsHtml(st) {
+    if (!st || !st.vals) return '';
+    const view = arr(st.view).filter(k => st.vals[k] != null);
+    const all = STATF.filter(f => st.vals[f[0]] != null);
+    return `<div class="sec" style="padding:10px 14px"><div style="display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px">${view.map(k => `<span><span class="sub">${esc(STATSHORT[k] || k)}</span> <b>${statV(k, st.vals[k])}</b></span>`).join('')}
+        ${st.sheet ? `<span class="sub" title="${esc(st.buffs ? 'Read with buffs up: ' + st.buffs : 'From their character sheet')}" style="color:${st.buffs ? 'var(--blue)' : 'var(--muted)'}">${st.buffs ? 'with buffs' : 'from their character sheet'}</span>` : '<span class="sub">from the items</span>'}</div>
+      <details style="margin-top:6px"><summary class="sub" style="cursor:pointer">All stats</summary><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:2px 16px;margin-top:6px;font-size:12.5px">${all.map(f => `<div style="display:flex;justify-content:space-between"><span class="sub">${esc(f[1])}</span><b style="font-weight:600">${statV(f[0], st.vals[f[0]])}</b></div>`).join('')}</div>
+      <div class="sub" style="margin-top:6px">${st.sheet ? 'From their character sheet when the set was saved: talents, race and set bonuses included' + (st.buffs ? '. Buffs up then: ' + esc(st.buffs) : '') : 'Added up from the items' + (st.missing ? ` (${st.missing} not loaded when this was published)` : '')}.</div></details></div>`;
+  }
 
   // ---------------------------------------------------------------- Stats (Dec 2026)
   // Raid readiness from the guild's own data: level spread per class, bench depth by role, the
