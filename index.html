@@ -218,26 +218,106 @@ footer a{color:var(--muted);text-decoration:underline}
 .chip.on{border-color:var(--hi);color:var(--gold);background:rgba(168,118,30,.15)}
 .pr2{color:var(--dim);font-size:11px;margin-top:2px}
 @media (max-width:560px){.cu .nm.ell,.cu .sub.ell{white-space:normal}nav{flex-wrap:wrap;overflow:visible}nav a{padding:6px 9px;font-size:13px}.lvh,.lvr{grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,.6fr))}}
+
+/* ===== 2026-12 overhaul: the in-game Refreshed look, grouped navigation, Go to ===== */
+:root{--edge2:#5a3f14;--glow:#2a1d08}
+body{background:#06080a radial-gradient(1400px 520px at 50% -160px,#33240c 0%,transparent 72%)}
+header{background:linear-gradient(180deg,#120d06f2,#07090bee);border-bottom:0}
+header::after{content:"";display:block;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 30%,var(--gold) 70%,transparent);opacity:.7}
+.bar{height:66px;gap:14px}
+.emb{width:46px;height:46px;flex:none;border:2px solid var(--gold);border-radius:3px;background:#070604;padding:2px;box-shadow:0 0 0 1px #000,0 2px 10px #0008;position:relative}
+.emb img{width:100%;height:100%;display:block;object-fit:cover}
+.emb::after{content:"";position:absolute;inset:2px;border:1px solid #ffeebb40;pointer-events:none}
+.brand{flex-direction:column;align-items:flex-start;gap:0}
+.brand b{font-size:21px;line-height:1.1;text-shadow:0 2px 0 #000}
+.brand span{font-size:11px;letter-spacing:.3px}
+.goto{position:relative;margin-left:auto;flex:0 1 300px;min-width:150px}
+.goto input{width:100%;padding:8px 12px 8px 32px;border-radius:6px;border:1px solid var(--edge);background:#030405 url("https://wow.zamimg.com/images/wow/icons/small/inv_misc_spyglass_02.jpg") no-repeat 8px center/16px;color:var(--text);font:inherit;font-size:13px;outline:none}
+.goto input:focus{border-color:var(--gold)}
+.goto kbd{position:absolute;right:8px;top:50%;transform:translateY(-50%);font:11px Inter,sans-serif;color:var(--dim);border:1px solid #2b2f36;border-radius:4px;padding:0 5px}
+.gores{position:absolute;top:calc(100% + 6px);left:0;right:0;min-width:330px;background:#0b0e12;border:1px solid var(--hi);border-radius:8px;box-shadow:0 14px 30px #000c;z-index:40;max-height:420px;overflow:auto;display:none}
+.gores.on{display:block}
+.gores a{display:flex;align-items:center;gap:10px;padding:7px 10px;color:var(--text);font-size:13px;border-bottom:1px solid #15181d}
+.gores a.sel,.gores a:hover{background:#2a1d0866}
+.gores a span.k{margin-left:auto;color:var(--dim);font-size:11px;white-space:nowrap}
+.gores .none{padding:12px;color:var(--muted);font-size:13px}
+/* top navigation: words on a bar with their icon, a gold bar under the open one */
+.navbar{border-bottom:1px solid #1d1912;background:#07090bcc}
+nav#nav{margin:0;gap:2px;height:42px;align-items:stretch}
+nav#nav a{display:flex;align-items:center;gap:7px;border-radius:0;padding:0 12px;color:#b9b6aa;position:relative;background:none;box-shadow:none}
+nav#nav a img{width:16px;height:16px;border-radius:2px;opacity:.8;box-shadow:0 0 0 1px #000}
+nav#nav a:hover{color:var(--text);background:#ffffff06}
+nav#nav a.on{color:var(--gold);background:linear-gradient(180deg,transparent,#2a1d0866)}
+nav#nav a.on img{opacity:1}
+nav#nav a.on::after{content:"";position:absolute;left:8px;right:8px;bottom:0;height:2px;background:var(--gold);box-shadow:0 0 8px var(--gold)}
+nav#nav .hdisc{margin:6px 0 6px 10px}
+/* breadcrumb row with Back and the section's pages */
+.crumb{display:flex;align-items:center;gap:10px;margin:14px 0 0;flex-wrap:wrap}
+.crumb .back{padding:5px 12px;font-size:12px}
+.crumb .path{color:var(--muted);font-size:13px}
+.crumb .path b{color:var(--text);font-weight:500}
+.crumb .path i{font-style:normal;color:#5d6463;margin:0 6px}
+.seg{display:flex;margin-left:auto;border:1px solid var(--edge);border-radius:6px;background:var(--panel);padding:2px;gap:2px;flex-wrap:wrap}
+.seg a{padding:5px 12px;font-size:12.5px;color:#b9b6aa;border-radius:4px;position:relative}
+.seg a:hover{color:var(--text);background:#ffffff08}
+.seg a.on{color:var(--gold);background:#2a1d08}
+.seg a.on::after{content:"";position:absolute;left:6px;right:6px;bottom:1px;height:2px;background:var(--gold)}
+.subnav{display:none}
+/* panels: a title strip that fades into the theme colour, an accent bar or a framed icon */
+.panel,.card{border-color:#2a2418;border-radius:4px;background:linear-gradient(180deg,#0e1217,#0b0e12)}
+.ph{background:linear-gradient(180deg,#2a1e0d,#150f07);border-bottom:1px solid #6a4a1a66;border-radius:3px 3px 0 0;position:relative;padding:10px 14px 10px 22px;text-shadow:0 1px 0 #000}
+.ph::before{content:"";position:absolute;left:10px;top:50%;width:3px;height:15px;margin-top:-7.5px;background:var(--gold);box-shadow:0 0 6px var(--gold)}
+.ph.plain{background:none;border:0;text-shadow:none}.ph.plain::before{display:none}
+.ph.gem{padding-left:44px}.ph.gem::before{display:none}
+.ph.gem .gi{position:absolute;left:9px;top:50%;margin-top:-12px}
+.gi{width:24px;height:24px;border:1px solid var(--gold);background:#070604;padding:1px;display:inline-block;flex:none;box-shadow:0 0 0 1px #000}
+.gi img{width:100%;height:100%;display:block}
+.gi.lg{width:44px;height:44px;border-width:2px;padding:2px}
+.pagehead h1{font-size:28px;text-shadow:0 2px 0 #000;display:flex;align-items:center;gap:12px}
+.pagehead h1 .gi{width:36px;height:36px;border-width:2px}
+.btn{border-radius:4px;background:linear-gradient(180deg,#1a1f25,#111418)}
+.btn.gold{background:linear-gradient(180deg,#4a3410,#2a1d08);color:#ffeec8;border-color:var(--gold)}
+.btn.gold:hover{color:#fff}
+.row{border-bottom-color:#14171c}
+.rcard,.day{border-radius:4px}
+.day.on{box-shadow:inset 0 -2px 0 var(--gold)}
+/* home: this week strip and guild pulse */
+.wkh{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;padding:12px 14px 6px}
+.wkh button{background:var(--panel2);border:1px solid #232830;border-radius:4px;color:var(--text);padding:7px 4px;cursor:pointer;font:inherit;text-align:center}
+.wkh button:hover{border-color:var(--hi)}
+.wkh button.on{border-color:var(--gold);background:#1c170c;box-shadow:inset 0 -2px 0 var(--gold)}
+.wkh small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.wkh b{display:block;font-size:18px;margin:1px 0}
+.wkh span{font-size:11px;color:var(--dim)}.wkh span.y{color:var(--gold)}
+.pulse{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px}
+.pulse b{display:block;font-size:26px;font-weight:600;color:var(--gold);line-height:1.1}
+.pulse b.g{color:var(--green)}
+.pulse span{font-size:12px;color:var(--muted)}
+.rbars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 2px}
+.rbars div{font-size:12px;color:var(--muted)}.rbars b{color:var(--text);font-weight:600}
+.rbars i{display:block;height:6px;border-radius:3px;background:#000;margin-top:4px;overflow:hidden}
+.rbars i u{display:block;height:100%;background:linear-gradient(90deg,#b31b0f,var(--orange))}
+.rbars i u.full{background:linear-gradient(90deg,#1e8a2e,var(--green))}
+.next{border-radius:4px;border-color:var(--edge2);background:linear-gradient(135deg,#21180b,#0c0f13 65%);position:relative;overflow:hidden}
+.next .wm{position:absolute;right:-18px;bottom:-18px;width:150px;height:150px;opacity:.09;filter:grayscale(.2)}
+/* attunements and lockouts */
+.qstep{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 14px;border-bottom:1px solid #14171c}
+.qstep .n{width:26px;height:26px;border-radius:50%;border:1px solid var(--edge);display:grid;place-items:center;font-size:12px;color:var(--gold2)}
+.ppl{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;margin-top:3px}
+.lk td.s{color:var(--orange)}.lk td.f{color:var(--green)}.lk td.na{color:var(--red)}
+@media (max-width:900px){.goto{order:3;flex:1 1 100%;max-width:none}.bar{height:auto;flex-wrap:wrap;padding:10px 16px}.pulse{grid-template-columns:repeat(2,minmax(0,1fr))}.seg{margin-left:0}}
+@media (max-width:560px){.wkh{grid-template-columns:repeat(4,minmax(0,1fr))}.rbars{grid-template-columns:repeat(2,minmax(0,1fr))}nav#nav{height:auto;flex-wrap:wrap}nav#nav a{padding:8px 9px}}
 </style>
 <script>const whTooltips = { colorLinks: false, iconizeLinks: false, renameLinks: false };</script>
 <script src="https://wow.zamimg.com/js/tooltips.js" defer></script>
 </head>
 <body>
 <header><div class="wrap bar">
-  <a class="brand" href="#/"><b>&lt;The Revenant&gt;</b><span>Guild Muster</span></a>
-  <nav id="nav">
-    <a href="#/" data-p="home">Home</a>
-    <a href="#/raids" data-p="raids">Raids</a>
-    <a href="#/events" data-p="events">Events</a>
-    <a href="#/fundraisers" data-p="fundraisers">Fundraisers</a>
-    <a href="#/crafting" data-p="crafting">Crafting</a>
-    <a href="#/community" data-p="community">Community</a>
-    <a href="#/roster" data-p="roster">Roster</a>
-    <a href="#/stats" data-p="stats">Stats</a>
-    <a href="#/join" data-p="join">Join us</a>
-    <a href="#/guide" data-p="guide">Guide</a>
-  </nav>
-</div></header>
+  <a class="emb" href="#/" title="The Revenant"><img id="embimg" src="https://wow.zamimg.com/images/wow/icons/large/inv_bannerpvp_01.jpg" alt=""></a>
+  <a class="brand" href="#/"><b>&lt;The Revenant&gt;</b><span>Guild Muster · WoW Forever</span></a>
+  <div class="goto"><input id="goto" placeholder="Go to a page, person, raid..." autocomplete="off" aria-label="Go to"><kbd>/</kbd><div class="gores" id="gores"></div></div>
+</div>
+<div class="navbar"><div class="wrap"><nav id="nav"></nav></div></div></header>
 <main class="wrap" id="app"></main>
 <footer><div class="wrap">Guild Muster, outside the game. Read-only: sign up in game, or on Discord for Discord raids. <span id="foot"></span> Tooltips by <a href="https://www.wowhead.com/classic" target="_blank" rel="noopener">Wowhead</a>.</div></footer>
 
@@ -392,33 +472,49 @@ footer a{color:var(--muted);text-decoration:underline}
   const howToSign = r => r.rh ? 'Posted on Discord. To sign up or change your role, use the Raid-Helper post in Discord.' : 'Posted in game with Guild Muster. To sign up or change your role, use Raids &amp; Events in game.';
 
   // ---------------------------------------------------------------- Home
+  const homeState = { day: 0 };
   function pageHome() {
     const live = x => x.at >= new Date(NOW - 2 * 3600e3);
     const upcoming = [...raids.map(r => ({ ...r, type: 'raid' })), ...events.map(e => ({ ...e, type: 'event' }))].filter(live).sort((a, b) => a.at - b.at);
-    const next = upcoming[0];
+    const nextR = upcoming.find(x => x.type === 'raid');
+    const next = nextR || upcoming[0];
     const u = next ? until(next.at) : null;
     const nOnline = D.members.filter(online).length;
-    const crafters = D.crafters.filter(c => c.featured.length).length;
+    const nAddon = D.members.filter(m => m.addon).length;
+    const nAtt = D.members.filter(m => +m.level >= 60 && (arr(m.attv).includes('onyxia') || arr(m.att).includes('onyxia'))).length;
+    const n60 = D.members.filter(m => +m.level >= 60).length;
+    // role bars for the next raid: signed up against what it needs (posted raids carry their needs)
+    const NEEDS = { 40: { tank: 4, healer: 10, melee: 12, ranged: 14 }, 20: { tank: 2, healer: 5, melee: 6, ranged: 7 }, 10: { tank: 2, healer: 2, melee: 3, ranged: 3 } };
+    const rbars = r => { const need = r.need || NEEDS[sizeOf(r)] || null; return `<div class="rbars">${['tank', 'healer', 'melee', 'ranged'].map(x => { const n = (r.signups[x] || []).length, want = need ? need[x] || 0 : 0;
+      return `<div>${ROLE[x]} <b>${n}</b>${want ? `<span> / ${want}</span><i><u class="${n >= want ? 'full' : ''}" style="width:${Math.min(100, n / want * 100)}%"></u></i>` : ''}</div>`; }).join('')}</div>`; };
+    // this week: seven days, click one to see it
+    const days = [...Array(7)].map((_, i) => addDays(new Date(NOW), i));
+    const onDay = d => upcoming.filter(x => dayKey(x.at) === dayKey(d));
+    const pick = days[homeState.day] || days[0];
+    const dayList = onDay(pick);
+    const fund = (D.fundraisers || []).filter(f => f.open)[0];
     app.innerHTML = `${stamp()}
       <div class="hero">
-        <div class="next">${next ? `<div class="k">Next up · ${next.type === 'raid' ? esc(next.kind) + ' raid' : esc(next.kind)}</div>${next.type === 'raid' ? `<div style="margin-top:6px">${srcTag(next)}</div>` : ''}
+        <div class="next">${next ? `<img class="wm" onerror="this.remove()" src="${IC(next.type === 'raid' ? raidIcon(next) : 'inv_misc_toy_07')}" alt=""><div class="k">${next === nextR ? 'Next raid' : 'Next up'} · ${next.type === 'raid' ? esc(next.kind) + ' raid' : esc(next.kind)}</div>${next.type === 'raid' ? `<div style="margin-top:6px">${srcTag(next)}</div>` : ''}
           <h2>${esc(next.title)}</h2><div>${both(next.at)}</div>
           ${next.at <= new Date(NOW) ? '<div class="happening">HAPPENING NOW</div>' : `<div class="count"><div><b>${u.dd}</b><span>days</span></div><div><b>${u.hh}</b><span>hours</span></div><div><b>${u.mm}</b><span>min</span></div></div>`}
-          <div class="sub">${next.type === 'raid' ? `${count(next)}${next.size ? ' / ' + next.size : ''} signed up · led by ${esc(next.leader)}` : `${next.going.length} going · hosted by ${esc(next.host)}`}</div>
-          <div style="margin-top:12px"><a class="btn gold" href="#/${next.type === 'raid' ? 'raids/' + next.id : 'events'}">See the ${next.type}</a></div>` : '<div class="empty">Nothing planned yet.</div>'}</div>
-        <div class="panel cu"><div class="ph">Coming up<a class="r" href="#/raids">All raids &rarr;</a></div>
-          ${upcoming.slice(0, 5).map(x => `
-            <a class="row" href="#/${x.type === 'raid' ? 'raids/' + x.id : 'events'}"><span class="pill ${x.type === 'raid' ? (x.kind === 'PvP' ? 'r' : 'o') : 'b'}">${x.type === 'raid' ? esc(x.kind) : 'Event'}</span>
-              <div class="grow"><div class="nm ell">${esc(x.title)}</div><div class="sub ell" title="${esc(fmt(x.at, D.serverTZ))} server time">${x.type === 'raid' ? srcTag(x) : ''}${fmtS(x.at)} <span style="opacity:.7">your time</span></div></div>
-              <span class="sub" style="white-space:nowrap">${x.type === 'raid' ? (count(x) + (x.size ? '/' + x.size : ' signed')) : x.going.length + ' going'}</span></a>`).join('')}
+          <div class="sub">${next.type === 'raid' ? `${count(next)}${next.size ? ' / ' + next.size : ''} signed up · led by ${esc(next.leader)}` : `${(next.going || []).length} going · hosted by ${esc(next.host)}`}</div>
+          ${next.type === 'raid' ? rbars(next) : ''}
+          <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn gold" href="#/${next.type === 'raid' ? 'raids/' + next.id : 'events'}">See the ${next.type}</a><a class="btn" href="#/raids">All raids &amp; events</a></div>` : '<div class="empty">Nothing planned yet.</div>'}</div>
+        <div class="panel"><div class="ph">This week<span class="r">${pick.toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' })}</span></div>
+          <div class="wkh">${days.map((d, i) => { const n = onDay(d).length; return `<button data-hd="${i}" class="${i === homeState.day ? 'on' : ''}"><small>${i ? d.toLocaleDateString(undefined, { weekday: 'short' }) : 'Today'}</small><b>${d.getDate()}</b><span class="${n ? 'y' : ''}">${n ? n + (n === 1 ? ' item' : ' items') : '-'}</span></button>`; }).join('')}</div>
+          ${dayList.length ? dayList.map(x => `<a class="row" href="#/${x.type === 'raid' ? 'raids/' + x.id : 'events'}">${gem(x.type === 'raid' ? raidIcon(x) : 'inv_misc_toy_07')}
+              <div class="grow"><div class="nm ell">${esc(x.title)}</div><div class="sub ell">${x.type === 'raid' ? srcTag(x) : '<span class="pill b" style="margin-right:6px">Event</span>'}${tfmt(x.at)} your time</div></div>
+              <span class="sub" style="white-space:nowrap">${x.type === 'raid' ? (count(x) + (x.size ? '/' + x.size : ' signed')) : (x.going || []).length + ' going'}</span></a>`).join('')
+            : `<div class="sec sub">Nothing planned for ${homeState.day ? pick.toLocaleDateString(undefined, { weekday: 'long' }) : 'today'}.</div>`}
         </div>
       </div>
-      ${(D.fundraisers || []).filter(f => f.open).slice(0, 1).map(f => { const nt = nextTarget(f); const top = nt ? nt[0] : 0; const next = nt && (f.total || 0) < nt[0] ? nt : null; return `<a class="panel" href="#/fundraisers" style="display:block;padding:14px;margin:0 0 16px">
-        <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap"><span class="pill o">Fundraiser</span><b style="font-family:Cinzel,serif;font-size:18px">${esc(f.title)}</b><span class="sub" style="margin-left:auto">${(f.total || 0).toLocaleString()}g raised${next ? ` · next: ${esc(next[1] || 'stretch goal')} at ${next[0].toLocaleString()}g` : ' · every goal met'}${f.tickets ? ` · 1 ticket per ${f.tickets.per}g` : ''}</span></div>
-        <div style="margin-top:8px">${top ? `<div class="prog" style="height:10px"><i style="width:${Math.min(100, (f.total || 0) / top * 100)}%"></i></div>` : ''}</div></a>`; }).join('')}
-      <div class="cols cols2" style="margin-bottom:16px">${joinCard()}<div class="panel"><div class="ph">This week's raids<a class="r" href="#/raids">All raids &rarr;</a></div>${scheduleHtml(5)}</div></div>
-      <div class="stat"><div><b>${D.members.length}</b><span>characters</span></div><div><b style="color:var(--green)">${nOnline}</b><span>online at the last update</span></div>
-        <div><b>${crafters}</b><span>crafters on the Worker board</span></div><div><b>${D.recipes.length}</b><span>recipes shared</span></div></div>
+      <div class="panel" style="margin-bottom:16px"><div class="ph">Guild pulse<span class="r">${D.updated ? 'at the last update' : ''}</span></div>
+        <div class="pulse"><div><b>${D.members.length}</b><span>characters in the guild</span></div><div><b class="g">${nOnline}</b><span>online at the last update</span></div>
+          <div><b>${nAddon}</b><span>use Guild Muster</span></div><div><b>${nAtt}</b><span>of ${n60} level 60s Onyxia attuned · <a href="#/attuned" style="color:var(--gold)">see who</a></span></div></div>
+        ${fund ? (() => { const nt = nextTarget(fund); const top = nt ? nt[0] : 0; const nx = nt && (fund.total || 0) < nt[0] ? nt : null; return `<a class="row" href="#/fundraisers">${gem('inv_misc_coin_04')}<div class="grow"><div class="nm ell">${esc(fund.title)} <span class="sub">${(fund.total || 0).toLocaleString()}g raised${nx ? ` · next: ${esc(nx[1] || 'stretch goal')} at ${nx[0].toLocaleString()}g` : ' · every goal met'}</span></div>${top ? `<div style="margin-top:6px">${bar(Math.min(100, (fund.total || 0) / top * 100))}</div>` : ''}</div></a>`; })() : ''}
+      </div>
+      <div class="cols cols2" style="margin-bottom:16px">${joinCard()}<div class="panel"><div class="ph">Coming up<a class="r" href="#/raids">All raids &rarr;</a></div>${scheduleHtml(5)}</div></div>
       <div class="cols3">
         <div class="panel"><div class="ph">Worker board<a class="r" href="#/crafting">Open &rarr;</a></div>
           ${D.crafters.some(c => c.featured.length) ? '' : `<div class="sec sub">${D.loading ? 'Loading...' : 'Nobody on the Worker board yet.'}</div>`}${D.crafters.filter(c => c.featured.length).slice(0, 4).map(c => `<div class="row"><span class="dot" style="background:${online(M[c.key]) ? 'var(--green)' : '#444'}"></span>
@@ -429,10 +525,145 @@ footer a{color:var(--muted);text-decoration:underline}
         <div class="panel"><div class="ph">Latest kudos</div>
           ${D.kudos.length ? '' : `<div class="sec sub">${D.loading ? 'Loading...' : 'No kudos yet.'}</div>`}${D.kudos.map(k => `<div class="row"><div class="grow"><div class="ell"><b>${esc(k[0])}</b> <span class="sub">to</span> <b>${esc(k[1])}</b></div><div class="sub ell"><span style="color:var(--gold)">${esc(k[2])}</span>${k[3] ? ' · "' + esc(k[3]) + '"' : ''}</div></div></div>`).join('')}</div>
       </div>`;
+    app.querySelectorAll('[data-hd]').forEach(b => b.onclick = () => { homeState.day = +b.dataset.hd; pageHome(); app.insertAdjacentHTML('afterbegin', crumb('home')); gemPanels(); });
+  }
+
+  // ---------------------------------------------------------------- Attuned (as Members > Attuned in game)
+  function pageAttuned() {
+    const sixty = D.members.filter(m => +m.level >= 55);
+    const steps = {};
+    let ver = [], tick = [], none = [];
+    sixty.forEach(m => {
+      const v = arr(m.attv).includes('onyxia'), t = arr(m.att).includes('onyxia'), p = attP(m, 'onyxia');
+      if (v) ver.push(m); else if (t) tick.push(m);
+      else if (p && p.total) { const k = p.done + 1; (steps[k] = steps[k] || { n: k, total: p.total, quest: p.cur, list: [] }).list.push(m); if (p.cur && !steps[k].quest) steps[k].quest = p.cur; }
+      else none.push(m);
+    });
+    const byName = l => l.sort((a, b) => a.name.localeCompare(b.name));
+    const ppl = l => `<div class="ppl">${byName(l).map(m => `<a href="#/member/${m.key}" style="color:${CLASS[m.class]}">${esc(m.name)}</a>`).join('')}</div>`;
+    const st = Object.values(steps).sort((a, b) => a.n - b.n);
+    const inProg = st.reduce((n, s) => n + s.list.length, 0);
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>${gem('inv_misc_head_dragon_01')}Onyxia attunement</h1><p>Level 55 and up. Quest progress comes from each character's own quest log (they need Guild Muster). Group up with people on the same step.</p></div>
+      <div class="pulse panel" style="margin:16px 0"><div><b class="g">${ver.length}</b><span>attuned (checked by the game)</span></div><div><b>${tick.length}</b><span>attuned (ticked by hand)</span></div><div><b style="color:var(--orange)">${inProg}</b><span>part way through</span></div><div><b style="color:var(--muted)">${none.length}</b><span>not started, or no data</span></div></div>
+      <div class="cols cols2" style="margin-bottom:40px"><div class="panel"><div class="ph">In progress, by next quest<span class="r">${inProg} people</span></div>
+        ${st.length ? st.map(s => `<div class="qstep"><span class="n">${s.n}</span><div class="grow"><div class="nm">${s.quest ? esc(s.quest) : 'Step ' + s.n + ' of ' + s.total}</div>${ppl(s.list)}</div><span class="sub">${s.list.length}</span></div>`).join('') : '<div class="sec sub">Nobody part way through right now.</div>'}</div>
+        <div><div class="panel"><div class="ph">Attuned<span class="r">${ver.length + tick.length}</span></div><div class="sec">${ppl(ver)}${tick.length ? `<div class="sub" style="margin-top:8px">Ticked by hand:</div>${ppl(tick)}` : ''}</div></div>
+          <div class="panel" style="margin-top:16px"><div class="ph">Not attuned yet<span class="r">${none.length}</span></div><div class="sec">${none.length ? ppl(none) : '<span class="sub">Everyone has started.</span>'}</div></div></div></div>`;
+  }
+
+  // ---------------------------------------------------------------- Lockouts (as Members > Lockouts in game: level 60s, one column per raid)
+  const lockState = { free: 'all' };
+  function pageLockouts() {
+    const nowS = NOW / 1000;
+    const sixty = D.members.filter(m => +m.level >= 60 && (m.addon || arr(m.locks).length));
+    const cols = [...RAIDNAMES];
+    sixty.forEach(m => arr(m.locks).forEach(l => { const n = lockName(l); if (!cols.includes(n)) cols.push(n); }));
+    const attuned = m => arr(m.attv).includes('onyxia') || arr(m.att).includes('onyxia') ? true : (attP(m, 'onyxia') ? false : null);
+    const cell = (m, n) => {
+      const l = arr(m.locks).find(x => lockName(x) === n && (!Array.isArray(x) || !x[1] || x[1] > nowS));
+      if (l) return ['s', `Saved${Array.isArray(l) && l[3] ? ' ' + l[2] + '/' + l[3] : ''}`];
+      if (n === "Onyxia's Lair") { const a = attuned(m); if (a === false) return ['na', 'Not attuned']; if (a === null) return ['f', 'Free <span class="sub">(attunement unknown)</span>']; }
+      return ['f', 'Free'];
+    };
+    const list = sixty.filter(m => lockState.free === 'all' || cell(m, lockState.free)[0] === 'f').sort((a, b) => !!b.online - !!a.online || a.name.localeCompare(b.name));
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>${gem('inv_misc_key_03')}Who's saved where</h1><p>Level 60s. From each character's own game, shared when they log in with Guild Muster or kill a boss. Lockouts reset ${esc(resetText())} your time.</p></div>
+      <div class="chips" style="margin-top:14px"><button class="chip${lockState.free === 'all' ? ' on' : ''}" data-free="all">Everyone</button>${cols.map(n => `<button class="chip${lockState.free === n ? ' on' : ''}" data-free="${esc(n)}">Free for ${esc(n)}</button>`).join('')}<span class="sub" style="margin-left:auto;align-self:center">${list.length} characters</span></div>
+      <div class="panel tbl" style="margin:16px 0 40px"><table class="rtable lk"><thead><tr><th>Character</th>${cols.map(n => `<th>${esc(n)}</th>`).join('')}</tr></thead><tbody>
+        ${list.map(m => `<tr><td><span class="dot" style="background:${online(m) ? 'var(--green)' : '#444'};margin-right:6px"></span><a href="#/member/${m.key}" style="color:${CLASS[m.class]};font-weight:600">${esc(m.name)}</a></td>${cols.map(n => { const [c, t] = cell(m, n); return `<td class="${c}">${t}</td>`; }).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length + 1}" class="empty">Nobody matches.</td></tr>`}
+      </tbody></table></div>`;
+    app.querySelectorAll('[data-free]').forEach(b => b.onclick = () => { lockState.free = b.dataset.free; pageLockouts(); app.insertAdjacentHTML('afterbegin', crumb('lockouts')); gemPanels(); });
   }
 
   // ---------------------------------------------------------------- Raids
   // Dec 2026: each role column is grouped by class, under a class-colored heading
+
+  // ===== 2026-12 overhaul: grouped navigation (as in game), breadcrumb with Back, Go to =====
+  const IC = n => `https://wow.zamimg.com/images/wow/icons/medium/${n}.jpg`;
+  const gem = (n, cls = '') => `<span class="gi ${cls}"><img src="${IC(n)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"></span>`;
+  // [id, label, icon, [ [hash, label], ... ] ]; the first page is where the section opens
+  const NAV = [
+    ['home', 'Overview', 'inv_misc_book_11', [['#/', 'Overview']]],
+    ['raids', 'Raids & Events', 'inv_misc_head_dragon_01', [['#/raids', 'Raids'], ['#/events', 'Events'], ['#/fundraisers', 'Fundraisers'], ['#/raids/multi', 'Signed up twice']]],
+    ['members', 'Members', 'inv_misc_groupneedmore', [['#/roster', 'Roster'], ['#/attuned', 'Attuned'], ['#/lockouts', 'Lockouts'], ['#/stats', 'Stats']]],
+    ['crafting', 'Crafting', 'trade_blacksmithing', [['#/crafting', 'Worker board'], ['#/crafting/find', 'Find a crafter'], ['#/crafting/looking', 'Looking for'], ['#/crafting/professions', 'Professions'], ['#/crafting/requested', 'Most requested'], ['#/crafting/lockboxes', 'Lockboxes'], ['#/crafting/market', 'Market']]],
+    ['community', 'Community', 'inv_misc_note_02', [['#/community', 'Community']]],
+    ['guide', 'Guide', 'inv_misc_map_01', [['#/guide', 'Guide']]],
+    ['join', 'Join us', 'inv_bannerpvp_01', [['#/join', 'Join us']]],
+  ];
+  const PAGEGROUP = { home: 'home', raids: 'raids', events: 'raids', fundraisers: 'raids', roster: 'members', member: 'members', attuned: 'members', lockouts: 'members', stats: 'members', crafting: 'crafting', community: 'community', guide: 'guide', join: 'join' };
+  function drawNav() {
+    document.getElementById('nav').innerHTML = NAV.map(([id, label, ic, pages]) => `<a href="${pages[0][0]}" data-p="${id}"><img src="${IC(ic)}" alt="" onerror="this.remove()">${esc(label)}</a>`).join('');
+  }
+  drawNav();
+  const curHash = () => location.hash && location.hash !== '#' ? location.hash : '#/';
+  function crumb(p, arg) {
+    const gid = PAGEGROUP[p] || 'home';
+    const g = NAV.find(x => x[0] === gid);
+    const h = curHash();
+    const pages = g[3];
+    // the page this hash belongs to: the longest matching page link
+    let on = null;
+    pages.forEach(([hh]) => { if ((h === hh || h.startsWith(hh + '/')) && (!on || hh.length > on.length)) on = hh; });
+    if (p === 'member') on = '#/roster';
+    const onLabel = (pages.find(x => x[0] === on) || [])[1];
+    const detail = p === 'member' && M[arg] ? M[arg].name : p === 'raids' && arg && arg !== 'multi' && !arg.startsWith('d-') ? ((raids.find(r => r.id === arg) || {}).title || '') : '';
+    const parts = [g[1], pages.length > 1 && onLabel ? onLabel : '', detail].filter(Boolean);
+    return `<div class="crumb"><a class="btn back" href="javascript:history.back()">&larr; Back</a><span class="path">${parts.map((x, i) => i === parts.length - 1 ? `<b>${esc(x)}</b>` : esc(x)).join('<i>›</i>')}</span>
+      ${pages.length > 1 ? `<div class="seg">${pages.map(([hh, l]) => `<a href="${hh}" class="${hh === on ? 'on' : ''}">${esc(l)}</a>`).join('')}</div>` : ''}</div>`;
+  }
+  // Go to: pages, members, raids, events, recipes
+  function gotoIndex() {
+    const out = [];
+    NAV.forEach(([id, label, ic, pages]) => pages.forEach(([h, l]) => out.push({ t: pages.length > 1 ? l : label, k: pages.length > 1 ? label : 'Page', h, ic })));
+    raids.filter(r => r.at >= new Date(NOW - 3 * 3600e3)).forEach(r => out.push({ t: r.title, k: (r.rh ? 'Discord raid · ' : 'Raid · ') + r.at.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' }), h: '#/raids/' + r.id, ic: 'inv_misc_head_dragon_01' }));
+    events.filter(e => e.at >= new Date(NOW - 86400e3)).forEach(e => out.push({ t: e.title, k: 'Event', h: '#/events', ic: 'inv_misc_toy_07' }));
+    (D.fundraisers || []).filter(f => f.open).forEach(f => out.push({ t: f.title, k: 'Fundraiser', h: '#/fundraisers', ic: 'inv_misc_coin_04' }));
+    D.members.forEach(m => out.push({ t: m.name, k: `${m.level || ''} ${CLASSNAME[m.class] || ''}`.trim(), h: '#/member/' + m.key, col: CLASS[m.class] }));
+    return out;
+  }
+  const goEl = document.getElementById('goto'), goRes = document.getElementById('gores');
+  let goList = [], goSel = 0;
+  const words = s => fold(s).split(/[^a-z0-9']+/).filter(Boolean);
+  function goFind(q) {
+    const qw = words(q); if (!qw.length) return [];
+    const order = { Page: 0 };
+    return gotoIndex().filter(x => { const tw = words(x.t + ' ' + (x.k === 'Page' ? '' : x.k)); return qw.every(w => tw.some(t => t.startsWith(w))); })
+      .sort((a, b) => ((a.col ? 3 : a.h.startsWith('#/raids/') ? 2 : 0) - (b.col ? 3 : b.h.startsWith('#/raids/') ? 2 : 0)) || a.t.localeCompare(b.t)).slice(0, 12);
+  }
+  function goDraw() {
+    goRes.innerHTML = goList.length ? goList.map((x, i) => `<a href="${x.h}" class="${i === goSel ? 'sel' : ''}">${x.ic ? gem(x.ic) : '<span class="dot" style="background:' + (x.col || '#888') + ';margin:0 8px"></span>'}<span style="${x.col ? 'color:' + x.col + ';font-weight:600' : ''}">${esc(x.t)}</span><span class="k">${esc(x.k)}</span></a>`).join('') : '<div class="none">Nothing matches.</div>';
+    goRes.classList.toggle('on', !!goEl.value.trim());
+  }
+  goEl.addEventListener('input', () => { goList = goFind(goEl.value); goSel = 0; goDraw(); });
+  goEl.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') { goSel = Math.min(goList.length - 1, goSel + 1); goDraw(); e.preventDefault(); }
+    else if (e.key === 'ArrowUp') { goSel = Math.max(0, goSel - 1); goDraw(); e.preventDefault(); }
+    else if (e.key === 'Enter' && goList[goSel]) { location.hash = goList[goSel].h; goEl.value = ''; goRes.classList.remove('on'); goEl.blur(); }
+    else if (e.key === 'Escape') { goEl.value = ''; goRes.classList.remove('on'); goEl.blur(); }
+  });
+  goRes.addEventListener('click', () => { goEl.value = ''; goRes.classList.remove('on'); });
+  goEl.addEventListener('blur', () => setTimeout(() => goRes.classList.remove('on'), 200));
+  addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== goEl && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); goEl.focus(); } });
+  // panel titles get a framed icon where one fits
+  const PH_ICON = [[/^next up|^next raid/i, 'inv_misc_head_dragon_01'], [/coming up|this week/i, 'inv_misc_pocketwatch_01'], [/worker board/i, 'trade_blacksmithing'], [/looking for/i, 'inv_misc_bag_10'],
+    [/kudos/i, 'spell_holy_prayerofspirit'], [/guild events|events/i, 'inv_misc_toy_07'], [/fundrais/i, 'inv_misc_coin_04'], [/attun/i, 'inv_misc_head_dragon_01'], [/lockout/i, 'inv_misc_key_03'],
+    [/gear/i, 'inv_chest_chain_05'], [/loot/i, 'inv_misc_bag_10'], [/profession/i, 'trade_blacksmithing'], [/talent/i, 'inv_misc_book_09'], [/signed up/i, 'inv_misc_note_01'], [/join/i, 'inv_bannerpvp_01'],
+    [/polls/i, 'inv_misc_note_02'], [/guild pulse/i, 'spell_holy_prayerofspirit'], [/recent/i, 'inv_misc_note_06']];
+  function gemPanels() {
+    app.querySelectorAll('.ph').forEach(ph => {
+      if (ph.classList.contains('gem') || ph.classList.contains('plain')) return;
+      const t = (ph.firstChild && ph.firstChild.textContent || ph.textContent || '').trim();
+      const hit = PH_ICON.find(([re]) => re.test(t));
+      if (hit) { ph.classList.add('gem'); ph.insertAdjacentHTML('afterbegin', gem(hit[1])); }
+    });
+  }
+  // Raid emblems for the raid's zone
+  const raidIcon = r => /onyxia|\bony\b/i.test(`${r.title} ${r.zone || ''} ${r.channel || ''}`) ? 'inv_misc_head_dragon_01' : /hyjal/i.test(`${r.title} ${r.zone || ''}`) ? 'inv_misc_herb_felblossom' : /barrow/i.test(`${r.title} ${r.zone || ''}`) ? 'inv_misc_bone_humanskull_01' : r.kind === 'PvP' ? 'inv_bannerpvp_01' : 'inv_misc_note_02';
+  // The game's raid name ("The Barrow Deeps") is the guild's ("Barrow Deeps"): one lockout, one column
+  const RAIDNAMES = ['Barrow Deeps', 'Hyjal Summit', "Onyxia's Lair"];
+  const canon = n => { const q = squash(String(n || '').replace(/^the\s+/i, '')); return RAIDNAMES.find(x => squash(x) === q) || n; };
+  const lockName = l => canon(Array.isArray(l) ? l[0] : l);
+
   const CLASSORDER = { WARRIOR: 1, PALADIN: 2, DRUID: 3, SHAMAN: 4, PRIEST: 5, ROGUE: 6, HUNTER: 7, MAGE: 8, WARLOCK: 9 };
   function roleCol(r, role) {
     const l = (r.signups[role] || []).map(([k, src, cls, spec]) => {
@@ -584,7 +815,7 @@ footer a{color:var(--muted);text-decoration:underline}
       <div class="wk"><div class="ctl"><b>${md(wk0)} - ${md(days[6])}</b><div><a href="#/raids/d-${dayKey(addDays(dayD, -7))}" title="Previous week">&lt;</a><a href="#/raids/d-${dayKey(addDays(dayD, 7))}" title="Next week">&gt;</a><a href="#/raids/d-${today}">Today</a></div></div>
         ${days.map(d => { const k = dayKey(d), n = onDay(k).length; return `<a class="day ${k === raidState.day ? 'on' : ''} ${n ? '' : 'none'}" href="#/raids/d-${k}"><div class="k">${k === today ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' })}</div><b>${d.getDate()}</b><div class="n">${n ? n + ' raid' + (n === 1 ? '' : 's') : 'no raids'}</div></a>`; }).join('')}</div>
       <div class="cols raidcols">
-        <div><div class="ph" style="padding:0 2px 8px">${raidState.day === today ? 'Today, ' : ''}${dayD.toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' })}</div>
+        <div><div class="ph plain" style="padding:0 2px 8px">${raidState.day === today ? 'Today, ' : ''}${dayD.toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' })}</div>
           ${list.length ? list.map(r => { const n = role => (r.signups[role] || []).length; return `<a class="rcard ${r === sel ? 'sel' : ''}" href="#/raids/${r.id}">
             <div style="display:flex;gap:6px;align-items:center"><span class="pill ${r.kind === 'PvP' ? 'r' : 'o'}">${esc(r.kind)}</span>${srcTag(r)}<span class="sub" style="margin-left:auto">${tfmt(r.at)}</span></div>
             <div class="t">${esc(r.title)}</div><div class="sub ell">led by ${esc(r.leader)} · ${fmt(r.at, D.serverTZ)} Server</div>
@@ -595,7 +826,7 @@ footer a{color:var(--muted);text-decoration:underline}
         </div>
         ${sel ? `<div class="panel"><div class="sec" style="padding:16px 14px">
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${sel.kind === 'PvP' ? 'r' : 'o'}">${esc(sel.kind)} raid</span>${srcTag(sel)}<span class="sub">${sel.size ? sel.size + '-player · ' : ''}led by ${esc(sel.leader)}${sel.channel ? ' · #' + esc(sel.channel) : ''}</span><span class="sub" style="margin-left:auto"><b style="color:var(--gold)">${count(sel)}</b>${sel.size ? ' of ' + sel.size : ''} signed up</span></div>
-            <h2 style="font-family:Cinzel,serif;font-size:24px;margin:8px 0 4px">${esc(sel.title)}</h2><div>${both(sel.at)}</div>${sel.rhAt ? `<div class="sub" style="color:#ff8f1f">Time from the post's title. Raid-Helper's time said ${fmt(sel.rhAt)}.</div>` : ''}
+            <h2 style="font-family:Cinzel,serif;font-size:24px;margin:8px 0 4px;display:flex;gap:12px;align-items:center">${gem(raidIcon(sel), 'lg')}<span>${esc(sel.title)}</span></h2><div>${both(sel.at)}</div>${sel.rhAt ? `<div class="sub" style="color:#ff8f1f">Time from the post's title. Raid-Helper's time said ${fmt(sel.rhAt)}.</div>` : ''}
             ${sel.late.length || (sel.tentative || []).length || sel.absent.length ? `<div class="sub" style="margin-top:6px">${[sel.late.length ? sel.late.length + ' late' : '', (sel.tentative || []).length ? sel.tentative.length + ' tentative' : '', sel.absent.length ? sel.absent.length + " can't make it" : ''].filter(Boolean).join(' · ')}</div>` : ''}
             ${sel.note ? `<p class="note" style="margin:10px 0 0">"${esc(sel.note)}"</p>` : ''}</div>
           <div class="sec">${needCards(sel)}<h3>Everyone signed up</h3><div class="roles">${['tank', 'healer', 'melee', 'ranged'].map(x => roleCol(sel, x)).join('')}</div>
@@ -727,11 +958,11 @@ footer a{color:var(--muted);text-decoration:underline}
         <td class="hide-sm">${ROLE[m.role] || ''}${m.flex ? `<div class="sub">also ${ROLE[m.flex]}</div>` : ''}</td>
         <td class="hide-sm">${m.ready ? '<span class="pill g">Raid ready</span>' : m.level === 60 ? '<span class="pill m">Not yet</span>' : ''}${attLine(m)}${(m.gear || []).length ? `<div class="sub" style="margin-top:3px"><a href="#/member/${m.key}">Gear saved</a> ${m.gearAt ? ago(m.gearAt) : ''}</div>` : ''}</td>
         <td>${profCell(m)}</td>
-        <td class="hide-sm sub">${m.locks.length ? 'Saved: ' + m.locks.map(l => esc(Array.isArray(l) ? l[0] : l)).join(', ') : ''}${m.kudos ? `<div>${m.kudos} kudos</div>` : ''}</td>
+        <td class="hide-sm sub">${m.locks.length ? 'Saved: ' + [...new Set(m.locks.map(lockName))].map(esc).join(', ') : ''}${m.kudos ? `<div>${m.kudos} kudos</div>` : ''}</td>
         <td class="hide-sm" style="text-align:right">${url ? `<a class="arm" href="${url}" target="_blank" rel="noopener">Armory &#8599;</a>` : '<span class="arm" title="Paste the official armory link format into armoryUrl to turn these on" style="opacity:.5">Armory &#8599;</span>'}<div class="sub" style="margin-top:4px">${online(m) ? '<span style="color:var(--green)">online</span>' : esc(m.seen)}</div></td></tr>`; }).join('') || '<tr><td colspan="6" class="empty">Nobody matches.</td></tr>';
       document.querySelectorAll('[data-prof]').forEach(a => a.onclick = () => { cstate.prof = a.dataset.prof; cstate.q = ''; });
     };
-    app.innerHTML = `${stamp()}<div class="pagehead"><h1>Roster</h1><p>Everyone in the guild, mains with their alts. Click a name for their gear, attunements, talents, lockouts and loot.</p></div>
+    app.innerHTML = `${stamp()}<div class="pagehead"><h1>${gem('inv_misc_groupneedmore')}Roster</h1><p>Everyone in the guild, mains with their alts. Click a name for their gear, attunements, talents, lockouts and loot.</p></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><input class="input" id="rq" style="flex:1;min-width:200px" placeholder="Name, rank or profession" value="${esc(rstate.q)}">
         <select class="input" id="rc"><option value="all">All classes</option>${Object.entries(CLASSNAME).map(([k, v]) => `<option value="${k}" ${rstate.cls === k ? 'selected' : ''}>${v}</option>`).join('')}</select>
         <select class="input" id="rr"><option value="all">All roles</option>${Object.entries(ROLE).map(([k, v]) => `<option value="${k}" ${rstate.role === k ? 'selected' : ''}>${v}</option>`).join('')}</select></div>
@@ -938,7 +1169,7 @@ footer a{color:var(--muted);text-decoration:underline}
     const tal = m.talents || {};
     const talHtml = kind => arr(tal[kind]).length ? `<div style="margin:6px 0"><span class="sub">${kind === 'legacy' ? 'Legacy' : 'Talents'}:</span> ${arr(tal[kind]).map(t => `${esc(t[0])} <b>${t[1]}</b>`).join(' / ')}</div>` : '';
     const url = armory(m);
-    app.innerHTML = `${stamp()}<div style="margin:14px 0 4px"><a class="btn" href="#/roster/${m.key}">&larr; Roster</a></div>
+    app.innerHTML = `${stamp()}
       <div class="pagehead" style="margin-top:8px"><h1 style="color:${CLASS[m.class] || 'var(--text)'}">${esc(m.name)}</h1>
         <p>Level ${m.level || '?'} ${esc(m.race || '')} ${esc(CLASSNAME[m.class] || '')} · ${esc(m.rank)}${ROLE[m.role] ? ' · ' + ROLE[m.role] + (m.flex ? ' (also ' + ROLE[m.flex] + ')' : '') : ''}
         · ${online(m) ? '<span style="color:var(--green)">online at the last update</span>' : esc(m.seen ? 'seen ' + m.seen : '')}
@@ -950,13 +1181,13 @@ footer a{color:var(--muted);text-decoration:underline}
             ${sets.length ? `<div class="chips" style="padding:10px 14px 0;margin:0"><button class="chip${pickSet ? '' : ' on'}" data-set="">Wearing</button>${sets.map(x => `<button class="chip${pickSet && pickSet[0] === x[0] ? ' on' : ''}" data-set="${esc(x[0])}">${esc(x[1])}</button>`).join('')}</div>` : ''}
             ${gearList.length ? `<div class="gear">${SLOTORDER.map(sl => { const g = gear[sl]; return `<div class="gs"><span class="sub">${SLOTNAME[sl]}${g && +g[5] ? ` <span style="float:right;color:var(--dim)" title="item level">${g[5]}</span>` : ''}</span>${g ? itemLink(g[1], g[2], g[2] ? ' <span class="sub" title="enchanted">&#10022;</span>' : (ENCHANTABLE.includes(+sl) ? ' <span style="color:var(--orange);font-size:11px" title="not enchanted">no enchant</span>' : ''), g[3], g[4]) : '<span class="sub">-</span>'}</div>`; }).join('')}</div>`
               : `<div class="sec sub">${m.addon ? 'No gear saved yet. It saves when they log in with Guild Muster.' : 'Not running Guild Muster, so no gear is saved.'}</div>`}</div>
-          <div class="panel" style="margin-top:16px"><div class="ph">Loot</div>${arr(m.loot).length ? arr(m.loot).map(l => `<div class="row"><div class="grow">${itemLink(l[0], 0, '', l[4], l[5])}${l[3] ? ` <span class="pill o" style="margin-left:6px">${esc(String(l[3]).replace(/,/g, ' · '))}</span>` : ''}<div class="sub">${esc(l[2] || '')}</div></div><span class="sub">${l[1] ? new Date(l[1] * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : ''}</span></div>`).join('') : '<div class="sec sub">No loot recorded.</div>'}</div>
+          <div class="panel" style="margin-top:16px"><div class="ph">Loot</div>${arr(m.loot).length ? arr(m.loot).filter((l, i, all) => !all.slice(0, i).some(o => o[0] === l[0] && Math.abs((o[1] || 0) - (l[1] || 0)) < 2700)).map(l => `<div class="row"><div class="grow">${itemLink(l[0], 0, '', l[4], l[5])}${l[3] ? ` <span class="pill o" style="margin-left:6px">${esc(String(l[3]).replace(/,/g, ' · '))}</span>` : ''}<div class="sub">${esc(l[2] || '')}</div></div><span class="sub">${l[1] ? new Date(l[1] * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : ''}</span></div>`).join('') : '<div class="sec sub">No loot recorded.</div>'}</div>
         </div>
         <div>
           <div class="panel"><div class="ph">Attunements</div><div class="sec">${attIds.map(a => `<div style="display:flex;justify-content:space-between;padding:4px 0;font-size:13px"><span>${esc(ATTNAME(a))}</span>${attv.has(a) ? '<span style="color:var(--green)">&#10003; Verified</span>' : att.includes(a) ? '<span style="color:var(--gold)">Ticked</span>' : attP(m, a) && attP(m, a).done > 0 ? `<span style="color:var(--orange,#ffb838)" title="${esc(attP(m, a).cur ? 'Working on ' + attP(m, a).cur : '')}">Quest ${attP(m, a).done} of ${attP(m, a).total}</span>` : '<span class="sub">Not yet</span>'}</div>${(() => { const p = attP(m, a); return (!attv.has(a) && p && p.done > 0) ? `<div style="height:6px;background:#22262b;border-radius:3px;margin:2px 0 6px"><div style="height:6px;width:${Math.round(p.done / Math.max(1, p.total) * 100)}%;background:var(--orange,#ffb838);border-radius:3px"></div></div>${p.cur ? `<div class="sub">Working on: ${esc(p.cur)}</div>` : ''}` : ''; })()}`).join('')}<div class="sub" style="margin-top:6px">Verified = read from the game (quests and items). Ticked = marked by hand. Quest progress comes from their quest log.</div></div></div>
           <div class="panel" style="margin-top:16px"><div class="ph">Professions</div><div class="sec">${m.profs.length ? m.profs.map(([p, r, mx]) => `<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:13px"><span>${esc(p)}</span><span class="sub">${r}/${mx}</span></div><div class="skill"><i style="width:${mx ? r / mx * 100 : 0}%"></i></div></div>`).join('') : '<span class="sub">None saved.</span>'}</div></div>
           ${tal.class || tal.legacy ? `<div class="panel" style="margin-top:16px"><div class="ph">Talents</div><div class="sec">${talHtml('class')}${talHtml('legacy')}</div></div>` : ''}
-          <div class="panel" style="margin-top:16px"><div class="ph">Lockouts</div><div class="sec">${arr(m.locks).length ? arr(m.locks).map(l => `<div style="display:flex;justify-content:space-between;font-size:13px;padding:3px 0"><span>${esc(Array.isArray(l) ? l[0] : l)}</span><span class="sub">${Array.isArray(l) && l[3] ? `${l[2]}/${l[3]} · ` : ''}${Array.isArray(l) && l[1] ? 'resets ' + new Date(l[1] * 1000).toLocaleDateString(undefined, { weekday: 'short' }) : ''}</span></div>`).join('') : '<span class="sub">Not saved anywhere.</span>'}</div></div>
+          <div class="panel" style="margin-top:16px"><div class="ph">Lockouts</div><div class="sec">${arr(m.locks).length ? arr(m.locks).map(l => `<div style="display:flex;justify-content:space-between;font-size:13px;padding:3px 0"><span>${esc(lockName(l))}</span><span class="sub">${Array.isArray(l) && l[3] ? `${l[2]}/${l[3]} · ` : ''}${Array.isArray(l) && l[1] ? 'resets ' + new Date(l[1] * 1000).toLocaleDateString(undefined, { weekday: 'short' }) : ''}</span></div>`).join('') : '<span class="sub">Not saved anywhere.</span>'}</div></div>
           <div class="panel" style="margin-top:16px"><div class="ph">Signed up</div>${mine.length ? mine.map(x => `<a class="row" href="#/raids/${x.r.id}"><div class="grow"><div class="nm ell">${esc(x.r.title)}</div><div class="sub">${fmt(x.r.at)} · ${ROLE[x.role]}${x.spec ? ' · ' + esc(x.spec) : ''}</div></div>${srcTag(x.r)}</a>`).join('') : '<div class="sec sub">Not signed up for any upcoming raid.</div>'}</div>
           ${kud.length ? `<div class="panel" style="margin-top:16px"><div class="ph">Kudos</div>${kud.map(k => `<div class="row"><div class="grow"><div class="sub"><b style="color:var(--text)">${esc(k[0])}</b> · <span style="color:var(--gold)">${esc(k[2])}</span></div>${k[3] ? `<div class="sub">"${esc(k[3])}"</div>` : ''}</div></div>`).join('')}</div>` : ''}
         </div>
@@ -1191,7 +1422,7 @@ footer a{color:var(--muted);text-decoration:underline}
     const [page, rawArg] = location.hash.replace(/^#\/?/, '').split('/');
     let arg = rawArg; try { arg = rawArg && decodeURIComponent(rawArg); } catch (e) {}
     const p = page || 'home';
-    document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === (p === 'member' ? 'roster' : p)));
+    document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === (PAGEGROUP[p] || 'home')));
     if (p === 'raids') pageRaids(arg);
     else if (p === 'events') pageEvents();
     else if (p === 'crafting') ({ find: pageFind, looking: pageLooking, professions: pageProfessions, requested: pageRequested, lockboxes: pageLockboxes, market: pageMarket }[arg] || pageBoard)();
@@ -1200,10 +1431,14 @@ footer a{color:var(--muted);text-decoration:underline}
     else if (p === 'roster') pageRoster(arg);
     else if (p === 'member') pageMember(arg);
     else if (p === 'stats') pageStats();
+    else if (p === 'attuned') pageAttuned();
+    else if (p === 'lockouts') pageLockouts();
     else if (p === 'join') pageJoin();
     else if (p === 'guide') pageGuide(arg);
     else pageHome();
     if ((p !== 'roster' && p !== 'guide') || !arg) scrollTo(0, 0);
+    app.insertAdjacentHTML('afterbegin', crumb(p, arg));
+    gemPanels();
   }
   // Discord button in the header once the guild's link is known
   function headerDiscord() {
