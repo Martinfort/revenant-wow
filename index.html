@@ -525,7 +525,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
         <div class="panel"><div class="ph">Latest kudos</div>
           ${D.kudos.length ? '' : `<div class="sec sub">${D.loading ? 'Loading...' : 'No kudos yet.'}</div>`}${D.kudos.map(k => `<div class="row"><div class="grow"><div class="ell"><b>${esc(k[0])}</b> <span class="sub">to</span> <b>${esc(k[1])}</b></div><div class="sub ell"><span style="color:var(--gold)">${esc(k[2])}</span>${k[3] ? ' · "' + esc(k[3]) + '"' : ''}</div></div></div>`).join('')}</div>
       </div>`;
-    app.querySelectorAll('[data-hd]').forEach(b => b.onclick = () => { homeState.day = +b.dataset.hd; pageHome(); app.insertAdjacentHTML('afterbegin', crumb('home')); gemPanels(); });
+    app.querySelectorAll('[data-hd]').forEach(b => b.onclick = () => { homeState.day = +b.dataset.hd; pageHome(); });
   }
 
   // ---------------------------------------------------------------- Attuned (as Members > Attuned in game)
@@ -571,7 +571,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
       <div class="panel tbl" style="margin:16px 0 40px"><table class="rtable lk"><thead><tr><th>Character</th>${cols.map(n => `<th>${esc(n)}</th>`).join('')}</tr></thead><tbody>
         ${list.map(m => `<tr><td><span class="dot" style="background:${online(m) ? 'var(--green)' : '#444'};margin-right:6px"></span><a href="#/member/${m.key}" style="color:${CLASS[m.class]};font-weight:600">${esc(m.name)}</a></td>${cols.map(n => { const [c, t] = cell(m, n); return `<td class="${c}">${t}</td>`; }).join('')}</tr>`).join('') || `<tr><td colspan="${cols.length + 1}" class="empty">Nobody matches.</td></tr>`}
       </tbody></table></div>`;
-    app.querySelectorAll('[data-free]').forEach(b => b.onclick = () => { lockState.free = b.dataset.free; pageLockouts(); app.insertAdjacentHTML('afterbegin', crumb('lockouts')); gemPanels(); });
+    app.querySelectorAll('[data-free]').forEach(b => b.onclick = () => { lockState.free = b.dataset.free; pageLockouts(); });
   }
 
   // ---------------------------------------------------------------- Raids
@@ -1453,9 +1453,19 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     else if (p === 'guide') pageGuide(arg);
     else pageHome();
     if ((p !== 'roster' && p !== 'guide') || !arg) scrollTo(0, 0);
-    app.insertAdjacentHTML('afterbegin', crumb(p, arg));
+    decorate();
+  }
+  // Every drawing of a page (a route, or a filter or chip redrawing it in place) gets the breadcrumb
+  // row and the framed panel icons.
+  function decorate() {
+    if (!app.querySelector(':scope > .crumb')) {
+      const [page, rawArg] = location.hash.replace(/^#\/?/, '').split('/');
+      let arg = rawArg; try { arg = rawArg && decodeURIComponent(rawArg); } catch (e) {}
+      app.insertAdjacentHTML('afterbegin', crumb(page || 'home', arg));
+    }
     gemPanels();
   }
+  new MutationObserver(() => decorate()).observe(app, { childList: true });
   // Discord button in the header once the guild's link is known
   function headerDiscord() {
     const u = discordUrl(), nav = document.getElementById('nav');
