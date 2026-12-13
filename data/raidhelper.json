@@ -3610,8 +3610,17 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797136510,
+   "lastUpdated": 1797138366,
    "signUps": [
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797137590
+    },
     {
      "name": "Gladstone -  'Buttons'",
      "className": "Ranged",
@@ -3629,6 +3638,15 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1797134939
+    },
+    {
+     "name": "Daweeki",
+     "className": "Ranged",
+     "specName": "Destruction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797138366
     },
     {
      "name": "Sovamere - Pulls Ass",
@@ -4013,5 +4031,5 @@
    "userId"
   ]
  },
- "updated": 1797137455
+ "updated": 1797150359
 }
