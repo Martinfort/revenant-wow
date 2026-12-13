@@ -107,6 +107,9 @@ select.input{padding:9px 10px}
 .groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .grp{background:var(--panel2);border:1px solid #1d2228;border-radius:8px;padding:8px}
 .grp b{font-size:11px;color:var(--gold2)}
+.grp.bench{opacity:.72}.grp.bench b{color:var(--muted,#929696)}
+.grp .who{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cf{display:inline-block;width:14px;margin-right:4px;font-weight:700;text-align:center}.cf.c{color:#45f263}.cf.x{color:#ff402e}
 /* raids: week strip + day cards (Dec 2026, as in game) */
 .wk{display:grid;grid-template-columns:200px repeat(7,minmax(0,1fr));gap:6px;margin:14px 0 16px;align-items:stretch}
 .wk .ctl{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;justify-content:center;gap:6px}
@@ -461,6 +464,14 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
       if (st === 'Absence') r.absent.push(nm); else if (st === 'Late') r.late.push(nm); else if (st === 'Tentative') r.tentative.push(nm); else if (st === 'Bench') r.bench.push(nm);
       else r.signups[GROUPROLE[st] || RHROLE[su.roleName] || SPECROLE[su.specName] || 'ranged'].push([nm, 'd', RHCLASS[st] || SPEC2CLASS[su.specName] || null, specLabel(su.specName)]);
     }
+    // the leader's Composition Tool layout (groups, bench, Confirm / Cancel), when the sync found one
+    if (e.comp && Array.isArray(e.comp.slots) && e.comp.slots.length) {
+      const cls = {}; for (const su of e.signUps || []) cls[su.name] = RHCLASS[su.className] || SPEC2CLASS[su.specName] || null;
+      const n = Math.max(e.comp.groups || 0, ...e.comp.slots.map(x => x.g || 0));
+      const groups = [...Array(n)].map(() => []);
+      for (const x of e.comp.slots.slice().sort((a, b) => (a.g - b.g) || (a.s - b.s))) if (x.g >= 1 && x.g <= n) groups[x.g - 1].push({ name: x.name || '?', cf: x.cf || '', cls: cls[x.name] || SPEC2CLASS[x.spec] || null });
+      r.rhComp = { bench: e.comp.bench || 0, groups, at: e.comp.at ? new Date(e.comp.at) : null };
+    }
     return r;
   }
   let events = D.events.map(e => ({ ...e, at: when(e.when) })).sort((a, b) => a.at - b.at);
@@ -470,6 +481,16 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
   // where a raid was posted: Discord (Raid-Helper) or in game (Guild Muster)
   const srcTag = r => r.rh ? '<span class="src d" title="Posted on Discord (Raid-Helper). Sign up on the Discord post.">Discord</span>' : '<span class="src g" title="Posted in game with Guild Muster. Sign up in game.">In game</span>';
   const howToSign = r => r.rh ? 'Posted on Discord. To sign up or change your role, use the Raid-Helper post in Discord.' : 'Posted in game with Guild Muster. To sign up or change your role, use Raids &amp; Events in game.';
+
+  // Raid-Helper's comp for a Discord raid: rostered groups, then the bench, with Confirm / Cancel
+  function rhCompBox(c) {
+    const all = c.groups.flat(), conf = all.filter(x => x.cf === 'c').length, canc = all.filter(x => x.cf === 'x').length;
+    const mark = cf => cf === 'c' ? '<span class="cf c" title="Confirmed">&#10003;</span>' : cf === 'x' ? '<span class="cf x" title="Cancelled">&#10005;</span>' : '<span class="cf n" title="Not confirmed yet"></span>';
+    const box = (g, i) => `<div class="grp${c.bench && i + 1 >= c.bench ? ' bench' : ''}"><b>${c.bench && i + 1 >= c.bench ? 'Bench · ' : ''}Group ${i + 1}</b>${g.map(x => `<div class="who">${mark(x.cf)}<span style="color:${CLASS[x.cls] || '#ddd'}">${esc(x.name)}</span></div>`).join('') || '<div class="sub">-</div>'}</div>`;
+    return `<div class="sec"><h3>Comp <span class="pill g" style="margin-left:6px;text-transform:none;letter-spacing:0">From Raid-Helper</span></h3>
+      <div class="sub" style="margin:-4px 0 8px">${conf} confirmed · ${canc} cancelled · ${all.length - conf - canc} not yet${c.bench ? ` · groups ${c.bench}+ are the bench` : ''}. Confirm or cancel on the Discord post.</div>
+      <div class="groups">${c.groups.map(box).join('')}</div></div>`;
+  }
 
   // ---------------------------------------------------------------- Home
   const homeState = { day: 0 };
@@ -831,6 +852,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
             ${sel.note ? `<p class="note" style="margin:10px 0 0">"${esc(sel.note)}"</p>` : ''}</div>
           <div class="sec">${needCards(sel)}<h3>Everyone signed up</h3><div class="roles">${['tank', 'healer', 'melee', 'ranged'].map(x => roleCol(sel, x)).join('')}</div>
             ${sel.late.length || sel.absent.length || (sel.tentative || []).length || sel.bench.length ? `<div class="sub" style="margin-top:10px">${[sel.late.length ? 'Late: ' + sel.late.map(who).join(', ') : '', (sel.tentative || []).length ? 'Tentative: ' + sel.tentative.map(who).join(', ') : '', sel.bench.length ? 'Bench: ' + sel.bench.map(who).join(', ') : '', sel.absent.length ? "Can't make it: " + sel.absent.map(who).join(', ') : ''].filter(Boolean).join(' · ')}</div>` : ''}</div>
+          ${sel.rhComp ? rhCompBox(sel.rhComp) : ''}
           ${sel.comp ? `<div class="sec"><h3>${sel.compState ? 'Comp' : 'Groups'} <span class="pill g" style="margin-left:6px;text-transform:none;letter-spacing:0">${sel.compState === 'locked' ? 'Locked' : 'Published'}</span></h3><div class="groups">${sel.comp.map(([g, list]) => `<div class="grp"><b>${esc(g)}</b>${list.map(k => `<div class="who">${who(k)}</div>`).join('')}</div>`).join('')}</div></div>` : ''}
           ${sel.walkthrough ? `<div class="sec"><h3>Walkthrough</h3><div style="white-space:pre-wrap">${esc(sel.walkthrough)}</div></div>` : ''}
           <div class="sec sub">${howToSign(sel)}</div></div>` : `<div class="panel empty">${raids.length ? 'Pick a day with raids above.' : 'No raids posted.'}</div>`}
