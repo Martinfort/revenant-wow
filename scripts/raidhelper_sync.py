@@ -4,7 +4,8 @@
 Runs in GitHub Actions every 15 minutes. Reads the server's events with the server API key
 (GitHub secret RAIDHELPER_API_KEY) and each upcoming event's sign-ups, and writes a trimmed,
 public-safe copy: titles, times, leader, description and sign-up names/classes/roles.
-Discord user IDs are NOT published. The key must be the SERVER key from /apikey (not /usersettings apikey). The file only changes (and is only committed) when an
+Discord user IDs are NOT published. Since Dec 2026 it also reads each event's Composition Tool
+layout (groups, slots and Confirm / Cancel) from raid-helper.xyz/api/event/<id>, which needs no key. The key must be the SERVER key from /apikey (not /usersettings apikey). The file only changes (and is only committed) when an
 event or sign-up actually changes.
 """
 import json, os, sys, time, urllib.request, urllib.error
@@ -39,6 +40,46 @@ def get(path, auth=True):
         LAST_ERROR.update({"request": path.split("/")[1], "error": type(e).__name__})
         print(f"Raid-Helper request failed: {type(e).__name__}", file=sys.stderr)
         return None
+
+
+COMP_URL = "https://raid-helper.xyz/api/event/"   # the Composition Tool's own data (public, no key)
+CONFIRM = {"confirmed": "c", "cancelled": "x"}
+
+
+def get_comp(eid):
+    """The event's Composition Tool layout, if the leader made one and it's visible to everyone:
+    {"bench": first bench group or 0, "groups": n, "at": lastUpdated, "slots": [{name, g, s, spec, role, cf}]}.
+    Discord user IDs are dropped. Returns None when there's no comp or it can't be read."""
+    req = urllib.request.Request(COMP_URL + eid, headers={"User-Agent": "revenant-hub-sync"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        print(f"Raid-Helper comp request failed for one event: {type(e).__name__}", file=sys.stderr)
+        return None
+    comp = data.get("comp") if isinstance(data, dict) else None
+    drop = comp.get("raidDrop") if isinstance(comp, dict) else None
+    if not isinstance(drop, list) or not drop:
+        return None
+    slots = []
+    for x in drop:
+        if not isinstance(x, dict) or not x.get("name"):
+            continue
+        g, sl = to_int(x.get("partyId")), to_int(x.get("slotId"))
+        if not g:
+            continue
+        slots.append({"name": str(x["name"])[:60], "g": g, "s": sl or 0, "spec": str(x.get("spec") or "")[:30],
+                      "role": str(x.get("class") or "")[:20], "cf": CONFIRM.get(x.get("isConfirmed"), "")})
+    if not slots:
+        return None
+    slots.sort(key=lambda a: (a["g"], a["s"]))
+    divide = comp.get("divideArray") or []
+    bench = 0
+    if "Bench" in divide:
+        i = divide.index("Bench")
+        nxt = divide[i + 1] if i + 1 < len(divide) else None
+        bench = to_int(nxt) or (i + 1)
+    return {"bench": bench, "groups": to_int(comp.get("partyPerRaid")) or max(a["g"] for a in slots), "at": to_int(data.get("last_updated")) or 0, "slots": slots}
 
 
 def event_list(data):
@@ -105,8 +146,12 @@ def main():
             su_keys_seen.update(s.keys())
             sus.append({k: s[k] for k in SIGNUP_FIELDS if s.get(k) not in (None, "")})
         out["signUps"] = sus
-        events.append(out)
         time.sleep(0.4)   # stay well inside Raid-Helper's rate limits
+        comp = get_comp(eid)
+        if comp:
+            out["comp"] = comp
+        events.append(out)
+        time.sleep(0.4)
     events.sort(key=lambda e: e.get("startTime") or 0)
     status(True, events=len(events), listShape=(type(listing).__name__ + (":" + ",".join(sorted(listing.keys()))[:200] if isinstance(listing, dict) else "")))
     body = {"source": "Raid-Helper", "events": events,
