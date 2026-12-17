@@ -1,6 +1,10 @@
 {
- "ok": true,
- "events": 11,
- "listShape": "dict:currentPage,eventsOverall,eventsTransmitted,pages,postedEvents",
- "at": 1797524211
+ "ok": false,
+ "problem": "could not list events",
+ "serverIdLooksNumeric": true,
+ "keyLength": 40,
+ "request": "servers/events",
+ "http": 401,
+ "reason": "invalid token",
+ "at": 1797551646
 }
