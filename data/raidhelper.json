@@ -355,7 +355,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797547911,
+   "lastUpdated": 1797548234,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +736,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797547911897,
+    "at": 1797548234808,
     "slots": [
      {
       "name": "Peek",
@@ -936,7 +936,7 @@
       "s": 1,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "corruptx",
@@ -3454,5 +3454,5 @@
    ]
   }
  ],
- "updated": 1797548199
+ "updated": 1797548431
 }
