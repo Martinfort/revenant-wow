@@ -355,7 +355,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797544905,
+   "lastUpdated": 1797547004,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +736,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797544905858,
+    "at": 1797547004628,
     "slots": [
      {
       "name": "Peek",
@@ -891,39 +891,39 @@
       "cf": "c"
      },
      {
-      "name": "Jayvid Gilstein",
+      "name": "Ronny Ruckboots",
       "g": 5,
       "s": 1,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Søsørry",
+      "g": 5,
+      "s": 2,
+      "spec": "Guardian",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Jayvid Gilstein",
+      "g": 5,
+      "s": 3,
       "spec": "Restoration1",
       "role": "Healer",
       "cf": ""
      },
      {
-      "name": "extra",
-      "g": 5,
-      "s": 2,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Ragemachinee/JuJuJunkie",
-      "g": 5,
-      "s": 3,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Varcoo",
+      "name": "Sankura Elite",
       "g": 5,
       "s": 4,
-      "spec": "Combat",
+      "spec": "Subtlety",
       "role": "Melee",
-      "cf": "x"
+      "cf": ""
      },
      {
-      "name": "corruptx",
+      "name": "fuggle",
       "g": 5,
       "s": 5,
       "spec": "Demonology",
@@ -931,20 +931,20 @@
       "cf": ""
      },
      {
-      "name": "Pappa Preach",
+      "name": "Froggy",
       "g": 6,
       "s": 1,
-      "spec": "Shadow",
+      "spec": "Demonology",
       "role": "Ranged",
-      "cf": "x"
+      "cf": ""
      },
      {
-      "name": "Junginator",
+      "name": "corruptx",
       "g": 6,
       "s": 2,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "x"
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
      },
      {
       "name": "Daweeki",
@@ -955,12 +955,12 @@
       "cf": ""
      },
      {
-      "name": "Søsørry",
+      "name": "Ragemachinee/JuJuJunkie",
       "g": 6,
       "s": 4,
-      "spec": "Guardian",
-      "role": "Tank",
-      "cf": "c"
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
      },
      {
       "name": "ggnoh",
@@ -971,64 +971,24 @@
       "cf": ""
      },
      {
-      "name": "Bumpken -         Tank",
+      "name": "Voy Danlite",
       "g": 7,
       "s": 1,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": "x"
-     },
-     {
-      "name": "Ronny Ruckboots",
-      "g": 7,
-      "s": 2,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Rahs Klaht",
-      "g": 7,
-      "s": 3,
-      "spec": "Elemental",
-      "role": "Bench",
-      "cf": "x"
-     },
-     {
-      "name": "Moshcraft",
-      "g": 7,
-      "s": 4,
-      "spec": "Marksmanship",
+      "spec": "Shadow",
       "role": "Ranged",
-      "cf": "x"
-     },
-     {
-      "name": "Morbigenous",
-      "g": 7,
-      "s": 5,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Emerge",
-      "g": 8,
-      "s": 1,
-      "spec": "Protection1",
-      "role": "Tank",
       "cf": ""
      },
      {
-      "name": "Kiumo",
-      "g": 8,
+      "name": "extra",
+      "g": 7,
       "s": 2,
-      "spec": "Combat",
+      "spec": "Enhancement",
       "role": "Melee",
-      "cf": "x"
+      "cf": ""
      },
      {
-      "name": "Udder Bastardo",
-      "g": 8,
+      "name": "Dairyus",
+      "g": 7,
       "s": 3,
       "spec": "Fury",
       "role": "Melee",
@@ -1036,83 +996,115 @@
      },
      {
       "name": "Bleedspell",
-      "g": 8,
+      "g": 7,
       "s": 4,
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Birubiru",
+      "name": "Udder Bastardo",
+      "g": 7,
+      "s": 5,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Emerge",
+      "g": 8,
+      "s": 4,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": "x"
+     },
+     {
+      "name": "Bumpken -         Tank",
       "g": 8,
       "s": 5,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": "x"
+     },
+     {
+      "name": "Rahs Klaht",
+      "g": 9,
+      "s": 1,
+      "spec": "Elemental",
+      "role": "Bench",
+      "cf": "x"
+     },
+     {
+      "name": "Moshcraft",
+      "g": 9,
+      "s": 2,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": "x"
+     },
+     {
+      "name": "Morbigenous",
+      "g": 9,
+      "s": 3,
       "spec": "Fury",
       "role": "Melee",
       "cf": "x"
      },
      {
-      "name": "WhoAteMyPoptarts",
+      "name": "Birubiru",
       "g": 9,
+      "s": 4,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Deanzo",
+      "g": 9,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": "x"
+     },
+     {
+      "name": "WhoAteMyPoptarts",
+      "g": 10,
       "s": 1,
       "spec": "Holy",
       "role": "Healer",
       "cf": "x"
      },
      {
-      "name": "Deanzo",
-      "g": 9,
+      "name": "Kiumo",
+      "g": 10,
       "s": 2,
-      "spec": "Affliction",
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Varcoo",
+      "g": 10,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Pappa Preach",
+      "g": 10,
+      "s": 4,
+      "spec": "Shadow",
       "role": "Ranged",
       "cf": "x"
      },
      {
-      "name": "Emerge",
-      "g": 9,
-      "s": 3,
-      "spec": "Retribution",
-      "role": "Tentative",
-      "cf": ""
-     },
-     {
-      "name": "Voy Danlite",
-      "g": 9,
-      "s": 4,
-      "spec": "Shadow",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Dairyus",
-      "g": 9,
+      "name": "Junginator",
+      "g": 10,
       "s": 5,
-      "spec": "Fury",
+      "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Froggy",
-      "g": 10,
-      "s": 1,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "fuggle",
-      "g": 10,
-      "s": 2,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Sankura Elite",
-      "g": 10,
-      "s": 3,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": ""
+      "cf": "x"
      }
     ]
    }
@@ -3462,5 +3454,5 @@
    ]
   }
  ],
- "updated": 1797546760
+ "updated": 1797547060
 }
