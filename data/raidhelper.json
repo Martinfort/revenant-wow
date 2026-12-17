@@ -258,7 +258,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "255,0,0",
-   "lastUpdated": 1797472960,
+   "lastUpdated": 1797491112,
    "signUps": [
     {
      "name": "Taji",
@@ -694,7 +694,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797472960587,
+    "at": 1797491112014,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1484,7 +1484,7 @@
    "channelName": "☕🏔️-mareeza-hyjal-thu-10am-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797475094,
+   "lastUpdated": 1797494005,
    "signUps": [
     {
      "name": "Topochico Hoop",
@@ -1519,6 +1519,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1797261991
+    },
+    {
+     "name": "Wade Turtle",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 23,
+     "entryTime": 1797491854
     },
     {
      "name": "Aymonzo",
@@ -1675,7 +1684,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797475094744,
+    "at": 1797494005522,
     "slots": [
      {
       "name": "Ronny Ruckboots",
@@ -1723,7 +1732,7 @@
       "s": 1,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moklocke",
@@ -1755,7 +1764,7 @@
       "s": 5,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "HahaCat",
@@ -1779,7 +1788,7 @@
       "s": 3,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Digdeep gg",
@@ -1810,7 +1819,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797472892,
+   "lastUpdated": 1797500333,
    "signUps": [
     {
      "name": "corruptx",
@@ -1820,6 +1829,15 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1796366388
+    },
+    {
+     "name": "Toasty Tofu",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 37,
+     "entryTime": 1797497181
     },
     {
      "name": "Zlappinz Xeekz",
@@ -1947,6 +1965,15 @@
      "entryTime": 1795874093
     },
     {
+     "name": "Søsørry",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 36,
+     "entryTime": 1797495515
+    },
+    {
      "name": "neno",
      "className": "Tank",
      "specName": "Guardian",
@@ -2010,6 +2037,14 @@
      "entryTime": 1796598639
     },
     {
+     "name": "fuggle",
+     "className": "Tentative",
+     "specName": "Demonology",
+     "status": "primary",
+     "position": 35,
+     "entryTime": 1797495084
+    },
+    {
      "name": "Semi",
      "className": "Ranged",
      "specName": "Balance",
@@ -2053,15 +2088,6 @@
      "entryTime": 1797472873
     },
     {
-     "name": "Madazz",
-     "className": "Ranged",
-     "specName": "Beastmastery",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 14,
-     "entryTime": 1796170216
-    },
-    {
      "name": "Zuriel",
      "className": "Melee",
      "specName": "Retribution",
@@ -2069,6 +2095,15 @@
      "status": "primary",
      "position": 32,
      "entryTime": 1797355648
+    },
+    {
+     "name": "Madazz",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1796170216
     },
     {
      "name": "Daweeki",
@@ -2107,6 +2142,15 @@
      "entryTime": 1796434974
     },
     {
+     "name": "Ronny Ruckboots",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 38,
+     "entryTime": 1797499247
+    },
+    {
      "name": "Moshcraft",
      "className": "Ranged",
      "specName": "Marksmanship",
@@ -2118,8 +2162,8 @@
    ],
    "comp": {
     "bench": 5,
-    "groups": 8,
-    "at": 1797472892233,
+    "groups": 9,
+    "at": 1797500333743,
     "slots": [
      {
       "name": "Peek",
@@ -2135,14 +2179,6 @@
       "s": 2,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Birubiru",
-      "g": 1,
-      "s": 3,
-      "spec": "Fury",
-      "role": "Melee",
       "cf": "c"
      },
      {
@@ -2226,14 +2262,6 @@
       "cf": ""
      },
      {
-      "name": "WhoAteMyPoptarts",
-      "g": 3,
-      "s": 4,
-      "spec": "Holy",
-      "role": "Healer",
-      "cf": "x"
-     },
-     {
       "name": "Trollanda (Savage)",
       "g": 3,
       "s": 5,
@@ -2248,14 +2276,6 @@
       "spec": "Demonology",
       "role": "Ranged",
       "cf": "c"
-     },
-     {
-      "name": "Deanzo",
-      "g": 4,
-      "s": 2,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "x"
      },
      {
       "name": "Semi",
@@ -2351,7 +2371,7 @@
       "s": 4,
       "spec": "Guardian",
       "role": "Tank",
-      "cf": "x"
+      "cf": "c"
      },
      {
       "name": "ggnoh",
@@ -2375,7 +2395,7 @@
       "s": 2,
       "spec": "Marksmanship",
       "role": "Tentative",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Rahs Klaht",
@@ -2432,6 +2452,30 @@
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": ""
+     },
+     {
+      "name": "Birubiru",
+      "g": 8,
+      "s": 5,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "WhoAteMyPoptarts",
+      "g": 9,
+      "s": 1,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": "x"
+     },
+     {
+      "name": "Deanzo",
+      "g": 9,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": "x"
      }
     ]
    }
@@ -2446,7 +2490,7 @@
    "channelName": "🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797472866,
+   "lastUpdated": 1797499302,
    "signUps": [
     {
      "name": "Nizz",
@@ -2685,7 +2729,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797472866655,
+    "at": 1797499302697,
     "slots": [
      {
       "name": "Bumpken -         Tank",
@@ -2709,7 +2753,7 @@
       "s": 3,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tank Zynatra",
@@ -2757,7 +2801,7 @@
       "s": 4,
       "spec": "Fury",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Topochico Hoop",
@@ -2868,7 +2912,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797460554,
+   "lastUpdated": 1797482821,
    "signUps": [
     {
      "name": "SPEED",
@@ -2955,6 +2999,15 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1797452461
+    },
+    {
+     "name": "Daweeki",
+     "className": "Ranged",
+     "specName": "Destruction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 33,
+     "entryTime": 1797482821
     },
     {
      "name": "Noxygen",
@@ -4011,6 +4064,83 @@
    }
   },
   {
+   "id": "1582998529645748306",
+   "title": "Zynatra's Sunday Cleanup Crew",
+   "description": "Cleaning up our 10M Last 2 Bosses + Optional Boss Prog",
+   "startTime": 1797818400,
+   "endTime": 1797818400,
+   "leaderName": "Tank Zynatra",
+   "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797495949,
+   "signUps": [
+    {
+     "name": "wandering spanker",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797486675
+    },
+    {
+     "name": "Blink Lesnar",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797486718
+    },
+    {
+     "name": "Top Dook",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797486734
+    },
+    {
+     "name": "Moklocke",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797495949
+    },
+    {
+     "name": "Madazz",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797487060
+    },
+    {
+     "name": "Tank Zynatra",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797486692
+    },
+    {
+     "name": "Wade Turtle",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797486714
+    }
+   ]
+  },
+  {
    "id": "1582594162220339231",
    "title": "Dalian - 10 Man Barrow Deeps Progression",
    "description": "Calling this progression because we're going to focus on progging together, learning, and getting better week over week. Consumes are not mandatory. Please have prebis and your gear enchanted. If you can't afford the big boy enchants, get the second best.",
@@ -4020,15 +4150,16 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797475531,
+   "lastUpdated": 1797483021,
    "signUps": [
     {
      "name": "Jeffy Sprinkles",
-     "className": "Tentative",
+     "className": "Ranged",
      "specName": "Affliction",
+     "roleName": "Dps",
      "status": "primary",
-     "position": 14,
-     "entryTime": 1797468627
+     "position": 15,
+     "entryTime": 1797483021
     },
     {
      "name": "Tanador",
@@ -4116,7 +4247,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1797475531
     },
     {
@@ -4265,7 +4396,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797473994,
+   "lastUpdated": 1797494934,
    "signUps": [
     {
      "name": "Silicone",
@@ -4346,6 +4477,15 @@
      "status": "primary",
      "position": 28,
      "entryTime": 1797466859
+    },
+    {
+     "name": "fuggle",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 33,
+     "entryTime": 1797494934
     },
     {
      "name": "Uncle Gloom",
@@ -4554,6 +4694,74 @@
      "entryTime": 1797355548
     }
    ]
+  },
+  {
+   "id": "1582983186483515526",
+   "title": "BARROWS SOOO DEEPS 5/5 BOYSSS 8/8 DISS WEEK",
+   "description": "SO DEEPS",
+   "startTime": 1798081200,
+   "endTime": 1798081200,
+   "leaderName": "Zerxy (Lawd)",
+   "channelName": "zerxspeed-barrowdeeps-10pm",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797483494,
+   "signUps": [
+    {
+     "name": "Daweeki",
+     "className": "Ranged",
+     "specName": "Destruction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797483487
+    },
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797483006
+    },
+    {
+     "name": "Moopain",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797483027
+    },
+    {
+     "name": "SPEED",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797483494
+    },
+    {
+     "name": "Mighty Boosh",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797483029
+    },
+    {
+     "name": "Junginator",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797483316
+    }
+   ]
   }
  ],
  "_fields": {
@@ -4604,5 +4812,5 @@
    "userId"
   ]
  },
- "updated": 1797476764
+ "updated": 1797500803
 }
