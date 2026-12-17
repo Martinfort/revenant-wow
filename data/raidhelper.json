@@ -355,7 +355,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797547004,
+   "lastUpdated": 1797547911,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +736,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797547004628,
+    "at": 1797547911897,
     "slots": [
      {
       "name": "Peek",
@@ -912,7 +912,7 @@
       "s": 3,
       "spec": "Restoration1",
       "role": "Healer",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Sankura Elite",
@@ -3454,5 +3454,5 @@
    ]
   }
  ],
- "updated": 1797547060
+ "updated": 1797548199
 }
