@@ -355,7 +355,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797548234,
+   "lastUpdated": 1797551794,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +736,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797548234808,
+    "at": 1797551794994,
     "slots": [
      {
       "name": "Peek",
@@ -859,12 +859,12 @@
       "cf": "c"
      },
      {
-      "name": "Toasty Tofu",
+      "name": "Froggy",
       "g": 4,
       "s": 2,
-      "spec": "Affliction",
+      "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DejaVudu",
@@ -931,10 +931,10 @@
       "cf": ""
      },
      {
-      "name": "Froggy",
+      "name": "Toasty Tofu",
       "g": 6,
       "s": 1,
-      "spec": "Demonology",
+      "spec": "Affliction",
       "role": "Ranged",
       "cf": "c"
      },
@@ -1567,7 +1567,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797546558,
+   "lastUpdated": 1797551519,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1874,7 +1874,22 @@
      "position": 35,
      "entryTime": 1797546558
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1797551519701,
+    "slots": [
+     {
+      "name": "Zerxy (Lawd)",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1581716905708883979",
@@ -3454,5 +3469,5 @@
    ]
   }
  ],
- "updated": 1797548431
+ "updated": 1797551808
 }
