@@ -83,6 +83,12 @@ a.row:hover,.row.click:hover{background:#ffffff06;cursor:pointer}
 .input{padding:10px 12px;border-radius:8px;border:1px solid var(--edge);background:#030405;color:var(--text);font:inherit;outline:none;min-width:0}
 .input:focus{border-color:var(--hi)}
 select.input{padding:9px 10px}
+/* Dec 2026: Discord sign-in and signups */
+.su{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.su select.input{min-width:150px}
+.sumsg{margin-top:8px;font-size:13px}.sumsg.ok{color:#5fd068}.sumsg.bad{color:#ff6a5a}
+.hme{margin-left:auto;display:flex;gap:8px;align-items:center;font-size:13px}
+.signbar{margin:10px 0;padding:10px 14px;border:1px solid #6b2a24;border-radius:7px;background:#2a1311;color:#ffd2cc}
 .arrow{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:8px solid;flex:none}
 .ao{border-bottom-color:#ff8040}.ay{border-bottom-color:#fff233}.ag{border-bottom-color:#40cc40}
 /* home */
@@ -322,7 +328,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
 </div>
 <div class="navbar"><div class="wrap"><nav id="nav"></nav></div></div></header>
 <main class="wrap" id="app"></main>
-<footer><div class="wrap">Guild Muster, outside the game. Read-only: sign up in game, or on Discord for Discord raids. <span id="foot"></span> Tooltips by <a href="https://www.wowhead.com/classic" target="_blank" rel="noopener">Wowhead</a>.</div></footer>
+<footer><div class="wrap">Guild Muster, outside the game. Sign up here with Discord, in game, or on Discord for Discord raids. <span id="foot"></span> Tooltips by <a href="https://www.wowhead.com/classic" target="_blank" rel="noopener">Wowhead</a>.</div></footer>
 
 <script id="gm-data" type="application/json">
 {
@@ -413,6 +419,12 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
   document.getElementById('foot').textContent = `Updated ${ago(D.updated)}.`;
 
   let raids = D.raids.map(r => ({ ...r, at: when(r.when) })).sort((a, b) => a.at - b.at);
+  // Dec 2026: Discord sign-in and signups go through the guild bot (same site, so the login sticks)
+  const API = 'https://relay.martinservers.com';
+  let me = null;            // null: not known yet; {signedIn:false}; or who's signed in, their characters and signups
+  const suState = {};       // raid id -> {char, spec, st, msg, ok, busy}
+  let signinNote = (() => { const m = location.search.match(/[?&]signin=([a-z]+)/); return m ? m[1] : ''; })();
+  if (signinNote) history.replaceState(null, '', location.pathname + location.hash);
   let rhInfo = null;   // set when data/raidhelper.json (written by the Raid-Helper GitHub Action) loads
   // Raid-Helper sign-ups use Discord names; match them to guild members where we can ("Sovamere" -> Sova Mere)
   const squash = s => fold(s).replace(/[^a-z0-9]/g, '');
@@ -481,6 +493,72 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
   // where a raid was posted: Discord (Raid-Helper) or in game (Guild Muster)
   const srcTag = r => r.rh ? '<span class="src d" title="Posted on Discord (Raid-Helper). Sign up on the Discord post.">Discord</span>' : '<span class="src g" title="Posted in game with Guild Muster. Sign up in game.">In game</span>';
   const howToSign = r => r.rh ? 'Posted on Discord. To sign up or change your role, use the Raid-Helper post in Discord.' : 'Posted in game with Guild Muster. To sign up or change your role, use Raids &amp; Events in game.';
+  const SUSTATE = [['signed', 'Signed up'], ['late', 'Late'], ['tentative', 'Tentative'], ['bench', 'Bench'], ['absent', "Can't make it"]];
+  const SIGNIN_WHY = { notmember: 'Sign-in works for members of the guild Discord only.', blocked: "That Discord account can't sign up.", expired: 'The sign-in took too long. Try again.',
+    cancelled: 'Sign-in was cancelled.', failed: "Discord sign-in didn't work. Try again in a minute." };
+  const signinUrl = () => `${API}/auth/discord/login?back=${encodeURIComponent(location.hash.replace(/^#/, '') || '/raids')}`;
+  const inRaid = (r, key) => ['tank', 'healer', 'melee', 'ranged'].some(x => (r.signups[x] || []).some(e => (Array.isArray(e) ? e[0] : e) === key)) || ['late', 'bench', 'absent', 'tentative'].some(x => (r[x] || []).includes(key));
+  function suStatus(r, cur) {
+    if (!cur || cur.st === 'withdrawn') return cur ? 'You withdrew.' : '';
+    const st = (SUSTATE.find(x => x[0] === cur.st) || [0, cur.st])[1];
+    const who = cur.c ? (M[cur.c] ? M[cur.c].name : cur.c.replace(/\b\w/g, c => c.toUpperCase())) : '';
+    const line = `<b>${esc(st)}</b>${who ? ' as ' + esc(who) : ''}`;
+    if (r.rh) return line + ' · ' + ({ pending: cur.reason === 'dry run: not sent' ? 'saved; sending to Raid-Helper is switched off for now' : 'sending to Raid-Helper',
+      sent: 'sent, waiting for Raid-Helper to show it', confirmed: 'on the Discord post', rejected: '<span style="color:#ff6a5a">not taken: ' + esc(cur.reason || '?') + '</span>' }[cur.status] || esc(cur.status));
+    return line + ' · ' + (inRaid(r, cur.c) ? 'in the game' : 'waiting for a raid leader\'s game to pick it up (they log in or /reload with the Companion running)');
+  }
+  function signBox(r) {
+    const base = `<div class="sec sub">${howToSign(r)}</div>`;
+    if (r.at < new Date(NOW - 2 * 3600e3) || r.cancelled) return base;
+    if (!r.rh && r.discord) return base;
+    if (!me) return base;
+    if (!me.signedIn) return `<div class="sec"><h3>Sign up here</h3><div class="sub">${r.rh ? 'Goes straight onto the Discord post.' : 'Goes into the raid in game.'} Sign in with Discord: the guild bot knows which characters are yours.</div>
+      <div class="su"><a class="btn gold" href="${signinUrl()}">Sign in with Discord</a></div></div>${base}`;
+    if (!me.chars.length) return `<div class="sec"><h3>Sign up here</h3><div class="sub">Signed in as <b>${esc(me.name)}</b>, but no characters are registered to your Discord yet. Use <b>/character add</b> in the guild Discord, then reload this page.</div></div>${base}`;
+    const cur = me.mine[r.id];
+    const S = suState[r.id] = suState[r.id] || {};
+    const ch = me.chars.find(c => c.key === (S.char || (cur && cur.c))) || me.chars[0];
+    S.char = ch.key;
+    const specs = me.specs[ch.cls] || [];
+    const curSpec = cur && cur.c === ch.key ? (specs.find(x => x[0] === cur.sp || x[2] === String(cur.sp).replace(/\s+/g, '') || x[2] === cur.sp) || [])[0] : null;
+    const spec = specs.find(x => x[0] === S.spec) ? S.spec : (curSpec || (specs[0] || [])[0] || '');
+    S.spec = spec;
+    const st = S.st || (cur && cur.st !== 'withdrawn' ? cur.st : 'signed');
+    const has = cur && cur.st !== 'withdrawn';
+    return `<div class="sec"><h3>Your signup <span class="sub" style="font-weight:400;text-transform:none;letter-spacing:0">· signed in as ${esc(me.name)}</span></h3>
+      ${has || (cur && cur.st === 'withdrawn') ? `<div class="sub">${suStatus(r, cur)}</div>` : ''}
+      <div class="su">
+        <select class="input" data-su="char" data-raid="${esc(r.id)}">${me.chars.map(c => `<option value="${esc(c.key)}" ${c.key === ch.key ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>
+        <select class="input" data-su="spec" data-raid="${esc(r.id)}">${specs.map(x => `<option value="${x[0]}" ${x[0] === spec ? 'selected' : ''}>${esc(x[1])}</option>`).join('')}</select>
+        <select class="input" data-su="st" data-raid="${esc(r.id)}">${SUSTATE.map(([v, l]) => `<option value="${v}" ${v === st ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>
+        <button class="btn gold" data-su-go="save" data-raid="${esc(r.id)}" ${S.busy ? 'disabled' : ''}>${S.busy ? 'Saving...' : has ? 'Save change' : 'Sign up'}</button>
+        ${has ? `<button class="btn" data-su-go="withdraw" data-raid="${esc(r.id)}" ${S.busy ? 'disabled' : ''}>Withdraw</button>` : ''}
+      </div>${S.msg ? `<div class="sumsg ${S.ok ? 'ok' : 'bad'}">${esc(S.msg)}</div>` : ''}</div>${base}`;
+  }
+  function suSend(raid, st) {
+    const S = suState[raid] || {};
+    S.busy = true; S.msg = ''; route();
+    fetch(API + '/web/signup', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json', 'X-Muster': '1' },
+      body: JSON.stringify({ raid, char: S.char, spec: S.spec, st: st || S.st || 'signed' }) })
+      .then(r => r.json().catch(() => ({ ok: false, msg: 'The guild bot gave a strange answer.' })))
+      .then(j => { S.ok = !!j.ok; S.msg = j.msg || (j.ok ? 'Saved.' : 'That did not work.'); if (j.mine && me) me.mine = j.mine; if (j.ok && st === 'withdrawn') S.st = ''; })
+      .catch(() => { S.ok = false; S.msg = "Couldn't reach the guild bot. Try again in a minute."; })
+      .finally(() => { S.busy = false; route(); });
+  }
+  document.addEventListener('change', e => {
+    const t = e.target, k = t.dataset && t.dataset.su;
+    if (!k) return;
+    const S = suState[t.dataset.raid] = suState[t.dataset.raid] || {};
+    S[k] = t.value; S.msg = '';
+    if (k === 'char') S.spec = '';
+    route();
+  });
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('[data-su-go]');
+    if (b) { e.preventDefault(); suSend(b.dataset.raid, b.dataset.suGo === 'withdraw' ? 'withdrawn' : null); return; }
+    const o = e.target.closest && e.target.closest('#signout');
+    if (o) { e.preventDefault(); fetch(API + '/web/logout', { method: 'POST', credentials: 'include' }).finally(() => { me = { signedIn: false }; headerMe(); route(); }); }
+  });
 
   // Raid-Helper's comp for a Discord raid: rostered groups, then the bench, with Confirm / Cancel
   function rhCompBox(c) {
@@ -832,7 +910,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     const md = d => d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
     const nextRaid = raids.find(r => dayKey(r.at) > raidState.day);
     const rhStamp = stamp().replace('</div>', rhInfo ? ` · Discord raids from <b>Raid-Helper</b>, changed <b>${ago(rhInfo.updated)}</b></div>` : '</div>');
-    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>${rhInfo ? '<span class="src g">In game</span> raids are posted with Guild Muster: sign up in game. <span class="src d">Discord</span> raids are Raid-Helper posts: sign up on Discord.' : 'Raids posted in game with Guild Muster: sign up in game.'} Days are in your time.</p>${(() => { const a = multiSignups(); const c = a.filter(p => p.clash).length; return a.length ? `<a class="btn" style="margin-top:10px" href="#/raids/multi">${c ? `<span class="pill r" style="margin-right:6px">${c} clash${c === 1 ? '' : 'es'}</span>Same character, same size, same lockout week` : 'Signed up more than once: no clashes'}</a>` : ''; })()}</div>
+    app.innerHTML = `${rhStamp}<div class="pagehead"><h1>Raids</h1><p>${rhInfo ? '<span class="src g">In game</span> raids are posted with Guild Muster. <span class="src d">Discord</span> raids are Raid-Helper posts. Sign up for either here with Discord, or in game and on Discord as before.' : 'Raids posted in game with Guild Muster: sign up here with Discord, or in game.'} Days are in your time.</p>${signinNote ? `<div class="signbar">${esc(SIGNIN_WHY[signinNote] || 'Sign-in did not work.')}</div>` : ''}${(() => { const a = multiSignups(); const c = a.filter(p => p.clash).length; return a.length ? `<a class="btn" style="margin-top:10px" href="#/raids/multi">${c ? `<span class="pill r" style="margin-right:6px">${c} clash${c === 1 ? '' : 'es'}</span>Same character, same size, same lockout week` : 'Signed up more than once: no clashes'}</a>` : ''; })()}</div>
       <div class="wk"><div class="ctl"><b>${md(wk0)} - ${md(days[6])}</b><div><a href="#/raids/d-${dayKey(addDays(dayD, -7))}" title="Previous week">&lt;</a><a href="#/raids/d-${dayKey(addDays(dayD, 7))}" title="Next week">&gt;</a><a href="#/raids/d-${today}">Today</a></div></div>
         ${days.map(d => { const k = dayKey(d), n = onDay(k).length; return `<a class="day ${k === raidState.day ? 'on' : ''} ${n ? '' : 'none'}" href="#/raids/d-${k}"><div class="k">${k === today ? 'Today' : d.toLocaleDateString(undefined, { weekday: 'short' })}</div><b>${d.getDate()}</b><div class="n">${n ? n + ' raid' + (n === 1 ? '' : 's') : 'no raids'}</div></a>`; }).join('')}</div>
       <div class="cols raidcols">
@@ -855,7 +933,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
           ${sel.rhComp ? rhCompBox(sel.rhComp) : ''}
           ${sel.comp ? `<div class="sec"><h3>${sel.compState ? 'Comp' : 'Groups'} <span class="pill g" style="margin-left:6px;text-transform:none;letter-spacing:0">${sel.compState === 'locked' ? 'Locked' : 'Published'}</span></h3><div class="groups">${sel.comp.map(([g, list]) => `<div class="grp"><b>${esc(g)}</b>${list.map(k => `<div class="who">${who(k)}</div>`).join('')}</div>`).join('')}</div></div>` : ''}
           ${sel.walkthrough ? `<div class="sec"><h3>Walkthrough</h3><div style="white-space:pre-wrap">${esc(sel.walkthrough)}</div></div>` : ''}
-          <div class="sec sub">${howToSign(sel)}</div></div>` : `<div class="panel empty">${raids.length ? 'Pick a day with raids above.' : 'No raids posted.'}</div>`}
+          ${signBox(sel)}</div>` : `<div class="panel empty">${raids.length ? 'Pick a day with raids above.' : 'No raids posted.'}</div>`}
       </div>`;
   }
 
@@ -1496,7 +1574,16 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     if (!b) { b = document.createElement('a'); b.id = 'hdisc'; b.className = 'btn gold hdisc'; b.target = '_blank'; b.rel = 'noopener'; b.textContent = 'Discord'; nav.appendChild(b); }
     b.href = u;
   }
-  addEventListener('hashchange', route);
+  // who's signed in, in the header
+  function headerMe() {
+    const nav = document.getElementById('nav');
+    let b = document.getElementById('hme');
+    if (!me) { if (b) b.remove(); return; }
+    if (!b) { b = document.createElement('span'); b.id = 'hme'; b.className = 'hme'; nav.appendChild(b); }
+    b.innerHTML = me.signedIn ? `<span class="sub">${esc(me.name)}</span><a href="#" id="signout" class="btn">Sign out</a>` : `<a class="btn gold" href="${signinUrl()}">Sign in with Discord</a>`;
+  }
+  const loadMe = () => fetch(API + '/web/me', { credentials: 'include', cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (j) { me = j; headerMe(); route(); } }).catch(() => {});
+  addEventListener('hashchange', () => { route(); headerMe(); });
   route();
   // The guild's own data (data/guild.json, published by the Guild Muster Companion) replaces the sample;
   // then Raid-Helper's Discord raids (data/raidhelper.json, from the GitHub Action) join the in-game ones.
@@ -1520,6 +1607,7 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     mergeRaids();
     headerDiscord();
     route();
+    loadMe();
   });
 })();
 </script>
