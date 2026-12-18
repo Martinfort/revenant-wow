@@ -2946,7 +2946,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797581766,
+   "lastUpdated": 1797594238,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -3229,7 +3229,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797581766306,
+    "at": 1797594238209,
     "slots": [
      {
       "name": "Emerge",
@@ -3325,7 +3325,7 @@
       "s": 2,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Deanzo",
@@ -3537,5 +3537,5 @@
    ]
   }
  ],
- "updated": 1797590716
+ "updated": 1797594315
 }
