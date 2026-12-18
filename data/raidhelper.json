@@ -355,7 +355,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797553042,
+   "lastUpdated": 1797560795,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +736,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797553042630,
+    "at": 1797560795628,
     "slots": [
      {
       "name": "Peek",
@@ -936,7 +936,7 @@
       "s": 5,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "corruptx",
@@ -1119,7 +1119,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797559780,
+   "lastUpdated": 1797560568,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -1387,13 +1387,13 @@
      "className": "Absence",
      "status": "primary",
      "position": 31,
-     "entryTime": 1797559780
+     "entryTime": 1797560568
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797559780428,
+    "at": 1797560568394,
     "slots": [
      {
       "name": "Emerge",
@@ -3632,5 +3632,5 @@
    ]
   }
  ],
- "updated": 1797559908
+ "updated": 1797560808
 }
