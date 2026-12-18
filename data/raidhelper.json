@@ -1633,7 +1633,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797561577,
+   "lastUpdated": 1797561976,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1944,7 +1944,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797561577385,
+    "at": 1797561976066,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1987,11 +1987,11 @@
       "cf": ""
      },
      {
-      "name": "Voy Danlite",
+      "name": "Varcoo",
       "g": 2,
       "s": 1,
-      "spec": "Shadow",
-      "role": "Ranged",
+      "spec": "Combat",
+      "role": "Melee",
       "cf": ""
      },
      {
@@ -2003,27 +2003,11 @@
       "cf": ""
      },
      {
-      "name": "Daweeki",
+      "name": "Ragemachinee/JuJuJunkie",
       "g": 2,
       "s": 3,
-      "spec": "Destruction",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Varcoo",
-      "g": 2,
-      "s": 4,
-      "spec": "Combat",
+      "spec": "Fury",
       "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Jeffy Sprinkles",
-      "g": 2,
-      "s": 5,
-      "spec": "Affliction",
-      "role": "Ranged",
       "cf": ""
      },
      {
@@ -2083,10 +2067,34 @@
       "cf": ""
      },
      {
-      "name": "Tharo",
+      "name": "SquishDG",
       "g": 4,
       "s": 3,
-      "spec": "Frost",
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Jeffy Sprinkles",
+      "g": 4,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 4,
+      "s": 5,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Daweeki",
+      "g": 5,
+      "s": 1,
+      "spec": "Destruction",
       "role": "Ranged",
       "cf": ""
      }
@@ -3048,7 +3056,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797483021,
+   "lastUpdated": 1797561911,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3179,6 +3187,15 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1797483021
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1797561911
     }
    ]
   },
@@ -3689,5 +3706,5 @@
    ]
   }
  ],
- "updated": 1797561708
+ "updated": 1797562008
 }
