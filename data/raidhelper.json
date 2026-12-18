@@ -1633,7 +1633,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797561280,
+   "lastUpdated": 1797561577,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1944,7 +1944,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797561280699,
+    "at": 1797561577385,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2019,6 +2019,14 @@
       "cf": ""
      },
      {
+      "name": "Jeffy Sprinkles",
+      "g": 2,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
       "name": "Mighty Boosh",
       "g": 3,
       "s": 1,
@@ -2056,6 +2064,30 @@
       "s": 5,
       "spec": "Restoration1",
       "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Deanzo",
+      "g": 4,
+      "s": 1,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Gladstone -  'Buttons'",
+      "g": 4,
+      "s": 2,
+      "spec": "Balance",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Tharo",
+      "g": 4,
+      "s": 3,
+      "spec": "Frost",
+      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -3657,5 +3689,5 @@
    ]
   }
  ],
- "updated": 1797561408
+ "updated": 1797561708
 }
