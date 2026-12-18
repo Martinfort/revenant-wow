@@ -1769,10 +1769,10 @@
    "startTime": 1797647400,
    "endTime": 1797647400,
    "leaderName": "SPEED",
-   "channelName": "zerxspeed-hyjal-930pm",
+   "channelName": "zerxspeed-hyjal-placeholder",
    "templateId": "wowforever2",
    "color": "113,54,138",
-   "lastUpdated": 1797563775,
+   "lastUpdated": 1797563901,
    "signUps": [
     {
      "name": "SPEED",
@@ -2029,13 +2029,13 @@
      "roleName": "Ranged",
      "status": "primary",
      "position": 29,
-     "entryTime": 1797563749
+     "entryTime": 1797563901
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797563775657,
+    "at": 1797563901032,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3376,5 +3376,5 @@
    ]
   }
  ],
- "updated": 1797563808
+ "updated": 1797564107
 }
