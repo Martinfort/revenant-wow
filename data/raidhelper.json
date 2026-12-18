@@ -1119,7 +1119,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797557683,
+   "lastUpdated": 1797558387,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -1381,12 +1381,21 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1797557455
+    },
+    {
+     "name": "Sankura Elite",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1797558300
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797557683721,
+    "at": 1797558387946,
     "slots": [
      {
       "name": "Emerge",
@@ -1410,6 +1419,22 @@
       "s": 3,
       "spec": "Protection1",
       "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Sankura Elite",
+      "g": 1,
+      "s": 4,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Second Pick",
+      "g": 1,
+      "s": 5,
+      "spec": "Feral",
+      "role": "Melee",
       "cf": "c"
      },
      {
@@ -3521,5 +3546,5 @@
    ]
   }
  ],
- "updated": 1797557808
+ "updated": 1797558408
 }
