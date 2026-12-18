@@ -2760,7 +2760,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797495949,
+   "lastUpdated": 1797555090,
    "signUps": [
     {
      "name": "wandering spanker",
@@ -2824,6 +2824,15 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1797495949
+    },
+    {
+     "name": "neno",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797555090
     }
    ]
   },
@@ -3478,5 +3487,5 @@
    ]
   }
  ],
- "updated": 1797553308
+ "updated": 1797555108
 }
