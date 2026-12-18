@@ -1633,7 +1633,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797562208,
+   "lastUpdated": 1797562444,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1882,19 +1882,10 @@
      "entryTime": 1797452461
     },
     {
-     "name": "Gladstone -  'Buttons'",
-     "className": "Ranged",
-     "specName": "Balance",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 29,
-     "entryTime": 1797455198
-    },
-    {
      "name": "Zuriel",
      "className": "Absence",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1797460554
     },
     {
@@ -1903,7 +1894,7 @@
      "specName": "Destruction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1797482821
     },
     {
@@ -1912,7 +1903,7 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1797502069
     },
     {
@@ -1921,7 +1912,7 @@
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1797514612
     },
     {
@@ -1930,14 +1921,14 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1797533428
     },
     {
      "name": "Skyborne Identity",
      "className": "Absence",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1797546558
     },
     {
@@ -1946,14 +1937,21 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1797562168
+    },
+    {
+     "name": "Gladstone -  'Buttons'",
+     "className": "Absence",
+     "status": "primary",
+     "position": 36,
+     "entryTime": 1797562444
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797562208893,
+    "at": 1797562444192,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3715,5 +3713,5 @@
    ]
   }
  ],
- "updated": 1797562308
+ "updated": 1797562608
 }
