@@ -1119,7 +1119,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797557455,
+   "lastUpdated": 1797557683,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -1386,7 +1386,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797557455779,
+    "at": 1797557683721,
     "slots": [
      {
       "name": "Emerge",
@@ -3521,5 +3521,5 @@
    ]
   }
  ],
- "updated": 1797557508
+ "updated": 1797557808
 }
