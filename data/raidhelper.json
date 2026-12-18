@@ -1289,7 +1289,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797565791,
+   "lastUpdated": 1797566154,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1616,12 +1616,21 @@
      "status": "primary",
      "position": 38,
      "entryTime": 1797564753
+    },
+    {
+     "name": "Larry",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 39,
+     "entryTime": 1797566154
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797565791890,
+    "at": 1797566154682,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1629,7 +1638,7 @@
       "s": 1,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1725,7 +1734,7 @@
       "s": 3,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Uncle Wally/Skudush",
@@ -1749,7 +1758,7 @@
       "s": 1,
       "spec": "Destruction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Gladstone -  'Buttons'",
@@ -1765,7 +1774,7 @@
       "s": 3,
       "spec": "Fire",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Jeffy Sprinkles",
@@ -3400,5 +3409,5 @@
    ]
   }
  ],
- "updated": 1797565907
+ "updated": 1797566207
 }
