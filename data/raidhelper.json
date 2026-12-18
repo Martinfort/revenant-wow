@@ -1112,14 +1112,14 @@
   {
    "id": "1582037547369103401",
    "title": "Mareeza's Hyjal Speed Run Raid for sweats. Full consumes. Thursdays. 10PM EST",
-   "description": "Will be rostered when full.\n2 SR. Duplicate SR allowed.\nhttps://softres.it/raid/QbY6D4Wd",
+   "description": "Will be rostered when full.\n2 SR. Duplicate SR allowed.\n",
    "startTime": 1797562800,
    "endTime": 1797562800,
    "leaderName": "Mareeza",
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797558387,
+   "lastUpdated": 1797558724,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -1395,7 +1395,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797558387946,
+    "at": 1797558724162,
     "slots": [
      {
       "name": "Emerge",
@@ -3546,5 +3546,5 @@
    ]
   }
  ],
- "updated": 1797558408
+ "updated": 1797559008
 }
