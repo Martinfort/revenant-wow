@@ -1633,7 +1633,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797561976,
+   "lastUpdated": 1797562208,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1939,12 +1939,21 @@
      "status": "primary",
      "position": 35,
      "entryTime": 1797546558
+    },
+    {
+     "name": "ggnoh",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 36,
+     "entryTime": 1797562168
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797561976066,
+    "at": 1797562208893,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2003,10 +2012,18 @@
       "cf": ""
      },
      {
-      "name": "Ragemachinee/JuJuJunkie",
+      "name": "Absaloom",
       "g": 2,
       "s": 3,
-      "spec": "Fury",
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "ggnoh",
+      "g": 2,
+      "s": 4,
+      "spec": "Enhancement",
       "role": "Melee",
       "cf": ""
      },
@@ -2087,14 +2104,6 @@
       "g": 4,
       "s": 5,
       "spec": "Shadow",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Daweeki",
-      "g": 5,
-      "s": 1,
-      "spec": "Destruction",
       "role": "Ranged",
       "cf": ""
      }
@@ -3706,5 +3715,5 @@
    ]
   }
  ],
- "updated": 1797562008
+ "updated": 1797562308
 }
