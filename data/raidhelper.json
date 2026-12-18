@@ -2939,7 +2939,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797581027,
+   "lastUpdated": 1797581367,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -3222,7 +3222,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797581027534,
+    "at": 1797581367577,
     "slots": [
      {
       "name": "Emerge",
@@ -3230,7 +3230,7 @@
       "s": 1,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tank Zynatra",
@@ -3294,7 +3294,7 @@
       "s": 4,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Wade Turtle",
@@ -3530,5 +3530,5 @@
    ]
   }
  ],
- "updated": 1797581116
+ "updated": 1797581416
 }
