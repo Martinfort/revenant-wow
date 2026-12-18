@@ -1289,7 +1289,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797563004,
+   "lastUpdated": 1797563782,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1605,7 +1605,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797563004943,
+    "at": 1797563782417,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1720,7 +1720,7 @@
       "cf": ""
      },
      {
-      "name": "Deanzo",
+      "name": "Jeffy Sprinkles",
       "g": 4,
       "s": 1,
       "spec": "Affliction",
@@ -1772,7 +1772,7 @@
    "channelName": "zerxspeed-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "113,54,138",
-   "lastUpdated": 1797453634,
+   "lastUpdated": 1797563775,
    "signUps": [
     {
      "name": "SPEED",
@@ -2021,12 +2021,21 @@
      "status": "primary",
      "position": 28,
      "entryTime": 1797388136
+    },
+    {
+     "name": "Dammit Jimmy",
+     "className": "Hunter",
+     "specName": "Marksmanship",
+     "roleName": "Ranged",
+     "status": "primary",
+     "position": 29,
+     "entryTime": 1797563749
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797453634174,
+    "at": 1797563775657,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3367,5 +3376,5 @@
    ]
   }
  ],
- "updated": 1797563207
+ "updated": 1797563808
 }
