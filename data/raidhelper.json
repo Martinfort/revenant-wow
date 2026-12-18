@@ -1289,7 +1289,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797564240,
+   "lastUpdated": 1797564641,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1614,7 +1614,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797564240740,
+    "at": 1797564641061,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1689,6 +1689,14 @@
       "cf": ""
      },
      {
+      "name": "Dammit Jimmy",
+      "g": 2,
+      "s": 5,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
       "name": "Mighty Boosh",
       "g": 3,
       "s": 1,
@@ -1729,10 +1737,10 @@
       "cf": ""
      },
      {
-      "name": "Jeffy Sprinkles",
+      "name": "Daweeki",
       "g": 4,
       "s": 1,
-      "spec": "Affliction",
+      "spec": "Destruction",
       "role": "Ranged",
       "cf": ""
      },
@@ -1778,7 +1786,7 @@
    "startTime": 1797647400,
    "endTime": 1797647400,
    "leaderName": "SPEED",
-   "channelName": "zerxspeed-hyjal-placeholder",
+   "channelName": "placeholder-zerxspeed-hyjal",
    "templateId": "wowforever2",
    "color": "113,54,138",
    "lastUpdated": 1797563901,
@@ -3385,5 +3393,5 @@
    ]
   }
  ],
- "updated": 1797564407
+ "updated": 1797564707
 }
