@@ -60,6 +60,7 @@ a.row:hover,.row.click:hover{background:#ffffff06;cursor:pointer}
 .pill.g{background:#0f2b14;color:var(--green)}
 .pill.o{background:#3a2608;color:var(--gold);border:1px solid #6a4512}
 .pill.m{background:#1a1d22;color:var(--muted)}
+.revonly{font-size:10px;padding:1px 7px;border-radius:9px;background:#2b0f0d;color:#ff9b8f;border:1px solid #6b2a24;white-space:nowrap;font-weight:600;letter-spacing:.02em;vertical-align:1px}
 .pill.r{background:#3a1010;color:#ff8a7a}
 .pill.b{background:#0e2140;color:var(--blue)}
 /* where a raid was posted (Dec 2026) */
@@ -1146,10 +1147,12 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
   }
 
   // ---------------------------------------------------------------- Guide (static)
+  // Dec 2026: features that need the guild's Discord bot work for The Revenant only
+  const REV = ' <span class="revonly" title="Needs The Revenant\'s Discord bot. Other guilds using Guild Muster don\'t have this.">The Revenant only</span>';
   const GUIDE = [
     ['start', 'Getting started', [
       ['Install', ['Download Guild Muster from <a href="' + 'https://www.curseforge.com/wow/addons/guild-muster' + '" target="_blank" rel="noopener">CurseForge</a> (or the CurseForge app) and start WoW.', 'If the game says it is out of date, tick <b>Load out of date AddOns</b> on the character screen.']],
-      ['Open it', ['Type <code>/muster</code> (or <code>/rev</code>), or click the banner button on your minimap.', 'The tabs along the top are your map: <b>Overview</b>, <b>Raids &amp; Events</b>, <b>Members</b>, <b>My characters</b>, <b>Group finder</b>, <b>Crafting</b>, <b>Quartermaster</b>. Raid leaders, event hosts and officers see a few more.']],
+      ['Open it', ['Type <code>/muster</code> (or <code>/guildmuster</code>; in The Revenant also <code>/rev</code>), or click the banner button on your minimap.', 'The tabs along the top are your map: <b>Overview</b>, <b>Raids &amp; Events</b>, <b>Members</b>, <b>My characters</b>, <b>Group finder</b>, <b>Crafting</b>, <b>Quartermaster</b>. Raid leaders, event hosts and officers see a few more.']],
       ['First thing to do', ['Open <b>My characters</b> and set your main role (and a second role if you play one). Raid leaders use it to build teams.', 'Log in on each alt once so Guild Muster links them to your main.']],
     ], 'Your gear, professions and attunements are read from the game automatically. You never type them in.'],
     ['overview', 'Overview and the calendar', [
@@ -1161,8 +1164,14 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
       ['Find the raid', ['Open <b>Raids &amp; Events</b>. The week strip across the top shows each day and how many raids it has; a day you are signed up for says <i>you\'re in</i>.', 'Use <b>&lt;</b> <b>&gt;</b> to change week and <b>Today</b> to come back. Click a day, then a raid card.']],
       ['Sign up', ['In the signup box pick your <b>Character</b>, <b>Role</b> (and spec) and <b>Status</b> (Signed, Late, Tentative...), then press <b>Sign up</b>.', 'Your signup then folds to one line. <b>Change</b> opens it again; <b>Withdraw</b> takes you off.']],
       ['If you are placed in the comp', ['When the raid leader publishes the team, press <b>Confirm I\'m coming</b> so they know you saw it.']],
-      ['Discord raids', ['Raids tagged <b>Discord</b> come from Raid-Helper. They show the sign-ups, but you sign up on the Discord post itself.']],
+      ['Discord raids' + REV, ['Raids tagged <b>Discord</b> come from Raid-Helper. Sign up wherever is handy: on the Discord post, in game, or on this website. It is one signup: a change in one place shows in the others within a few minutes.', 'In game, the button says <b>Link Discord to sign up</b> until your Discord is linked to that character (see <a href="#/guide/discord">Discord and the website</a>).']],
+      ['On this website' + REV, ['Open <b>Raids</b> here, pick the raid and press <b>Sign in with Discord</b>.', 'Choose your character, spec and status and press <b>Sign up</b>. <b>Save change</b> and <b>Withdraw</b> work the same way.']],
     ], 'Big rosters scroll: use the mouse wheel over the raid, or the ^ v buttons at the top of the list.'],
+    ['discord', 'Discord and the website' + REV, [
+      ['Link your Discord', ['In the guild Discord, type <b>/character add</b> for each character you raid on, with its class. Mark your main.', 'Changed your main or fixed a typo? Update it in the <b>Identity Registry</b> panel: your character list follows by itself.', 'Linking is what lets the bot know which character a signup is for. Without it, signups from the game and the website are turned away.']],
+      ['Sign in here', ['Press <b>Sign in with Discord</b> at the top of this page. Discord only tells us who you are: no email, no servers, no messages.', 'Only members of the guild Discord can sign in. You stay signed in for 30 days; <b>Sign out</b> is next to your name.']],
+      ['Where your signup goes', ['<b>Discord raids:</b> straight onto the Raid-Helper post. Your signup box here shows whether it is on the post yet, or why it was turned away.', '<b>In-game raids:</b> into the raid in game, the next time a raid leader or officer with the Companion logs in or reloads. Until then it says <i>waiting for a raid leader\'s game</i>.', 'Changed your mind in game afterwards? The game wins: the newest change always counts.']],
+    ], 'Names with special letters work with plain spelling: Sorry Sosorry finds Sørry Søsørry.'],
     ['events', 'Guild events and fishing derbies', [
       ['Join an event', ['Guild events are always listed at the bottom of the left side of <b>Raids &amp; Events</b>. Click one and press <b>I\'m in</b>. You get a reminder before it starts.']],
       ['Fishing derbies', ['Press <b>I\'m in</b> before it starts, then fish. Your own Guild Muster counts your catches and your biggest fish; the catch board updates live.', 'Only fish you catch yourself during the derby count.']],
@@ -1180,14 +1189,14 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     ]],
     ['chars', 'Your characters', [
       ['Roles and main', ['<b>My characters</b>: main role, second role and which character is your main.']],
-      ['Attunements', ['Read from your quests and bags. Once verified they stay verified. Not showing? Type <code>/rev attune</code>.']],
+      ['Attunements', ['Read from your quests and bags. Once verified they stay verified. Not showing? Type <code>/muster attune</code>.']],
       ['Away for a while?', ['Use <b>Set away</b> with a return date. Raid leaders see it, and inactivity purges skip you. <b>I\'m back</b> clears it.']],
       ['Settings', ['The <b>Settings</b> button (top right): alerts on or off, themes, window and text size (70% to 160%) and fonts.']],
     ]],
     ['groups', 'Group finder', [
       ['Set up once', ['<b>Group finder &gt; Dungeons</b> (or <b>Battlegrounds</b>): tick the ones you want and your roles. <b>Pick ones for my level</b> helps.']],
       ['Available', ['Turn <b>Available</b> on when you want a group. You are only pinged for groups that fit your picks, level and roles. Off means never listed or pinged.']],
-      ['Blacklist', ['<b>Group finder &gt; Blacklist</b>: target someone and press <b>Use my target</b>, or make a macro: <code>/rev bl @mouseover</code> (or <code>@target</code>). Pick a reason and press Add. Officers: the macro adds them to the guild list straight away (Toxic, guild invite ban), no window.', 'You get a private warning when they invite, whisper or join you. Nothing is ever sent to them. Guild Muster stays out of the game\'s right-click menus on purpose: adding to them blocks Promote to Leader and Set Note.']],
+      ['Blacklist', ['<b>Group finder &gt; Blacklist</b>: target someone and press <b>Use my target</b>, or make a macro: <code>/muster bl @mouseover</code> (or <code>@target</code>). Pick a reason and press Add. Officers: the macro adds them to the guild list straight away (Toxic, guild invite ban), no window.', 'You get a private warning when they invite, whisper or join you. Nothing is ever sent to them. Guild Muster stays out of the game\'s right-click menus on purpose: adding to them blocks Promote to Leader and Set Note.']],
     ]],
     ['shop', 'Guild bank shop', [
       ['Buy', ['<b>Quartermaster</b>: set how many of each item, then place your order.', 'Deposit the total in the guild vault. Officers\' Guild Muster matches the deposit to your order.']],
@@ -1198,10 +1207,16 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     ['lead', 'For raid leaders and event hosts', [
       ['Post a raid or event', ['<b>Planner &gt; Build</b>: pick a template or event type, set the time, notes and prizes, and post. Everyone online gets the alert.']],
       ['Run it', ['On the raid: <b>Send reminder</b>, <b>Invite signed</b>, and draft, publish and lock the comp.', 'Events: <b>Planner &gt; Results</b> to record winners, pay prizes and announce. <b>Close quietly</b> takes a finished event off your list.']],
+      ['Master loot', ['Loot a boss as master looter and a compact window opens: each item with its soft-reserves, a <b>Roll</b> button with a timer, and <b>Give</b>. Rolls typed in chat are read for you.', '<b>Roll later</b> holds an item and puts it on a list to roll after the boss (<code>/muster later</code>). Winners get it by trade: open a trade and it is placed for you.']],
+      ['Discord signups' + REV, ['Discord raids are full raids in game: comp, invites and group arranging work on them too.', 'Officers and raid leaders running the <b>Companion</b> carry signups between the game and Discord. Leadership pairs it with <b>/relay pair</b> in Discord; after that it runs by itself.', 'Signups waiting for Discord show at the bottom of the raid. On a PC with the Companion, <b>Send to Discord now</b> sends them (it reloads the game).']],
+    ]],
+    ['officers', 'For officers', [
+      ['Sister guilds', ['<b>Settings &gt; Sister guilds</b> links guild chat with partner guilds, step by step. Pick which raids they can see; their crafters show in Crafting. Works with guilds on GreenWall or GuildKit too.']],
+      ['The Companion' + REV, ['A small Windows app for a few officers. It publishes this website from the game and carries Discord signups both ways.', 'Install it, then run <b>/relay pair</b> in Discord and paste the code it DMs you into the Companion\'s <b>Relay</b> panel. It starts with Windows and runs by itself.', 'Its <b>Do it now</b> buttons publish the website or bring raids in straight away, and say what happened.']],
     ]],
     ['help', 'Commands and troubleshooting', [
-      ['Commands', ['<code>/muster</code> open or close &middot; <code>/rev sync</code> ask the guild for anything you missed &middot; <code>/rev whoami</code> how Guild Muster sees you &middot; <code>/rev crafts</code> recipes read &middot; <code>/rev cds</code> cooldowns &middot; <code>/rev attune</code> attunements &middot; <code>/rev lfg</code> group finder availability &middot; <code>/rev buffs</code> raid buffs &middot; <code>/rev minimap</code> minimap button']],
-      ['Something looks wrong?', ['Press <b>Sync</b> (top right) and give it a minute.', 'Still wrong: <code>/muster feedback</code> sends it to the guild\'s admins. A screenshot of <code>/rev whoami</code> helps.']],
+      ['Commands', ['<code>/muster</code> open or close &middot; <code>/muster sync</code> ask the guild for anything you missed &middot; <code>/muster whoami</code> how Guild Muster sees you &middot; <code>/muster crafts</code> recipes read &middot; <code>/muster cds</code> cooldowns &middot; <code>/muster attune</code> attunements &middot; <code>/muster lfg</code> group finder availability &middot; <code>/muster buffs</code> raid buffs &middot; <code>/muster minimap</code> minimap button &middot; <code>/muster later</code> loot to roll later &middot; <code>/muster ml</code> master loot window &middot; <code>/muster perf</code> how hard Guild Muster is working']],
+      ['Something looks wrong?', ['Press <b>Sync</b> (top right) and give it a minute.', 'Still wrong: <code>/muster feedback</code> sends it to the guild\'s admins. A screenshot of <code>/muster whoami</code> helps.']],
     ]],
   ];
   // Dec 2026: an illustration per lesson (guide/<id>.webp), numbered markers explained underneath
@@ -1217,14 +1232,14 @@ nav#nav .hdisc{margin:6px 0 6px 10px}
     shop: ['Set how many', 'Place order', 'Deposit the total in the guild vault'],
     community: ['Give kudos on their profile', 'Pick a reason', 'Send kudos'],
     lead: ['Pick a template', 'Post it', 'Remind, invite and draft the comp', 'Results for events'],
-    help: ['Sync: ask the guild for anything missed', '/rev whoami and other commands in chat', 'Feedback to the guild\'s admins'],
+    help: ['Sync: ask the guild for anything missed', '/muster whoami and other commands in chat', 'Feedback to the guild\'s admins'],
   };
   const figHtml = id => FIGS[id] ? `<figure class="fig"><a href="guide/${id}.webp" target="_blank" rel="noopener" title="Open full size"><img src="guide/${id}.webp" alt="${esc((GUIDE.find(g => g[0] === id) || [])[1] || '')} in Guild Muster" loading="lazy"></a><figcaption>${FIGS[id].map((t, i) => `<span><b>${i + 1}</b>${esc(t)}</span>`).join('')}</figcaption></figure>` : '';
   function pageGuide(sec) {
-    app.innerHTML = `<div class="pagehead"><h1>How to use Guild Muster</h1><p>Short lessons with the clicks to make in game. New to the guild? Start at the top.</p></div>
-      <div class="guide"><nav class="toc">${GUIDE.map(([id, t], i) => `<a href="#/guide/${id}" class="${sec === id ? 'on' : ''}"><span>${i + 1}</span>${esc(t)}</a>`).join('')}</nav>
-      <div>${GUIDE.map(([id, t, items, tip], i) => `<section class="panel lesson" id="g-${id}"><div class="ph"><span class="ln">${i + 1}</span>${esc(t)}</div>
-        ${figHtml(id)}${items.map(([h, steps]) => `<div class="sec"><h3>${esc(h)}</h3><ol class="steps">${steps.map(s => `<li>${s}</li>`).join('')}</ol></div>`).join('')}
+    app.innerHTML = `<div class="pagehead"><h1>How to use Guild Muster</h1><p>Short lessons with the clicks to make in game. New to the guild? Start at the top.</p><p class="sub" style="margin-top:6px">Parts marked ${REV.trim()} need our Discord bot, so they work in this guild only. Everything else works in any guild using Guild Muster.</p></div>
+      <div class="guide"><nav class="toc">${GUIDE.map(([id, t], i) => `<a href="#/guide/${id}" class="${sec === id ? 'on' : ''}"><span>${i + 1}</span>${t.includes('revonly') ? esc(t.replace(/<[^>]+>/g, '').replace('The Revenant only', '').trim()) + ' <span class="revonly">Revenant</span>' : esc(t)}</a>`).join('')}</nav>
+      <div>${GUIDE.map(([id, t, items, tip], i) => `<section class="panel lesson" id="g-${id}"><div class="ph"><span class="ln">${i + 1}</span>${t.includes('revonly') ? esc(t.replace(/<[^>]+>/g, '').replace('The Revenant only', '').trim()) + REV : esc(t)}</div>
+        ${figHtml(id)}${items.map(([h, steps]) => `<div class="sec"><h3>${h.includes('revonly') ? esc(h.replace(/<[^>]+>/g, '').replace('The Revenant only', '').trim()) + REV : esc(h)}</h3><ol class="steps">${steps.map(s => `<li>${s}</li>`).join('')}</ol></div>`).join('')}
         ${tip ? `<div class="sec tip"><b>Tip:</b> ${tip}</div>` : ''}</section>`).join('')}</div></div>`;
     if (sec) { const el = document.getElementById('g-' + sec); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 0); }
   }
