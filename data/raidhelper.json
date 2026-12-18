@@ -2209,7 +2209,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797623531,
+   "lastUpdated": 1797626658,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -2492,7 +2492,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797623531080,
+    "at": 1797626658703,
     "slots": [
      {
       "name": "Emerge",
@@ -2523,14 +2523,6 @@
       "g": 1,
       "s": 4,
       "spec": "Subtlety",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Second Pick",
-      "g": 1,
-      "s": 5,
-      "spec": "Feral",
       "role": "Melee",
       "cf": ""
      },
@@ -2607,14 +2599,6 @@
       "cf": "c"
      },
      {
-      "name": "Train Doe",
-      "g": 3,
-      "s": 5,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
       "name": "Banno",
       "g": 4,
       "s": 1,
@@ -2623,12 +2607,12 @@
       "cf": ""
      },
      {
-      "name": "Gods Hand",
+      "name": "Udder Bastardo",
       "g": 4,
       "s": 2,
-      "spec": "Arcane",
-      "role": "Ranged",
-      "cf": ""
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": "c"
      },
      {
       "name": "iamnotreece",
@@ -2693,14 +2677,6 @@
       "spec": "Enhancement",
       "role": "Melee",
       "cf": "x"
-     },
-     {
-      "name": "Udder Bastardo",
-      "g": 6,
-      "s": 4,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "c"
      },
      {
       "name": "Dairyus",
@@ -2836,5 +2812,5 @@
    ]
   }
  ],
- "updated": 1797623713
+ "updated": 1797626713
 }
