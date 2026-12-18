@@ -2946,7 +2946,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797594238,
+   "lastUpdated": 1797595903,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -3229,7 +3229,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797594238209,
+    "at": 1797595903796,
     "slots": [
      {
       "name": "Emerge",
@@ -3253,7 +3253,7 @@
       "s": 3,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Sankura Elite",
@@ -3537,5 +3537,5 @@
    ]
   }
  ],
- "updated": 1797595515
+ "updated": 1797596115
 }
