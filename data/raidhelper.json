@@ -3117,7 +3117,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797566512,
+   "lastUpdated": 1797578801,
    "signUps": [
     {
      "name": "Peek",
@@ -3431,6 +3431,15 @@
      "status": "primary",
      "position": 35,
      "entryTime": 1797566512
+    },
+    {
+     "name": "Chillidog Xx",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 36,
+     "entryTime": 1797578801
     }
    ]
   },
@@ -3521,5 +3530,5 @@
    ]
   }
  ],
- "updated": 1797578716
+ "updated": 1797579016
 }
