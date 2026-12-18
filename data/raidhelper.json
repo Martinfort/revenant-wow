@@ -1289,7 +1289,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797564641,
+   "lastUpdated": 1797564753,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1382,21 +1382,12 @@
      "entryTime": 1797392361
     },
     {
-     "name": "Toasty Tofu",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1797393092
-    },
-    {
      "name": "Hydred",
      "className": "Melee",
      "specName": "Assassination",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1797393873
     },
     {
@@ -1405,7 +1396,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1797393877
     },
     {
@@ -1414,7 +1405,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1797394173
     },
     {
@@ -1423,7 +1414,7 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1797394565
     },
     {
@@ -1432,7 +1423,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797397889
     },
     {
@@ -1441,7 +1432,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797397972
     },
     {
@@ -1450,14 +1441,14 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797398912
     },
     {
      "name": "Tank Zynatra",
      "className": "Absence",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1797399340
     },
     {
@@ -1466,7 +1457,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1797401416
     },
     {
@@ -1475,7 +1466,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1797422872
     },
     {
@@ -1484,14 +1475,14 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1797435610
     },
     {
      "name": "fuggle",
      "className": "Absence",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1797435621
     },
     {
@@ -1500,7 +1491,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1797436247
     },
     {
@@ -1509,14 +1500,14 @@
      "specName": "Assassination",
      "roleName": "Dps",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1797438263
     },
     {
      "name": "Moshcraft",
      "className": "Absence",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1797450365
     },
     {
@@ -1525,14 +1516,14 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1797452461
     },
     {
      "name": "Zuriel",
      "className": "Absence",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1797460554
     },
     {
@@ -1541,7 +1532,7 @@
      "specName": "Destruction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1797482821
     },
     {
@@ -1550,7 +1541,7 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1797502069
     },
     {
@@ -1559,7 +1550,7 @@
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1797514612
     },
     {
@@ -1568,14 +1559,14 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1797533428
     },
     {
      "name": "Skyborne Identity",
      "className": "Absence",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1797546558
     },
     {
@@ -1584,21 +1575,21 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1797562168
     },
     {
      "name": "Gladstone -  'Buttons'",
      "className": "Absence",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1797562444
     },
     {
      "name": "Deanzo",
      "className": "Absence",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1797563004
     },
     {
@@ -1607,14 +1598,30 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1797564240
+    },
+    {
+     "name": "Husker Broh",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 37,
+     "entryTime": 1797564719
+    },
+    {
+     "name": "Toasty Tofu",
+     "className": "Absence",
+     "status": "primary",
+     "position": 38,
+     "entryTime": 1797564753
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797564641061,
+    "at": 1797564753960,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3393,5 +3400,5 @@
    ]
   }
  ],
- "updated": 1797564707
+ "updated": 1797565008
 }
