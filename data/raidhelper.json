@@ -2603,7 +2603,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797578801,
+   "lastUpdated": 1797582149,
    "signUps": [
     {
      "name": "Peek",
@@ -2926,6 +2926,14 @@
      "status": "primary",
      "position": 36,
      "entryTime": 1797578801
+    },
+    {
+     "name": "Emerge",
+     "className": "Tentative",
+     "specName": "Protection1",
+     "status": "primary",
+     "position": 37,
+     "entryTime": 1797582149
     }
    ]
   },
@@ -3530,5 +3538,5 @@
    ]
   }
  ],
- "updated": 1797582016
+ "updated": 1797582316
 }
