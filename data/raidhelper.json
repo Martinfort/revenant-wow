@@ -1289,7 +1289,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797564753,
+   "lastUpdated": 1797565791,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1621,7 +1621,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797564753960,
+    "at": 1797565791890,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1653,7 +1653,7 @@
       "s": 4,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mcmoon",
@@ -3400,5 +3400,5 @@
    ]
   }
  ],
- "updated": 1797565008
+ "updated": 1797565907
 }
