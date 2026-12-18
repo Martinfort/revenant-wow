@@ -2714,7 +2714,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797607924,
+   "lastUpdated": 1797617755,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2814,9 +2814,18 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1797607924
+    },
+    {
+     "name": "Chillidog Xx",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1797617755
     }
    ]
   }
  ],
- "updated": 1797612314
+ "updated": 1797618013
 }
