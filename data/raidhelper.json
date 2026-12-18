@@ -355,7 +355,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797551826,
+   "lastUpdated": 1797553042,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +736,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797551826918,
+    "at": 1797553042630,
     "slots": [
      {
       "name": "Peek",
@@ -755,10 +755,10 @@
       "cf": "c"
      },
      {
-      "name": "Bumbummilk",
+      "name": "Ronny Ruckboots",
       "g": 1,
       "s": 3,
-      "spec": "Retribution",
+      "spec": "Fury",
       "role": "Melee",
       "cf": "c"
      },
@@ -899,10 +899,10 @@
       "cf": "c"
      },
      {
-      "name": "Ronny Ruckboots",
+      "name": "Bumbummilk",
       "g": 5,
       "s": 1,
-      "spec": "Fury",
+      "spec": "Retribution",
       "role": "Melee",
       "cf": "c"
      },
@@ -3478,5 +3478,5 @@
    ]
   }
  ],
- "updated": 1797553008
+ "updated": 1797553308
 }
