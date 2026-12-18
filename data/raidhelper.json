@@ -2209,7 +2209,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797620563,
+   "lastUpdated": 1797623531,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -2492,7 +2492,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797620563450,
+    "at": 1797623531080,
     "slots": [
      {
       "name": "Emerge",
@@ -2700,7 +2700,7 @@
       "s": 4,
       "spec": "Fury",
       "role": "Melee",
-      "cf": "x"
+      "cf": "c"
      },
      {
       "name": "Dairyus",
@@ -2836,5 +2836,5 @@
    ]
   }
  ],
- "updated": 1797620713
+ "updated": 1797623713
 }
