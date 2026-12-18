@@ -2274,7 +2274,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797514654,
+   "lastUpdated": 1797570429,
    "signUps": [
     {
      "name": "Peek",
@@ -2408,19 +2408,10 @@
      "entryTime": 1797391651
     },
     {
-     "name": "Bison",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 16,
-     "entryTime": 1797395516
-    },
-    {
      "name": "Madazz",
      "className": "Absence",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797399205
     },
     {
@@ -2429,7 +2420,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797429720
     },
     {
@@ -2438,7 +2429,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1797443012
     },
     {
@@ -2447,7 +2438,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1797443695
     },
     {
@@ -2456,7 +2447,7 @@
      "specName": "Frost",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1797448166
     },
     {
@@ -2465,7 +2456,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1797455229
     },
     {
@@ -2474,7 +2465,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1797475027
     },
     {
@@ -2483,14 +2474,21 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1797514654
+    },
+    {
+     "name": "Bison",
+     "className": "Absence",
+     "status": "primary",
+     "position": 24,
+     "entryTime": 1797570429
     }
    ],
    "comp": {
     "bench": 5,
     "groups": 6,
-    "at": 1797514654804,
+    "at": 1797570429976,
     "slots": [
      {
       "name": "Peek",
@@ -3514,5 +3512,5 @@
    ]
   }
  ],
- "updated": 1797569807
+ "updated": 1797570616
 }
