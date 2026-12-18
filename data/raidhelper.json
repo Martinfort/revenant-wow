@@ -527,7 +527,7 @@
    "channelName": "placeholder-zerxspeed-hyjal",
    "templateId": "wowforever2",
    "color": "113,54,138",
-   "lastUpdated": 1797598708,
+   "lastUpdated": 1797612171,
    "signUps": [
     {
      "name": "SPEED",
@@ -808,7 +808,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797598708290,
+    "at": 1797612171830,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -920,7 +920,7 @@
       "s": 4,
       "spec": "Frost",
       "role": "Mage",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Tharo",
@@ -2818,5 +2818,5 @@
    ]
   }
  ],
- "updated": 1797612014
+ "updated": 1797612314
 }
