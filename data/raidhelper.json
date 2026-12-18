@@ -1289,7 +1289,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797566778,
+   "lastUpdated": 1797566862,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1630,7 +1630,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797566778481,
+    "at": 1797566862854,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1718,7 +1718,7 @@
       "s": 1,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Specter37",
@@ -3427,5 +3427,5 @@
    ]
   }
  ],
- "updated": 1797566807
+ "updated": 1797567107
 }
