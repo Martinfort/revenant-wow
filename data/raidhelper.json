@@ -2209,7 +2209,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797602501,
+   "lastUpdated": 1797620563,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -2492,7 +2492,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797602501121,
+    "at": 1797620563450,
     "slots": [
      {
       "name": "Emerge",
@@ -2604,7 +2604,7 @@
       "s": 4,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Train Doe",
@@ -2836,5 +2836,5 @@
    ]
   }
  ],
- "updated": 1797618913
+ "updated": 1797620713
 }
