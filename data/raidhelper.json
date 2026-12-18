@@ -2,350 +2,6 @@
  "source": "Raid-Helper",
  "events": [
   {
-   "id": "1581801412290027694",
-   "title": "Mareeza's Weekly Morning Hyjal Run",
-   "description": "Hyjal. Know fights. Come prepared. Full clear expectation.",
-   "startTime": 1797519600,
-   "endTime": 1797519600,
-   "leaderName": "Mareeza",
-   "channelName": "☕🏔️-mareeza-hyjal-thu-10am-est",
-   "templateId": "wowforever",
-   "color": "255,0,0",
-   "lastUpdated": 1797519602,
-   "signUps": [
-    {
-     "name": "Ghulthar",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1797204390
-    },
-    {
-     "name": "Myrdinn",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1797204641
-    },
-    {
-     "name": "HahaCat",
-     "className": "Healer",
-     "specName": "Restoration1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 3,
-     "entryTime": 1797207377
-    },
-    {
-     "name": "Aymonzo",
-     "className": "Tentative",
-     "specName": "Affliction",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1797212011
-    },
-    {
-     "name": "Dairyus",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1797215695
-    },
-    {
-     "name": "Dittzy",
-     "className": "Healer",
-     "specName": "Holy1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1797225642
-    },
-    {
-     "name": "Moklocke",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1797229463
-    },
-    {
-     "name": "Shaedow",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1797250144
-    },
-    {
-     "name": "Pappa Preach",
-     "className": "Ranged",
-     "specName": "Shadow",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1797258193
-    },
-    {
-     "name": "Ronny Ruckboots",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1797261991
-    },
-    {
-     "name": "Udder Bastardo",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1797274162
-    },
-    {
-     "name": "Nila",
-     "className": "Absence",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1797349320
-    },
-    {
-     "name": "Junginator",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 13,
-     "entryTime": 1797372259
-    },
-    {
-     "name": "Taji",
-     "className": "Late",
-     "specName": "Marksmanship",
-     "status": "primary",
-     "position": 14,
-     "entryTime": 1797392172
-    },
-    {
-     "name": "Bison",
-     "className": "Absence",
-     "status": "primary",
-     "position": 15,
-     "entryTime": 1797394386
-    },
-    {
-     "name": "Hydred",
-     "className": "Absence",
-     "status": "primary",
-     "position": 16,
-     "entryTime": 1797394420
-    },
-    {
-     "name": "Topochico Hoop",
-     "className": "Absence",
-     "status": "primary",
-     "position": 17,
-     "entryTime": 1797435783
-    },
-    {
-     "name": "SquishDG",
-     "className": "Absence",
-     "status": "primary",
-     "position": 18,
-     "entryTime": 1797443353
-    },
-    {
-     "name": "Digdeep gg",
-     "className": "Ranged",
-     "specName": "Shadow",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 19,
-     "entryTime": 1797448481
-    },
-    {
-     "name": "Synex",
-     "className": "Healer",
-     "specName": "Holy",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 20,
-     "entryTime": 1797466550
-    },
-    {
-     "name": "fuggle",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 21,
-     "entryTime": 1797468236
-    },
-    {
-     "name": "Silicone",
-     "className": "Tentative",
-     "specName": "Restoration",
-     "status": "primary",
-     "position": 22,
-     "entryTime": 1797475094
-    },
-    {
-     "name": "Wade Turtle",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 23,
-     "entryTime": 1797491854
-    },
-    {
-     "name": "Cat Tacular",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 24,
-     "entryTime": 1797518964
-    }
-   ],
-   "comp": {
-    "bench": 0,
-    "groups": 5,
-    "at": 1797519602965,
-    "slots": [
-     {
-      "name": "Ronny Ruckboots",
-      "g": 1,
-      "s": 1,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": ""
-     },
-     {
-      "name": "Ghulthar",
-      "g": 1,
-      "s": 2,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Udder Bastardo",
-      "g": 1,
-      "s": 3,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Dairyus",
-      "g": 1,
-      "s": 4,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Pappa Preach",
-      "g": 1,
-      "s": 5,
-      "spec": "Shadow",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Junginator",
-      "g": 2,
-      "s": 1,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Moklocke",
-      "g": 2,
-      "s": 2,
-      "spec": "Combat",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Taji",
-      "g": 2,
-      "s": 3,
-      "spec": "Marksmanship",
-      "role": "Late",
-      "cf": "c"
-     },
-     {
-      "name": "Shaedow",
-      "g": 2,
-      "s": 4,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "fuggle",
-      "g": 2,
-      "s": 5,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "HahaCat",
-      "g": 3,
-      "s": 1,
-      "spec": "Restoration1",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Myrdinn",
-      "g": 3,
-      "s": 2,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Dittzy",
-      "g": 3,
-      "s": 3,
-      "spec": "Holy1",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Digdeep gg",
-      "g": 3,
-      "s": 4,
-      "spec": "Shadow",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Synex",
-      "g": 3,
-      "s": 5,
-      "spec": "Holy",
-      "role": "Healer",
-      "cf": ""
-     }
-    ]
-   }
-  },
-  {
    "id": "1582103292345843927",
    "title": "Peek Thu - Hyjal 10PM EST",
    "description": "Expecations: Full consumes, full enchants, and a clear effort toward pre-BiS. \n\nWe believe in iterative improvement. Logs are reviewed, constructive feedback is welcome, and class/encounter coaching is encouraged. Just keep the comms chill during raid.\n\nMost importantly, we're here to have a good time. We'll be learning the content together; Maintain your composure, uplift your team, and let's pump",
@@ -354,8 +10,8 @@
    "leaderName": "Daddy \"Little Spoon\" Dalian",
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1797560795,
+   "color": "255,0,0",
+   "lastUpdated": 1797562804,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +392,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797560795628,
+    "at": 1797562804447,
     "slots": [
      {
       "name": "Peek",
@@ -1118,8 +774,8 @@
    "leaderName": "Mareeza",
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1797561306,
+   "color": "255,0,0",
+   "lastUpdated": 1797562805,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -1402,7 +1058,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797561306008,
+    "at": 1797562805527,
     "slots": [
      {
       "name": "Emerge",
@@ -3713,5 +3369,5 @@
    ]
   }
  ],
- "updated": 1797562608
+ "updated": 1797562907
 }
