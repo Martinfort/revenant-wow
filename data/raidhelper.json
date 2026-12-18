@@ -355,7 +355,7 @@
    "channelName": "peek-hyjal-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797551794,
+   "lastUpdated": 1797551826,
    "signUps": [
     {
      "name": "Daweeki",
@@ -736,7 +736,7 @@
    "comp": {
     "bench": 5,
     "groups": 10,
-    "at": 1797551794994,
+    "at": 1797551826918,
     "slots": [
      {
       "name": "Peek",
@@ -843,6 +843,14 @@
       "cf": "c"
      },
      {
+      "name": "Toasty Tofu",
+      "g": 3,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
       "name": "Trollanda (Savage)",
       "g": 3,
       "s": 5,
@@ -929,14 +937,6 @@
       "spec": "Demonology",
       "role": "Ranged",
       "cf": ""
-     },
-     {
-      "name": "Toasty Tofu",
-      "g": 6,
-      "s": 1,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
      },
      {
       "name": "corruptx",
@@ -3469,5 +3469,5 @@
    ]
   }
  ],
- "updated": 1797551808
+ "updated": 1797552108
 }
