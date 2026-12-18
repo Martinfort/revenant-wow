@@ -11,7 +11,7 @@
    "channelName": "dalian-zerxy-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797636189,
+   "lastUpdated": 1797636550,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -352,7 +352,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797636189297,
+    "at": 1797636550856,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -368,7 +368,7 @@
       "s": 2,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moopain",
@@ -2810,5 +2810,5 @@
    ]
   }
  ],
- "updated": 1797636314
+ "updated": 1797636614
 }
