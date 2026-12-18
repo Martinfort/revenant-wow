@@ -2946,7 +2946,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797595903,
+   "lastUpdated": 1797596148,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -3229,7 +3229,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797595903796,
+    "at": 1797596148377,
     "slots": [
      {
       "name": "Emerge",
@@ -3293,7 +3293,7 @@
       "s": 3,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Topochico Hoop",
@@ -3537,5 +3537,5 @@
    ]
   }
  ],
- "updated": 1797596115
+ "updated": 1797596415
 }
