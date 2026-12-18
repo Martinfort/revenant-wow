@@ -1289,7 +1289,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797566862,
+   "lastUpdated": 1797567630,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1630,7 +1630,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797566862854,
+    "at": 1797567630277,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1742,7 +1742,7 @@
       "s": 4,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tanador",
@@ -1759,14 +1759,6 @@
       "spec": "Destruction",
       "role": "Ranged",
       "cf": "c"
-     },
-     {
-      "name": "Gladstone -  'Buttons'",
-      "g": 4,
-      "s": 2,
-      "spec": "Balance",
-      "role": "Ranged",
-      "cf": "x"
      },
      {
       "name": "SquishDG",
@@ -3427,5 +3419,5 @@
    ]
   }
  ],
- "updated": 1797567107
+ "updated": 1797567707
 }
