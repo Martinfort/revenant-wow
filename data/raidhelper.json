@@ -3469,7 +3469,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797552798,
+   "lastUpdated": 1797599271,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3542,9 +3542,18 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1797552798
+    },
+    {
+     "name": "Deanzo",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1797599271
     }
    ]
   }
  ],
- "updated": 1797599115
+ "updated": 1797599415
 }
