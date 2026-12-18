@@ -775,7 +775,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797594911,
+   "lastUpdated": 1797595247,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1116,7 +1116,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797594911025,
+    "at": 1797595247969,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1172,7 +1172,7 @@
       "s": 2,
       "spec": "Assassination",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Absaloom",
@@ -3537,5 +3537,5 @@
    ]
   }
  ],
- "updated": 1797595215
+ "updated": 1797595515
 }
