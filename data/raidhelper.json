@@ -1119,7 +1119,7 @@
    "channelName": "🌃🏔️-mareeza-hyjal-speed-thu-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797558724,
+   "lastUpdated": 1797559550,
    "signUps": [
     {
      "name": "Gods Hand",
@@ -1374,28 +1374,26 @@
      "entryTime": 1797555443
     },
     {
-     "name": "Second Pick",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 30,
-     "entryTime": 1797557455
-    },
-    {
      "name": "Sankura Elite",
      "className": "Melee",
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1797558300
+    },
+    {
+     "name": "Second Pick",
+     "className": "Absence",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1797559550
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797558724162,
+    "at": 1797559550204,
     "slots": [
      {
       "name": "Emerge",
@@ -1626,7 +1624,7 @@
    "channelName": "dalian-hyjal-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797551519,
+   "lastUpdated": 1797559382,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1937,7 +1935,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797551519701,
+    "at": 1797559382328,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1945,6 +1943,94 @@
       "s": 1,
       "spec": "Protection1",
       "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Moopain",
+      "g": 1,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "SPEED",
+      "g": 1,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Mcmoon",
+      "g": 1,
+      "s": 5,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Varcoo",
+      "g": 2,
+      "s": 1,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "juug alot",
+      "g": 2,
+      "s": 2,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 2,
+      "s": 3,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Daweeki",
+      "g": 2,
+      "s": 4,
+      "spec": "Destruction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Mighty Boosh",
+      "g": 3,
+      "s": 1,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Specter37",
+      "g": 3,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Dillinger Escapeplan",
+      "g": 3,
+      "s": 3,
+      "spec": "Holy",
+      "role": "Healer",
       "cf": ""
      }
     ]
@@ -3546,5 +3632,5 @@
    ]
   }
  ],
- "updated": 1797559008
+ "updated": 1797559608
 }
