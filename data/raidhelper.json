@@ -1416,7 +1416,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797651281,
+   "lastUpdated": 1797662653,
    "signUps": [
     {
      "name": "Peek",
@@ -1762,7 +1762,286 @@
      "position": 39,
      "entryTime": 1797651281
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 8,
+    "at": 1797662653635,
+    "slots": [
+     {
+      "name": "Peek",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Duffman",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Synex",
+      "g": 1,
+      "s": 3,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Birubiru",
+      "g": 1,
+      "s": 4,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "ShamaMaamu",
+      "g": 1,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Uncle Gloom",
+      "g": 2,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Zuriel",
+      "g": 2,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Ronny Ruckboots",
+      "g": 2,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Chillidog Xx",
+      "g": 2,
+      "s": 4,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Demon/Mooanu",
+      "g": 2,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 3,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Moklocke",
+      "g": 3,
+      "s": 2,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Middleman",
+      "g": 3,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Larry",
+      "g": 3,
+      "s": 4,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Katsu",
+      "g": 3,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Junginator",
+      "g": 4,
+      "s": 1,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Tharo",
+      "g": 4,
+      "s": 2,
+      "spec": "Frost",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "fuggle",
+      "g": 4,
+      "s": 3,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Froggy",
+      "g": 4,
+      "s": 4,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Semi",
+      "g": 4,
+      "s": 5,
+      "spec": "Balance",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Zlappinz Xeekz",
+      "g": 5,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Hate Topull",
+      "g": 5,
+      "s": 2,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Madazz",
+      "g": 5,
+      "s": 3,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "DORGAIN",
+      "g": 5,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Blink Lesnar",
+      "g": 5,
+      "s": 5,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Top Dook",
+      "g": 7,
+      "s": 1,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Uncle Wally/Skudush",
+      "g": 7,
+      "s": 2,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Mace",
+      "g": 7,
+      "s": 3,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Deanzo",
+      "g": 7,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Daddy Moo",
+      "g": 8,
+      "s": 1,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Aragorn Isildur",
+      "g": 8,
+      "s": 2,
+      "spec": "Shockadin",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Tanador",
+      "g": 8,
+      "s": 3,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Trollanda (Savage)",
+      "g": 8,
+      "s": 4,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Shaedow",
+      "g": 8,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1582037547369103401",
@@ -2944,5 +3223,5 @@
    ]
   }
  ],
- "updated": 1797662114
+ "updated": 1797662714
 }
