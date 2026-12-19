@@ -1416,7 +1416,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797662653,
+   "lastUpdated": 1797662755,
    "signUps": [
     {
      "name": "Peek",
@@ -1766,7 +1766,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797662653635,
+    "at": 1797662755882,
     "slots": [
      {
       "name": "Peek",
@@ -1774,7 +1774,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Duffman",
@@ -1782,7 +1782,7 @@
       "s": 2,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Synex",
@@ -1950,7 +1950,7 @@
       "s": 3,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DORGAIN",
@@ -3223,5 +3223,5 @@
    ]
   }
  ],
- "updated": 1797662714
+ "updated": 1797663016
 }
