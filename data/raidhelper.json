@@ -23,7 +23,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797703985,
+   "lastUpdated": 1797704512,
    "signUps": [
     {
      "name": "Peek",
@@ -264,7 +264,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797703985390,
+    "at": 1797704512492,
     "slots": [
      {
       "name": "Peek",
@@ -288,7 +288,7 @@
       "s": 3,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Birubiru",
@@ -930,7 +930,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797698703,
+   "lastUpdated": 1797704507,
    "signUps": [
     {
      "name": "Peek",
@@ -1298,7 +1298,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797698703561,
+    "at": 1797704507943,
     "slots": [
      {
       "name": "Peek",
@@ -2310,5 +2310,5 @@
    ]
   }
  ],
- "updated": 1797704114
+ "updated": 1797704714
 }
