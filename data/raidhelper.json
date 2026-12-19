@@ -526,8 +526,8 @@
    "leaderName": "SPEED",
    "channelName": "placeholder-zerxspeed-hyjal",
    "templateId": "wowforever2",
-   "color": "113,54,138",
-   "lastUpdated": 1797640458,
+   "color": "255,0,0",
+   "lastUpdated": 1797647404,
    "signUps": [
     {
      "name": "SPEED",
@@ -806,7 +806,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797640458053,
+    "at": 1797647404199,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2711,6 +2711,401 @@
    }
   },
   {
+   "id": "1583670317132288053",
+   "title": "Peek Mon - Hyjal Continuation 10PM EST",
+   "description": "Expecations: Full consumes, full enchants, and a clear effort toward pre-BiS. \n\nWe believe in iterative improvement. Logs are reviewed, constructive feedback is welcome, and class/encounter coaching is encouraged. Just keep the comms chill during raid.\n\nMost importantly, we're here to have a good time. We'll be learning the content together; Maintain your composure, uplift your team, and let's pump",
+   "startTime": 1797912000,
+   "endTime": 1797912000,
+   "leaderName": "Peek",
+   "channelName": "peek-hyjal-continuation",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797647305,
+   "signUps": [
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1795114078
+    },
+    {
+     "name": "Peek",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1795235543
+    },
+    {
+     "name": "Katsu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1795273886
+    },
+    {
+     "name": "Pniz/Synex",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1795286123
+    },
+    {
+     "name": "Demon/Mooanu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1795300159
+    },
+    {
+     "name": "Birubiru",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1795392231
+    },
+    {
+     "name": "Semi",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1795617217
+    },
+    {
+     "name": "RustyManhood",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1795639442
+    },
+    {
+     "name": "ShamaMaamu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1795854135
+    },
+    {
+     "name": "Duffman",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1795887269
+    },
+    {
+     "name": "Madazz",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1796170216
+    },
+    {
+     "name": "DORGAIN",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1796305636
+    },
+    {
+     "name": "Jayvid Gilstein",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1796308179
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1796507733
+    },
+    {
+     "name": "LadyEight",
+     "className": "Ranged",
+     "specName": "Frost",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1796598639
+    },
+    {
+     "name": "neno",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1796777396
+    },
+    {
+     "name": "Zlappinz Xeekz",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1796947918
+    },
+    {
+     "name": "Trollanda (Savage)",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1796947935
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1797355648
+    },
+    {
+     "name": "Toasty Tofu",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1797497181
+    },
+    {
+     "name": "Ronny Ruckboots",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797499247
+    },
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 22,
+     "entryTime": 1797509356
+    }
+   ],
+   "comp": {
+    "bench": 5,
+    "groups": 5,
+    "at": 1797647305163,
+    "slots": [
+     {
+      "name": "Peek",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Duffman",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Ronny Ruckboots",
+      "g": 1,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "ShamaMaamu",
+      "g": 1,
+      "s": 4,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Katsu",
+      "g": 1,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "neno",
+      "g": 2,
+      "s": 1,
+      "spec": "Guardian",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Zuriel",
+      "g": 2,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Demon/Mooanu",
+      "g": 2,
+      "s": 3,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Zlappinz Xeekz",
+      "g": 2,
+      "s": 4,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Madazz",
+      "g": 2,
+      "s": 5,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Mace",
+      "g": 3,
+      "s": 1,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "RustyManhood",
+      "g": 3,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": "c"
+     },
+     {
+      "name": "Semi",
+      "g": 3,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Toasty Tofu",
+      "g": 3,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Trollanda (Savage)",
+      "g": 3,
+      "s": 5,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Pniz/Synex",
+      "g": 4,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Froggy",
+      "g": 4,
+      "s": 2,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "DejaVudu",
+      "g": 4,
+      "s": 3,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "DORGAIN",
+      "g": 4,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "LadyEight",
+      "g": 4,
+      "s": 5,
+      "spec": "Frost",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Birubiru",
+      "g": 5,
+      "s": 1,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Jayvid Gilstein",
+      "g": 5,
+      "s": 2,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "1582983186483515526",
    "title": "BARROWS SOOO DEEPS 5/5 BOYSSS 8/8 DISS WEEK",
    "description": "SO DEEPS",
@@ -2842,5 +3237,5 @@
    ]
   }
  ],
- "updated": 1797645614
+ "updated": 1797647415
 }
