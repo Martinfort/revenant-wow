@@ -2720,7 +2720,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797647305,
+   "lastUpdated": 1797647477,
    "signUps": [
     {
      "name": "Mace",
@@ -2924,7 +2924,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797647305163,
+    "at": 1797647477773,
     "slots": [
      {
       "name": "Peek",
@@ -3036,7 +3036,7 @@
       "s": 4,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Trollanda (Savage)",
@@ -3237,5 +3237,5 @@
    ]
   }
  ],
- "updated": 1797647415
+ "updated": 1797647715
 }
