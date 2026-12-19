@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797711363,
+   "lastUpdated": 1797713168,
    "signUps": [
     {
      "name": "Mace",
@@ -53,22 +53,21 @@
      "entryTime": 1797708412
     },
     {
-     "name": "Bluejay Dread",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1797710260
-    },
-    {
      "name": "Kal",
      "className": "Ranged",
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1797711363
+    },
+    {
+     "name": "Bluejay Dread",
+     "className": "Tentative",
+     "specName": "Affliction",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797713168
     }
    ]
   },
@@ -2419,5 +2418,5 @@
    ]
   }
  ],
- "updated": 1797711615
+ "updated": 1797713415
 }
