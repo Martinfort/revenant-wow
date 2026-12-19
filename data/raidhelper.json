@@ -930,7 +930,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797694272,
+   "lastUpdated": 1797697185,
    "signUps": [
     {
      "name": "Peek",
@@ -1280,7 +1280,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797694272517,
+    "at": 1797697185095,
     "slots": [
      {
       "name": "Peek",
@@ -1392,7 +1392,7 @@
       "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Katsu",
@@ -1961,7 +1961,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797665982,
+   "lastUpdated": 1797696944,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2112,6 +2112,15 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1797665982
+    },
+    {
+     "name": "Hellproof Xx",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1797696944
     }
    ]
   },
@@ -2256,5 +2265,5 @@
    ]
   }
  ],
- "updated": 1797695715
+ "updated": 1797697214
 }
