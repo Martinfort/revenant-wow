@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797713168,
+   "lastUpdated": 1797713979,
    "signUps": [
     {
      "name": "Mace",
@@ -68,6 +68,23 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1797713168
+    },
+    {
+     "name": "tehheat",
+     "className": "Tentative",
+     "specName": "Elemental",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797713730
+    },
+    {
+     "name": "CBOOGiE509",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797713840
     }
    ]
   },
@@ -2418,5 +2435,5 @@
    ]
   }
  ],
- "updated": 1797713415
+ "updated": 1797714016
 }
