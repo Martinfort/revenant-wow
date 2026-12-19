@@ -2718,7 +2718,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797653797,
+   "lastUpdated": 1797655068,
    "signUps": [
     {
      "name": "Mace",
@@ -2922,7 +2922,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797653797034,
+    "at": 1797655068098,
     "slots": [
      {
       "name": "Peek",
@@ -3026,7 +3026,7 @@
       "s": 3,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Toasty Tofu",
@@ -3235,5 +3235,5 @@
    ]
   }
  ],
- "updated": 1797654015
+ "updated": 1797655215
 }
