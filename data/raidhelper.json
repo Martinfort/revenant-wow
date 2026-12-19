@@ -1425,7 +1425,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797668405,
+   "lastUpdated": 1797669546,
    "signUps": [
     {
      "name": "Peek",
@@ -1653,20 +1653,11 @@
      "entryTime": 1797462848
     },
     {
-     "name": "Tank Zynatra",
-     "className": "Tank",
-     "specName": "Protection1",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 26,
-     "entryTime": 1797465695
-    },
-    {
      "name": "Diesal",
      "className": "Tentative",
      "specName": "Subtlety",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1797466859
     },
     {
@@ -1675,7 +1666,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1797467330
     },
     {
@@ -1684,7 +1675,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1797468079
     },
     {
@@ -1692,7 +1683,7 @@
      "className": "Bench",
      "specName": "Subtlety",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1797471627
     },
     {
@@ -1701,7 +1692,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1797494934
     },
     {
@@ -1710,7 +1701,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1797519723
     },
     {
@@ -1719,7 +1710,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1797566512
     },
     {
@@ -1728,7 +1719,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1797578801
     },
     {
@@ -1736,7 +1727,7 @@
      "className": "Tentative",
      "specName": "Protection1",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1797582149
     },
     {
@@ -1745,14 +1736,14 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1797618715
     },
     {
      "name": "WhoAteMyPoptarts",
      "className": "Absence",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1797626909
     },
     {
@@ -1761,21 +1752,30 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 38,
+     "position": 37,
      "entryTime": 1797644614
     },
     {
      "name": "Silicone",
      "className": "Absence",
      "status": "primary",
-     "position": 39,
+     "position": 38,
      "entryTime": 1797651281
+    },
+    {
+     "name": "Tank Zynatra",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 39,
+     "entryTime": 1797669546
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797668405305,
+    "at": 1797669546221,
     "slots": [
      {
       "name": "Peek",
@@ -1839,7 +1839,7 @@
       "s": 3,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Chillidog Xx",
@@ -1863,7 +1863,7 @@
       "s": 1,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Moklocke",
@@ -3241,5 +3241,5 @@
    ]
   }
  ],
- "updated": 1797668714
+ "updated": 1797669614
 }
