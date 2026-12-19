@@ -23,7 +23,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797691102,
+   "lastUpdated": 1797695475,
    "signUps": [
     {
      "name": "Peek",
@@ -264,7 +264,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797691102281,
+    "at": 1797695475558,
     "slots": [
      {
       "name": "Peek",
@@ -2256,5 +2256,5 @@
    ]
   }
  ],
- "updated": 1797694514
+ "updated": 1797695715
 }
