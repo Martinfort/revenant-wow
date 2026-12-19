@@ -518,6 +518,19 @@
    }
   },
   {
+   "id": "1583826047277731962",
+   "title": "TEST RAID",
+   "description": "TESTING THINGS AND STUFF",
+   "startTime": 1797688800,
+   "endTime": 1797688800,
+   "leaderName": "Mareeza",
+   "channelName": "mareeza-test-ignore",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797683956,
+   "signUps": []
+  },
+  {
    "id": "1582488578108428409",
    "title": "Peek Burrows Sun 5pm EST",
    "startTime": 1797804000,
@@ -2751,5 +2764,5 @@
    ]
   }
  ],
- "updated": 1797683114
+ "updated": 1797684015
 }
