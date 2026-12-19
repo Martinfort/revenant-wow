@@ -2720,7 +2720,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797647477,
+   "lastUpdated": 1797647960,
    "signUps": [
     {
      "name": "Mace",
@@ -2924,7 +2924,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797647477773,
+    "at": 1797647960275,
     "slots": [
      {
       "name": "Peek",
@@ -3012,7 +3012,7 @@
       "s": 1,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "RustyManhood",
@@ -3052,7 +3052,7 @@
       "s": 1,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Froggy",
@@ -3237,5 +3237,5 @@
    ]
   }
  ],
- "updated": 1797647715
+ "updated": 1797648015
 }
