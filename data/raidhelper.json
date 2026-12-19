@@ -1021,7 +1021,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797715955,
+   "lastUpdated": 1797716500,
    "signUps": [
     {
      "name": "Peek",
@@ -1396,9 +1396,9 @@
     }
    ],
    "comp": {
-    "bench": 0,
-    "groups": 8,
-    "at": 1797715955606,
+    "bench": 9,
+    "groups": 9,
+    "at": 1797716500621,
     "slots": [
      {
       "name": "Peek",
@@ -1479,14 +1479,6 @@
       "spec": "Enhancement",
       "role": "Melee",
       "cf": ""
-     },
-     {
-      "name": "Tank Zynatra",
-      "g": 3,
-      "s": 1,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": "x"
      },
      {
       "name": "Moklocke",
@@ -1695,6 +1687,14 @@
       "spec": "Affliction",
       "role": "Ranged",
       "cf": "c"
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 9,
+      "s": 1,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
      }
     ]
    }
@@ -2443,5 +2443,5 @@
    ]
   }
  ],
- "updated": 1797716115
+ "updated": 1797716715
 }
