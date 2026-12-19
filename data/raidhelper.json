@@ -526,7 +526,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797662012,
+   "lastUpdated": 1797664600,
    "signUps": [
     {
      "name": "Peek",
@@ -758,7 +758,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797662012651,
+    "at": 1797664600301,
     "slots": [
      {
       "name": "Peek",
@@ -790,7 +790,7 @@
       "s": 4,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "ShamaMaamu",
@@ -1416,7 +1416,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797664430,
+   "lastUpdated": 1797664741,
    "signUps": [
     {
      "name": "Peek",
@@ -1766,7 +1766,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797664430271,
+    "at": 1797664741732,
     "slots": [
      {
       "name": "Peek",
@@ -1902,7 +1902,7 @@
       "s": 2,
       "spec": "Frost",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "fuggle",
@@ -3223,5 +3223,5 @@
    ]
   }
  ],
- "updated": 1797664514
+ "updated": 1797664814
 }
