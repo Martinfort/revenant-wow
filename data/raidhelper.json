@@ -701,7 +701,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797640462,
+   "lastUpdated": 1797722064,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -847,12 +847,21 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1797640462
+    },
+    {
+     "name": "Bison",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1797722064
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797640462590,
+    "at": 1797722064482,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2471,5 +2480,5 @@
    ]
   }
  ],
- "updated": 1797721229
+ "updated": 1797722115
 }
