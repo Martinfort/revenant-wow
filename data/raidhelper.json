@@ -2634,7 +2634,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797659243,
+   "lastUpdated": 1797659604,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2751,6 +2751,22 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1797659243
+    },
+    {
+     "name": "Zenith Passage",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1797659533
+    },
+    {
+     "name": "Zenix",
+     "className": "Absence",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1797659604
     }
    ]
   },
@@ -2895,5 +2911,5 @@
    ]
   }
  ],
- "updated": 1797659414
+ "updated": 1797659714
 }
