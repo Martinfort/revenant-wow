@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797710260,
+   "lastUpdated": 1797711363,
    "signUps": [
     {
      "name": "Mace",
@@ -60,6 +60,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1797710260
+    },
+    {
+     "name": "Kal",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797711363
     }
    ]
   },
@@ -2410,5 +2419,5 @@
    ]
   }
  ],
- "updated": 1797710415
+ "updated": 1797711615
 }
