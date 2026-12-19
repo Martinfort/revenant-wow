@@ -950,7 +950,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797705458,
+   "lastUpdated": 1797707613,
    "signUps": [
     {
      "name": "Peek",
@@ -1327,7 +1327,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797705458814,
+    "at": 1797707613350,
     "slots": [
      {
       "name": "Peek",
@@ -1442,51 +1442,19 @@
       "cf": "c"
      },
      {
-      "name": "Katsu",
-      "g": 3,
-      "s": 5,
-      "spec": "Enhancement",
+      "name": "Hellproof Xx",
+      "g": 4,
+      "s": 1,
+      "spec": "Retribution",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Junginator",
-      "g": 4,
-      "s": 1,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Tharo",
-      "g": 4,
-      "s": 2,
-      "spec": "Frost",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "fuggle",
-      "g": 4,
-      "s": 3,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Froggy",
-      "g": 4,
-      "s": 4,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Semi",
+      "name": "Katsu",
       "g": 4,
       "s": 5,
-      "spec": "Balance",
-      "role": "Ranged",
+      "spec": "Enhancement",
+      "role": "Melee",
       "cf": ""
      },
      {
@@ -1530,6 +1498,46 @@
       "cf": ""
      },
      {
+      "name": "Junginator",
+      "g": 6,
+      "s": 1,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Tharo",
+      "g": 6,
+      "s": 2,
+      "spec": "Frost",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "fuggle",
+      "g": 6,
+      "s": 3,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Froggy",
+      "g": 6,
+      "s": 4,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Semi",
+      "g": 6,
+      "s": 5,
+      "spec": "Balance",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
       "name": "Top Dook",
       "g": 7,
       "s": 1,
@@ -1552,6 +1560,14 @@
       "spec": "Holy1",
       "role": "Healer",
       "cf": "c"
+     },
+     {
+      "name": "Jibbling",
+      "g": 7,
+      "s": 4,
+      "spec": "Shockadin",
+      "role": "Melee",
+      "cf": ""
      },
      {
       "name": "Deanzo",
@@ -2348,5 +2364,5 @@
    ]
   }
  ],
- "updated": 1797707115
+ "updated": 1797707715
 }
