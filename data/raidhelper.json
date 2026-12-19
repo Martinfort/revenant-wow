@@ -10,8 +10,8 @@
    "leaderName": "Daddy \"Little Spoon\" Dalian",
    "channelName": "dalian-zerxy-hyjal-9pm",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1797643712,
+   "color": "255,0,0",
+   "lastUpdated": 1797645603,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -352,7 +352,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797643712555,
+    "at": 1797645603192,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2842,5 +2842,5 @@
    ]
   }
  ],
- "updated": 1797644714
+ "updated": 1797645614
 }
