@@ -2718,7 +2718,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797651803,
+   "lastUpdated": 1797653797,
    "signUps": [
     {
      "name": "Mace",
@@ -2922,7 +2922,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797651803154,
+    "at": 1797653797034,
     "slots": [
      {
       "name": "Peek",
@@ -2986,7 +2986,7 @@
       "s": 3,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zlappinz Xeekz",
@@ -3042,7 +3042,7 @@
       "s": 5,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Pniz/Synex",
@@ -3235,5 +3235,5 @@
    ]
   }
  ],
- "updated": 1797651915
+ "updated": 1797654015
 }
