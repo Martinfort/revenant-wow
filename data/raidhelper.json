@@ -526,7 +526,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797661346,
+   "lastUpdated": 1797662012,
    "signUps": [
     {
      "name": "Peek",
@@ -758,7 +758,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797661346627,
+    "at": 1797662012651,
     "slots": [
      {
       "name": "Peek",
@@ -830,7 +830,7 @@
       "s": 4,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Trollanda (Savage)",
@@ -2944,5 +2944,5 @@
    ]
   }
  ],
- "updated": 1797661814
+ "updated": 1797662114
 }
