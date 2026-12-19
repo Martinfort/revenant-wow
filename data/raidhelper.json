@@ -133,7 +133,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797720701,
+   "lastUpdated": 1797720983,
    "signUps": [
     {
      "name": "Peek",
@@ -374,7 +374,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797720701088,
+    "at": 1797720983957,
     "slots": [
      {
       "name": "Peek",
@@ -414,7 +414,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zlappinz Xeekz",
@@ -2471,5 +2471,5 @@
    ]
   }
  ],
- "updated": 1797720915
+ "updated": 1797721229
 }
