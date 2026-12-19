@@ -97,7 +97,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797710271,
+   "lastUpdated": 1797716882,
    "signUps": [
     {
      "name": "Peek",
@@ -338,7 +338,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797710271485,
+    "at": 1797716882081,
     "slots": [
      {
       "name": "Peek",
@@ -362,7 +362,7 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Birubiru",
@@ -498,7 +498,7 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Diesal",
@@ -1021,7 +1021,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797716500,
+   "lastUpdated": 1797716810,
    "signUps": [
     {
      "name": "Peek",
@@ -1398,7 +1398,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797716500621,
+    "at": 1797716810991,
     "slots": [
      {
       "name": "Peek",
@@ -1518,7 +1518,7 @@
       "s": 1,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Katsu",
@@ -1606,7 +1606,7 @@
       "s": 5,
       "spec": "Balance",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Top Dook",
@@ -2443,5 +2443,5 @@
    ]
   }
  ],
- "updated": 1797716715
+ "updated": 1797717015
 }
