@@ -2720,7 +2720,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797647960,
+   "lastUpdated": 1797649281,
    "signUps": [
     {
      "name": "Mace",
@@ -2924,7 +2924,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797647960275,
+    "at": 1797649281845,
     "slots": [
      {
       "name": "Peek",
@@ -2996,7 +2996,7 @@
       "s": 4,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Madazz",
@@ -3237,5 +3237,5 @@
    ]
   }
  ],
- "updated": 1797648015
+ "updated": 1797649515
 }
