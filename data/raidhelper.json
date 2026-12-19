@@ -23,7 +23,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797690911,
+   "lastUpdated": 1797691102,
    "signUps": [
     {
      "name": "Peek",
@@ -264,7 +264,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797690911974,
+    "at": 1797691102281,
     "slots": [
      {
       "name": "Peek",
@@ -281,6 +281,14 @@
       "spec": "Protection1",
       "role": "Tentative",
       "cf": "c"
+     },
+     {
+      "name": "Diesal",
+      "g": 1,
+      "s": 3,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
      },
      {
       "name": "Birubiru",
@@ -307,12 +315,12 @@
       "cf": "c"
      },
      {
-      "name": "Froggy",
+      "name": "Tharo",
       "g": 2,
       "s": 2,
-      "spec": "Demonology",
+      "spec": "Arcane",
       "role": "Ranged",
-      "cf": "x"
+      "cf": ""
      },
      {
       "name": "Katsu",
@@ -387,14 +395,6 @@
       "cf": ""
      },
      {
-      "name": "Tharo",
-      "g": 4,
-      "s": 2,
-      "spec": "Arcane",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
       "name": "Mace",
       "g": 4,
       "s": 4,
@@ -411,26 +411,10 @@
       "cf": ""
      },
      {
-      "name": "Diesal",
-      "g": 5,
-      "s": 1,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
       "name": "Moklocke",
       "g": 5,
-      "s": 2,
+      "s": 1,
       "spec": "Combat",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Bison",
-      "g": 5,
-      "s": 3,
-      "spec": "Feral",
       "role": "Melee",
       "cf": ""
      },
@@ -451,12 +435,20 @@
       "cf": ""
      },
      {
-      "name": "Tharo",
+      "name": "Bison",
       "g": 6,
-      "s": 1,
-      "spec": "Frost",
-      "role": "Ranged",
-      "cf": "c"
+      "s": 2,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Froggy",
+      "g": 6,
+      "s": 3,
+      "spec": "Demonology",
+      "role": "Tentative",
+      "cf": "x"
      },
      {
       "name": "aerwic",
@@ -2264,5 +2256,5 @@
    ]
   }
  ],
- "updated": 1797690914
+ "updated": 1797691214
 }
