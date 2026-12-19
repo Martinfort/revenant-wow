@@ -2718,7 +2718,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797655068,
+   "lastUpdated": 1797658113,
    "signUps": [
     {
      "name": "Mace",
@@ -2922,7 +2922,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797655068098,
+    "at": 1797658113965,
     "slots": [
      {
       "name": "Peek",
@@ -2962,7 +2962,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "neno",
@@ -3235,5 +3235,5 @@
    ]
   }
  ],
- "updated": 1797655215
+ "updated": 1797658214
 }
