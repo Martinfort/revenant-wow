@@ -930,7 +930,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797688510,
+   "lastUpdated": 1797691617,
    "signUps": [
     {
      "name": "Peek",
@@ -1280,7 +1280,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797688510002,
+    "at": 1797691617749,
     "slots": [
      {
       "name": "Peek",
@@ -1366,9 +1366,9 @@
       "name": "Tank Zynatra",
       "g": 3,
       "s": 1,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": "x"
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
      },
      {
       "name": "Moklocke",
@@ -2256,5 +2256,5 @@
    ]
   }
  ],
- "updated": 1797691214
+ "updated": 1797691814
 }
