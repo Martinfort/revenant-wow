@@ -2634,7 +2634,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797659047,
+   "lastUpdated": 1797659243,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2718,22 +2718,39 @@
      "entryTime": 1797658839
     },
     {
-     "name": "Jeffy Sprinkles",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1797658855
-    },
-    {
      "name": "Skyborne Identity",
      "className": "Melee",
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1797658885
+    },
+    {
+     "name": "ggnoh",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1797659182
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Tentative",
+     "specName": "Affliction",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1797659208
+    },
+    {
+     "name": "Absaloom",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1797659243
     }
    ]
   },
@@ -2878,5 +2895,5 @@
    ]
   }
  ],
- "updated": 1797659114
+ "updated": 1797659414
 }
