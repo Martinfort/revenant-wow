@@ -23,7 +23,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797700271,
+   "lastUpdated": 1797701670,
    "signUps": [
     {
      "name": "Peek",
@@ -264,7 +264,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797700271378,
+    "at": 1797701670184,
     "slots": [
      {
       "name": "Peek",
@@ -413,7 +413,7 @@
      {
       "name": "Zuriel",
       "g": 5,
-      "s": 4,
+      "s": 2,
       "spec": "Retribution",
       "role": "Melee",
       "cf": ""
@@ -421,7 +421,7 @@
      {
       "name": "Varcoo",
       "g": 5,
-      "s": 5,
+      "s": 3,
       "spec": "Combat",
       "role": "Melee",
       "cf": ""
@@ -2292,5 +2292,5 @@
    ]
   }
  ],
- "updated": 1797700514
+ "updated": 1797701714
 }
