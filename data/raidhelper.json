@@ -11,7 +11,7 @@
    "channelName": "dalian-zerxy-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797640050,
+   "lastUpdated": 1797642290,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -352,7 +352,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797640050060,
+    "at": 1797642290625,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1012,7 +1012,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797611796,
+   "lastUpdated": 1797642182,
    "signUps": [
     {
      "name": "Peek",
@@ -1230,12 +1230,21 @@
      "status": "primary",
      "position": 25,
      "entryTime": 1797611796
+    },
+    {
+     "name": "Varcoo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1797642182
     }
    ],
    "comp": {
     "bench": 5,
     "groups": 6,
-    "at": 1797611796968,
+    "at": 1797642182011,
     "slots": [
      {
       "name": "Peek",
@@ -2806,5 +2815,5 @@
    ]
   }
  ],
- "updated": 1797640514
+ "updated": 1797642314
 }
