@@ -133,7 +133,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797716882,
+   "lastUpdated": 1797720701,
    "signUps": [
     {
      "name": "Peek",
@@ -374,7 +374,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797716882081,
+    "at": 1797720701088,
     "slots": [
      {
       "name": "Peek",
@@ -527,14 +527,6 @@
       "spec": "Retribution",
       "role": "Melee",
       "cf": ""
-     },
-     {
-      "name": "Varcoo",
-      "g": 5,
-      "s": 3,
-      "spec": "Combat",
-      "role": "Melee",
-      "cf": "c"
      },
      {
       "name": "Diesal",
@@ -2479,5 +2471,5 @@
    ]
   }
  ],
- "updated": 1797719715
+ "updated": 1797720915
 }
