@@ -2658,7 +2658,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797659604,
+   "lastUpdated": 1797661629,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2791,6 +2791,15 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1797659604
+    },
+    {
+     "name": "Larry",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1797661629
     }
    ]
   },
@@ -2935,5 +2944,5 @@
    ]
   }
  ],
- "updated": 1797661514
+ "updated": 1797661814
 }
