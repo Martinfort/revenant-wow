@@ -23,8 +23,18 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797707070,
-   "signUps": []
+   "lastUpdated": 1797707912,
+   "signUps": [
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797707912
+    }
+   ]
   },
   {
    "id": "1582488578108428409",
@@ -35,7 +45,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797705581,
+   "lastUpdated": 1797707815,
    "signUps": [
     {
      "name": "Peek",
@@ -276,7 +286,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797705581525,
+    "at": 1797707815265,
     "slots": [
      {
       "name": "Peek",
@@ -396,7 +406,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Trazyn Infinitus (Halorain)",
@@ -2364,5 +2374,5 @@
    ]
   }
  ],
- "updated": 1797707715
+ "updated": 1797708015
 }
