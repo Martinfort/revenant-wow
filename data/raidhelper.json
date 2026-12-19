@@ -2134,7 +2134,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797658635,
+   "lastUpdated": 1797697365,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2261,9 +2261,18 @@
      "status": "primary",
      "position": 14,
      "entryTime": 1797658635
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1797697365
     }
    ]
   }
  ],
- "updated": 1797697214
+ "updated": 1797697514
 }
