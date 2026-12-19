@@ -23,7 +23,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797690093,
+   "lastUpdated": 1797690911,
    "signUps": [
     {
      "name": "Peek",
@@ -264,7 +264,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797690093114,
+    "at": 1797690911974,
     "slots": [
      {
       "name": "Peek",
@@ -281,14 +281,6 @@
       "spec": "Protection1",
       "role": "Tentative",
       "cf": "c"
-     },
-     {
-      "name": "aerwic",
-      "g": 1,
-      "s": 3,
-      "spec": "Assassination",
-      "role": "Melee",
-      "cf": "x"
      },
      {
       "name": "Birubiru",
@@ -398,17 +390,9 @@
       "name": "Tharo",
       "g": 4,
       "s": 2,
-      "spec": "Frost",
+      "spec": "Arcane",
       "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Mike Kielbasa",
-      "g": 4,
-      "s": 3,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": "x"
+      "cf": ""
      },
      {
       "name": "Mace",
@@ -416,6 +400,14 @@
       "s": 4,
       "spec": "Holy1",
       "role": "Tentative",
+      "cf": ""
+     },
+     {
+      "name": "Bem Forever",
+      "g": 4,
+      "s": 5,
+      "spec": "Discipline",
+      "role": "Healer",
       "cf": ""
      },
      {
@@ -457,6 +449,30 @@
       "spec": "Combat",
       "role": "Melee",
       "cf": ""
+     },
+     {
+      "name": "Tharo",
+      "g": 6,
+      "s": 1,
+      "spec": "Frost",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "aerwic",
+      "g": 6,
+      "s": 4,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Mike Kielbasa",
+      "g": 6,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": "x"
      }
     ]
    }
@@ -2248,5 +2264,5 @@
    ]
   }
  ],
- "updated": 1797690314
+ "updated": 1797690914
 }
