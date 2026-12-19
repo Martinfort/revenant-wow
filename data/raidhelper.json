@@ -1425,7 +1425,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797670093,
+   "lastUpdated": 1797675634,
    "signUps": [
     {
      "name": "Peek",
@@ -1775,7 +1775,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797670093586,
+    "at": 1797675634641,
     "slots": [
      {
       "name": "Peek",
@@ -1991,7 +1991,7 @@
       "s": 2,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mace",
@@ -3241,5 +3241,5 @@
    ]
   }
  ],
- "updated": 1797675614
+ "updated": 1797675914
 }
