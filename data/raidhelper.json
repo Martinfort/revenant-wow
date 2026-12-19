@@ -23,7 +23,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797697690,
+   "lastUpdated": 1797699629,
    "signUps": [
     {
      "name": "Peek",
@@ -264,7 +264,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797697690970,
+    "at": 1797699629155,
     "slots": [
      {
       "name": "Peek",
@@ -400,7 +400,7 @@
       "s": 4,
       "spec": "Holy1",
       "role": "Tentative",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Bem Forever",
@@ -2292,5 +2292,5 @@
    ]
   }
  ],
- "updated": 1797698714
+ "updated": 1797699914
 }
