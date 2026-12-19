@@ -1021,7 +1021,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797707613,
+   "lastUpdated": 1797715955,
    "signUps": [
     {
      "name": "Peek",
@@ -1398,7 +1398,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797707613350,
+    "at": 1797715955606,
     "slots": [
      {
       "name": "Peek",
@@ -1486,7 +1486,7 @@
       "s": 1,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Moklocke",
@@ -1511,6 +1511,14 @@
       "spec": "Enhancement",
       "role": "Melee",
       "cf": "c"
+     },
+     {
+      "name": "Peptide Respecter",
+      "g": 3,
+      "s": 5,
+      "spec": "Fury",
+      "role": "Tank",
+      "cf": ""
      },
      {
       "name": "Hellproof Xx",
@@ -2435,5 +2443,5 @@
    ]
   }
  ],
- "updated": 1797714016
+ "updated": 1797716115
 }
