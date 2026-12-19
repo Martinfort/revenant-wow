@@ -1438,7 +1438,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797684725,
+   "lastUpdated": 1797688503,
    "signUps": [
     {
      "name": "Peek",
@@ -1788,7 +1788,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797684725586,
+    "at": 1797688503897,
     "slots": [
      {
       "name": "Peek",
@@ -2020,7 +2020,7 @@
       "s": 5,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Daddy Moo",
@@ -2764,5 +2764,5 @@
    ]
   }
  ],
- "updated": 1797687315
+ "updated": 1797688515
 }
