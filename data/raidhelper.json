@@ -1425,7 +1425,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797680649,
+   "lastUpdated": 1797681796,
    "signUps": [
     {
      "name": "Peek",
@@ -1775,7 +1775,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797680649834,
+    "at": 1797681796088,
     "slots": [
      {
       "name": "Peek",
@@ -1927,7 +1927,7 @@
       "s": 4,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Semi",
@@ -2751,5 +2751,5 @@
    ]
   }
  ],
- "updated": 1797680714
+ "updated": 1797681914
 }
