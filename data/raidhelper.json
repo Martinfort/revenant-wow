@@ -15,6 +15,18 @@
    "signUps": []
   },
   {
+   "id": "1583922996404297823",
+   "title": "Synex - Barrows Deep - 10pm EST",
+   "startTime": 1797735600,
+   "endTime": 1797735600,
+   "leaderName": "Peek",
+   "channelName": "synex-barrows-10pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797707070,
+   "signUps": []
+  },
+  {
    "id": "1582488578108428409",
    "title": "Peek Burrows Sun 5pm EST",
    "startTime": 1797804000,
@@ -2336,5 +2348,5 @@
    ]
   }
  ],
- "updated": 1797705614
+ "updated": 1797707115
 }
