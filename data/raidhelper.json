@@ -526,7 +526,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797678352,
+   "lastUpdated": 1797680443,
    "signUps": [
     {
      "name": "Peek",
@@ -767,7 +767,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797678352084,
+    "at": 1797680443011,
     "slots": [
      {
       "name": "Peek",
@@ -815,7 +815,7 @@
       "s": 1,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Froggy",
@@ -1425,7 +1425,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797675634,
+   "lastUpdated": 1797680649,
    "signUps": [
     {
      "name": "Peek",
@@ -1775,7 +1775,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797675634641,
+    "at": 1797680649834,
     "slots": [
      {
       "name": "Peek",
@@ -1919,7 +1919,7 @@
       "s": 3,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Froggy",
@@ -1943,7 +1943,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Hate Topull",
@@ -2751,5 +2751,5 @@
    ]
   }
  ],
- "updated": 1797679214
+ "updated": 1797680714
 }
