@@ -527,7 +527,7 @@
    "channelName": "placeholder-zerxspeed-hyjal",
    "templateId": "wowforever2",
    "color": "113,54,138",
-   "lastUpdated": 1797618052,
+   "lastUpdated": 1797640458,
    "signUps": [
     {
      "name": "SPEED",
@@ -787,28 +787,26 @@
      "entryTime": 1797563901
     },
     {
-     "name": "Chillidog Xx",
-     "className": "Druid",
-     "specName": "Feral",
-     "roleName": "Melee",
-     "status": "primary",
-     "position": 30,
-     "entryTime": 1797578581
-    },
-    {
      "name": "Junginator",
      "className": "Tentative",
      "specName": "Enhancement",
      "roleName": "Melee",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1797598708
+    },
+    {
+     "name": "Chillidog Xx",
+     "className": "Absence",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1797640458
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797618052826,
+    "at": 1797640458053,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1506,7 +1504,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797582970,
+   "lastUpdated": 1797640462,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1536,21 +1534,12 @@
      "entryTime": 1797392622
     },
     {
-     "name": "Toasty Tofu",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1797393142
-    },
-    {
      "name": "Tanador",
      "className": "Healer",
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1797394475
     },
     {
@@ -1559,7 +1548,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1797398022
     },
     {
@@ -1567,7 +1556,7 @@
      "className": "Tentative",
      "specName": "Marksmanship",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1797398107
     },
     {
@@ -1576,7 +1565,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1797398269
     },
     {
@@ -1585,7 +1574,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1797401326
     },
     {
@@ -1594,21 +1583,21 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1797443900
     },
     {
      "name": "Absaloom",
      "className": "Absence",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1797455133
     },
     {
      "name": "Zuriel",
      "className": "Absence",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1797460457
     },
     {
@@ -1617,7 +1606,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1797475531
     },
     {
@@ -1626,7 +1615,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1797483021
     },
     {
@@ -1635,7 +1624,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1797561911
     },
     {
@@ -1644,7 +1633,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797566654
     },
     {
@@ -1652,14 +1641,21 @@
      "className": "Tentative",
      "specName": "Enhancement",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797582970
+    },
+    {
+     "name": "Toasty Tofu",
+     "className": "Absence",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1797640462
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797582970414,
+    "at": 1797640462590,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2810,5 +2806,5 @@
    ]
   }
  ],
- "updated": 1797640214
+ "updated": 1797640514
 }
