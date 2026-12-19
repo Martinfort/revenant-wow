@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797717803,
+   "lastUpdated": 1797718829,
    "signUps": [
     {
      "name": "Mace",
@@ -103,6 +103,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1797717803
+    },
+    {
+     "name": "Noxygen",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1797718829
     }
    ]
   },
@@ -2461,5 +2470,5 @@
    ]
   }
  ],
- "updated": 1797717915
+ "updated": 1797719115
 }
