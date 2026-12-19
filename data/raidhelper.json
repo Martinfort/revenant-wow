@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797718829,
+   "lastUpdated": 1797719663,
    "signUps": [
     {
      "name": "Mace",
@@ -112,6 +112,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1797718829
+    },
+    {
+     "name": "Trazyn Infinitus (Halorain)",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1797719663
     }
    ]
   },
@@ -2470,5 +2479,5 @@
    ]
   }
  ],
- "updated": 1797719115
+ "updated": 1797719715
 }
