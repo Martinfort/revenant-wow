@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797708122,
+   "lastUpdated": 1797708412,
    "signUps": [
     {
      "name": "Mace",
@@ -42,6 +42,15 @@
      "status": "primary",
      "position": 2,
      "entryTime": 1797708122
+    },
+    {
+     "name": "Synex",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797708412
     }
    ]
   },
@@ -2383,5 +2392,5 @@
    ]
   }
  ],
- "updated": 1797708315
+ "updated": 1797708615
 }
