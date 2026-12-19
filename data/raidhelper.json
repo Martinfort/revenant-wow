@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797713979,
+   "lastUpdated": 1797717128,
    "signUps": [
     {
      "name": "Mace",
@@ -85,6 +85,15 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1797713840
+    },
+    {
+     "name": "Anti/Furinex/Mageulook",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797717128
     }
    ]
   },
@@ -2443,5 +2452,5 @@
    ]
   }
  ],
- "updated": 1797717015
+ "updated": 1797717315
 }
