@@ -1425,7 +1425,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797669546,
+   "lastUpdated": 1797670093,
    "signUps": [
     {
      "name": "Peek",
@@ -1775,7 +1775,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797669546221,
+    "at": 1797670093586,
     "slots": [
      {
       "name": "Peek",
@@ -2047,7 +2047,7 @@
       "s": 5,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3241,5 +3241,5 @@
    ]
   }
  ],
- "updated": 1797669614
+ "updated": 1797670214
 }
