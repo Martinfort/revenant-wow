@@ -930,7 +930,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797698316,
+   "lastUpdated": 1797698703,
    "signUps": [
     {
      "name": "Peek",
@@ -1284,12 +1284,21 @@
      "status": "primary",
      "position": 40,
      "entryTime": 1797698316
+    },
+    {
+     "name": "Peptide Respecter",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 41,
+     "entryTime": 1797698703
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797698316846,
+    "at": 1797698703561,
     "slots": [
      {
       "name": "Peek",
@@ -2283,5 +2292,5 @@
    ]
   }
  ],
- "updated": 1797698414
+ "updated": 1797698714
 }
