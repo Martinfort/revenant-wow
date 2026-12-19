@@ -1416,7 +1416,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797662755,
+   "lastUpdated": 1797663046,
    "signUps": [
     {
      "name": "Peek",
@@ -1766,7 +1766,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797662755882,
+    "at": 1797663046725,
     "slots": [
      {
       "name": "Peek",
@@ -1990,7 +1990,7 @@
       "s": 3,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Deanzo",
@@ -3223,5 +3223,5 @@
    ]
   }
  ],
- "updated": 1797663016
+ "updated": 1797663314
 }
