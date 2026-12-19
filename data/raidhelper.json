@@ -526,7 +526,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797661185,
+   "lastUpdated": 1797661346,
    "signUps": [
     {
      "name": "Peek",
@@ -694,21 +694,12 @@
      "entryTime": 1797443695
     },
     {
-     "name": "Tharo",
-     "className": "Ranged",
-     "specName": "Frost",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 20,
-     "entryTime": 1797448166
-    },
-    {
      "name": "Absaloom",
      "className": "Tank",
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1797455229
     },
     {
@@ -717,7 +708,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1797475027
     },
     {
@@ -726,14 +717,14 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1797514654
     },
     {
      "name": "Bison",
      "className": "Absence",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1797570429
     },
     {
@@ -742,7 +733,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1797611796
     },
     {
@@ -751,14 +742,23 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1797642182
+    },
+    {
+     "name": "Tharo",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1797661338
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797661185350,
+    "at": 1797661346627,
     "slots": [
      {
       "name": "Peek",
@@ -766,7 +766,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Duffman",
@@ -774,7 +774,7 @@
       "s": 2,
       "spec": "Protection1",
       "role": "Tentative",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "aerwic",
@@ -817,6 +817,14 @@
       "cf": ""
      },
      {
+      "name": "Katsu",
+      "g": 2,
+      "s": 3,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
       "name": "Semi",
       "g": 2,
       "s": 4,
@@ -854,7 +862,7 @@
       "s": 3,
       "spec": "Assassination",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bumbummilk",
@@ -886,7 +894,7 @@
       "s": 2,
       "spec": "Frost",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mike Kielbasa",
@@ -937,17 +945,9 @@
       "cf": ""
      },
      {
-      "name": "Katsu",
+      "name": "Varcoo",
       "g": 5,
       "s": 5,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Varcoo",
-      "g": 6,
-      "s": 1,
       "spec": "Combat",
       "role": "Melee",
       "cf": ""
@@ -2935,5 +2935,5 @@
    ]
   }
  ],
- "updated": 1797661214
+ "updated": 1797661514
 }
