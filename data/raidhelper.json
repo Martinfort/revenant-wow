@@ -1559,7 +1559,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797658113,
+   "lastUpdated": 1797688911,
    "signUps": [
     {
      "name": "Mace",
@@ -1763,7 +1763,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797658113965,
+    "at": 1797688911913,
     "slots": [
      {
       "name": "Peek",
@@ -1787,7 +1787,7 @@
       "s": 3,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "ShamaMaamu",
@@ -2248,5 +2248,5 @@
    ]
   }
  ],
- "updated": 1797688814
+ "updated": 1797689114
 }
