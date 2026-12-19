@@ -2634,7 +2634,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797658802,
+   "lastUpdated": 1797659047,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2698,6 +2698,42 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1797658802
+    },
+    {
+     "name": "Dillinger Escapeplan",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797658836
+    },
+    {
+     "name": "SquishDG",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1797658839
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1797658855
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1797658885
     }
    ]
   },
@@ -2842,5 +2878,5 @@
    ]
   }
  ],
- "updated": 1797658817
+ "updated": 1797659114
 }
