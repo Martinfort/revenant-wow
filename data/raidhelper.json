@@ -930,7 +930,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797704507,
+   "lastUpdated": 1797705122,
    "signUps": [
     {
      "name": "Peek",
@@ -1298,7 +1298,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797704507943,
+    "at": 1797705122292,
     "slots": [
      {
       "name": "Peek",
@@ -1386,7 +1386,7 @@
       "s": 1,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moklocke",
@@ -2310,5 +2310,5 @@
    ]
   }
  ],
- "updated": 1797704714
+ "updated": 1797705314
 }
