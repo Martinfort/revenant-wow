@@ -2710,7 +2710,7 @@
   },
   {
    "id": "1583670317132288053",
-   "title": "Peek Mon - Hyjal Continuation 10PM EST",
+   "title": "Peek Mon - Hyjal Continuation 11PM EST",
    "description": "Expecations: Full consumes, full enchants, and a clear effort toward pre-BiS. \n\nWe believe in iterative improvement. Logs are reviewed, constructive feedback is welcome, and class/encounter coaching is encouraged. Just keep the comms chill during raid.\n\nMost importantly, we're here to have a good time. We'll be learning the content together; Maintain your composure, uplift your team, and let's pump",
    "startTime": 1797912000,
    "endTime": 1797912000,
@@ -2718,7 +2718,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797651116,
+   "lastUpdated": 1797651803,
    "signUps": [
     {
      "name": "Mace",
@@ -2922,7 +2922,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797651116833,
+    "at": 1797651803154,
     "slots": [
      {
       "name": "Peek",
@@ -3090,7 +3090,7 @@
       "s": 1,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Jayvid Gilstein",
@@ -3235,5 +3235,5 @@
    ]
   }
  ],
- "updated": 1797651315
+ "updated": 1797651915
 }
