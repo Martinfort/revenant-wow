@@ -526,7 +526,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797680443,
+   "lastUpdated": 1797681972,
    "signUps": [
     {
      "name": "Peek",
@@ -767,7 +767,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797680443011,
+    "at": 1797681972779,
     "slots": [
      {
       "name": "Peek",
@@ -823,7 +823,7 @@
       "s": 2,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Katsu",
@@ -2751,5 +2751,5 @@
    ]
   }
  ],
- "updated": 1797681914
+ "updated": 1797682214
 }
