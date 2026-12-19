@@ -1416,7 +1416,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797664741,
+   "lastUpdated": 1797668405,
    "signUps": [
     {
      "name": "Peek",
@@ -1766,7 +1766,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797664741732,
+    "at": 1797668405305,
     "slots": [
      {
       "name": "Peek",
@@ -1838,7 +1838,7 @@
       "s": 4,
       "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Demon/Mooanu",
@@ -3232,5 +3232,5 @@
    ]
   }
  ],
- "updated": 1797666014
+ "updated": 1797668414
 }
