@@ -10,7 +10,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797732176,
+   "lastUpdated": 1797735181,
    "signUps": [
     {
      "name": "Mace",
@@ -126,6 +126,15 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1797732176
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1797735181
     }
    ]
   },
@@ -2628,5 +2637,5 @@
    ]
   }
  ],
- "updated": 1797732314
+ "updated": 1797735314
 }
