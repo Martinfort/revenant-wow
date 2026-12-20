@@ -2411,7 +2411,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797746921,
+   "lastUpdated": 1797747101,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2594,13 +2594,22 @@
      "entryTime": 1797746850
     },
     {
+     "name": "Zenith Passage",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797747050
+    },
+    {
      "name": "Varcoo",
      "className": "Melee",
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
-     "entryTime": 1797746921
+     "position": 22,
+     "entryTime": 1797747101
     }
    ]
   },
@@ -2855,5 +2864,5 @@
    ]
   }
  ],
- "updated": 1797747014
+ "updated": 1797747314
 }
