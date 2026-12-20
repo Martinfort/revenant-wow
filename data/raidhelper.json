@@ -147,7 +147,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797771329,
+   "lastUpdated": 1797776482,
    "signUps": [
     {
      "name": "Peek",
@@ -386,18 +386,16 @@
     },
     {
      "name": "fuggle",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
+     "className": "Absence",
      "status": "primary",
      "position": 28,
-     "entryTime": 1797757645
+     "entryTime": 1797776482
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797771329352,
+    "at": 1797776482352,
     "slots": [
      {
       "name": "Peek",
@@ -3031,5 +3029,5 @@
    ]
   }
  ],
- "updated": 1797773114
+ "updated": 1797776714
 }
