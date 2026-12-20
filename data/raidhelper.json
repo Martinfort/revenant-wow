@@ -2,19 +2,6 @@
  "source": "Raid-Helper",
  "events": [
   {
-   "id": "1583826047277731962",
-   "title": "TEST RAID",
-   "description": "TESTING THINGS AND STUFF",
-   "startTime": 1797688800,
-   "endTime": 1797688800,
-   "leaderName": "Mareeza",
-   "channelName": "mareeza-test-ignore",
-   "templateId": "wowforever",
-   "color": "255,0,0",
-   "lastUpdated": 1797688803,
-   "signUps": []
-  },
-  {
    "id": "1583922996404297823",
    "title": "Synex - Barrows Deep - 10pm EST",
    "startTime": 1797735600,
@@ -2642,5 +2629,5 @@
    ]
   }
  ],
- "updated": 1797729315
+ "updated": 1797732014
 }
