@@ -934,7 +934,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797781816,
+   "lastUpdated": 1797787306,
    "signUps": [
     {
      "name": "Peek",
@@ -1329,7 +1329,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797781816703,
+    "at": 1797787306912,
     "slots": [
      {
       "name": "Peek",
@@ -1385,7 +1385,7 @@
       "s": 2,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Ronny Ruckboots",
@@ -1656,7 +1656,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797769483,
+   "lastUpdated": 1797787292,
    "signUps": [
     {
      "name": "Mace",
@@ -1869,7 +1869,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797769483709,
+    "at": 1797787292207,
     "slots": [
      {
       "name": "Peek",
@@ -1925,7 +1925,7 @@
       "s": 2,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Demon/Mooanu",
@@ -2919,5 +2919,5 @@
    ]
   }
  ],
- "updated": 1797786313
+ "updated": 1797787513
 }
