@@ -2411,7 +2411,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797746298,
+   "lastUpdated": 1797746611,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2574,6 +2574,15 @@
      "status": "primary",
      "position": 18,
      "entryTime": 1797746298
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1797746611
     }
    ]
   },
@@ -2828,5 +2837,5 @@
    ]
   }
  ],
- "updated": 1797746414
+ "updated": 1797746714
 }
