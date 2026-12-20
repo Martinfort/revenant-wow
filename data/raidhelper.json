@@ -23,7 +23,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797723713,
+   "lastUpdated": 1797726030,
    "signUps": [
     {
      "name": "Mace",
@@ -131,6 +131,15 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1797723713
+    },
+    {
+     "name": "Larry",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1797726030
     }
    ]
   },
@@ -2159,7 +2168,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797705327,
+   "lastUpdated": 1797726237,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2347,7 +2356,126 @@
      "position": 21,
      "entryTime": 1797705327
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1797726237370,
+    "slots": [
+     {
+      "name": "Zerxy (Lawd)",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Absaloom",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "ggnoh",
+      "g": 1,
+      "s": 3,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "juug alot",
+      "g": 1,
+      "s": 4,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "SPEED",
+      "g": 1,
+      "s": 5,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 2,
+      "s": 1,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Dammit Jimmy",
+      "g": 2,
+      "s": 2,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "SquishDG",
+      "g": 2,
+      "s": 3,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Daweeki",
+      "g": 2,
+      "s": 4,
+      "spec": "Destruction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Jeffy Sprinkles",
+      "g": 2,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Tentative",
+      "cf": ""
+     },
+     {
+      "name": "Mighty Boosh",
+      "g": 3,
+      "s": 1,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Guffy",
+      "g": 3,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Dillinger Escapeplan",
+      "g": 3,
+      "s": 3,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Moopain",
+      "g": 4,
+      "s": 1,
+      "spec": "Fury",
+      "role": "Tank",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1582983186483515526",
@@ -2499,5 +2627,5 @@
    ]
   }
  ],
- "updated": 1797723915
+ "updated": 1797726315
 }
