@@ -1795,7 +1795,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797739695,
+   "lastUpdated": 1797769483,
    "signUps": [
     {
      "name": "Mace",
@@ -2008,7 +2008,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797739695014,
+    "at": 1797769483709,
     "slots": [
      {
       "name": "Peek",
@@ -2144,7 +2144,7 @@
       "s": 2,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DejaVudu",
@@ -3013,5 +3013,5 @@
    ]
   }
  ],
- "updated": 1797765614
+ "updated": 1797769514
 }
