@@ -720,7 +720,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797722064,
+   "lastUpdated": 1797729175,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -794,26 +794,17 @@
      "entryTime": 1797401326
     },
     {
-     "name": "Varcoo",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1797443900
-    },
-    {
      "name": "Absaloom",
      "className": "Absence",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1797455133
     },
     {
      "name": "Zuriel",
      "className": "Absence",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1797460457
     },
     {
@@ -822,7 +813,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1797475531
     },
     {
@@ -831,7 +822,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1797483021
     },
     {
@@ -840,7 +831,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1797561911
     },
     {
@@ -849,7 +840,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1797566654
     },
     {
@@ -857,14 +848,14 @@
      "className": "Tentative",
      "specName": "Enhancement",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797582970
     },
     {
      "name": "Toasty Tofu",
      "className": "Absence",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797640462
     },
     {
@@ -873,14 +864,21 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797722064
+    },
+    {
+     "name": "Varcoo",
+     "className": "Absence",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1797729175
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797722064482,
+    "at": 1797729175455,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2644,5 +2642,5 @@
    ]
   }
  ],
- "updated": 1797728415
+ "updated": 1797729315
 }
