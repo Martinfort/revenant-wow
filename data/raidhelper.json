@@ -934,7 +934,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797790307,
+   "lastUpdated": 1797792023,
    "signUps": [
     {
      "name": "Peek",
@@ -1338,7 +1338,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797790307536,
+    "at": 1797792023072,
     "slots": [
      {
       "name": "Peek",
@@ -1378,7 +1378,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Uncle Gloom",
@@ -1665,7 +1665,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797790378,
+   "lastUpdated": 1797792012,
    "signUps": [
     {
      "name": "Mace",
@@ -1887,7 +1887,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797790378088,
+    "at": 1797792012109,
     "slots": [
      {
       "name": "Peek",
@@ -1919,7 +1919,7 @@
       "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Katsu",
@@ -2964,5 +2964,5 @@
    ]
   }
  ],
- "updated": 1797790513
+ "updated": 1797792313
 }
