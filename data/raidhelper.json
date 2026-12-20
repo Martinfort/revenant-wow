@@ -2394,7 +2394,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797772996,
+   "lastUpdated": 1797782586,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2638,6 +2638,15 @@
      "status": "primary",
      "position": 27,
      "entryTime": 1797772996
+    },
+    {
+     "name": "Mcmoon",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 28,
+     "entryTime": 1797782586
     }
    ]
   },
@@ -2892,5 +2901,5 @@
    ]
   }
  ],
- "updated": 1797782413
+ "updated": 1797782713
 }
