@@ -10,7 +10,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797781442,
+   "lastUpdated": 1797781796,
    "signUps": [
     {
      "name": "Peek",
@@ -258,7 +258,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797781442694,
+    "at": 1797781796104,
     "slots": [
      {
       "name": "Peek",
@@ -381,14 +381,6 @@
       "cf": "c"
      },
      {
-      "name": "Trazyn Infinitus (Halorain)",
-      "g": 4,
-      "s": 1,
-      "spec": "Fire",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
       "name": "Bem Forever",
       "g": 4,
       "s": 5,
@@ -403,6 +395,14 @@
       "spec": "Retribution",
       "role": "Melee",
       "cf": "c"
+     },
+     {
+      "name": "Trazyn Infinitus (Halorain)",
+      "g": 5,
+      "s": 3,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": "x"
      },
      {
       "name": "Moklocke",
@@ -2892,5 +2892,5 @@
    ]
   }
  ],
- "updated": 1797781513
+ "updated": 1797781813
 }
