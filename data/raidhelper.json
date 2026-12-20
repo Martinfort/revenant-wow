@@ -1077,7 +1077,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797727267,
+   "lastUpdated": 1797728364,
    "signUps": [
     {
      "name": "Peek",
@@ -1472,7 +1472,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797727267802,
+    "at": 1797728364768,
     "slots": [
      {
       "name": "Peek",
@@ -1555,6 +1555,14 @@
       "cf": ""
      },
      {
+      "name": "Hellproof Xx",
+      "g": 3,
+      "s": 1,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
       "name": "Moklocke",
       "g": 3,
       "s": 2,
@@ -1587,12 +1595,12 @@
       "cf": ""
      },
      {
-      "name": "Hellproof Xx",
+      "name": "DORGAIN",
       "g": 4,
-      "s": 1,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "c"
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
      },
      {
       "name": "Katsu",
@@ -1627,12 +1635,12 @@
       "cf": "c"
      },
      {
-      "name": "DORGAIN",
+      "name": "Dammit Jimmy",
       "g": 5,
       "s": 4,
-      "spec": "Affliction",
+      "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Blink Lesnar",
@@ -2636,5 +2644,5 @@
    ]
   }
  ],
- "updated": 1797727515
+ "updated": 1797728415
 }
