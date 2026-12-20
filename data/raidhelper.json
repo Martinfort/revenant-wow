@@ -1071,7 +1071,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797741397,
+   "lastUpdated": 1797743700,
    "signUps": [
     {
      "name": "Peek",
@@ -1466,7 +1466,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797741397638,
+    "at": 1797743700054,
     "slots": [
      {
       "name": "Peek",
@@ -1730,7 +1730,7 @@
       "s": 1,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Aragorn Isildur",
@@ -2796,5 +2796,5 @@
    ]
   }
  ],
- "updated": 1797742215
+ "updated": 1797743714
 }
