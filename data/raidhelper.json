@@ -2516,7 +2516,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797740314,
+   "lastUpdated": 1797740635,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2571,6 +2571,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1797740314
+    },
+    {
+     "name": "Bem Forever",
+     "className": "Healer",
+     "specName": "Discipline",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797740635
     }
    ]
   },
@@ -2724,5 +2733,5 @@
    ]
   }
  ],
- "updated": 1797740415
+ "updated": 1797740715
 }
