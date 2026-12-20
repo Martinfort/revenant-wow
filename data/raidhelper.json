@@ -524,7 +524,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797784278,
+   "lastUpdated": 1797802761,
    "signUps": [
     {
      "name": "wandering spanker",
@@ -628,7 +628,7 @@
    "comp": {
     "bench": 0,
     "groups": 2,
-    "at": 1797784278807,
+    "at": 1797802761832,
     "slots": [
      {
       "name": "neno",
@@ -652,7 +652,7 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Madazz",
@@ -3410,5 +3410,5 @@
    ]
   }
  ],
- "updated": 1797802215
+ "updated": 1797802815
 }
