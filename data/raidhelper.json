@@ -934,7 +934,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797792023,
+   "lastUpdated": 1797793243,
    "signUps": [
     {
      "name": "Peek",
@@ -1338,7 +1338,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797792023072,
+    "at": 1797793243937,
     "slots": [
      {
       "name": "Peek",
@@ -1594,7 +1594,7 @@
       "s": 4,
       "spec": "Shockadin",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Deanzo",
@@ -2964,5 +2964,5 @@
    ]
   }
  ],
- "updated": 1797792313
+ "updated": 1797793513
 }
