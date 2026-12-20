@@ -2491,15 +2491,43 @@
   {
    "id": "1581523124900335617",
    "title": "Dalian - 40man Onyxia",
-   "description": "Bring consumes/flasks, enchanted gear, and try and be pre-bis. I will start inspecting gear.",
+   "description": "Bring consumes/flasks, enchanted gear, and try and be pre-bis. I will start inspecting gear. We will be doing 1SR for this fight and they are HIDDEN. Make sure to get your 1SR done.",
    "startTime": 1798077600,
    "endTime": 1798077600,
    "leaderName": "Daddy \"Little Spoon\" Dalian",
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797739161,
-   "signUps": []
+   "lastUpdated": 1797739491,
+   "signUps": [
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797739295
+    },
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797739438
+    },
+    {
+     "name": "HahaCat",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797739491
+    }
+   ]
   },
   {
    "id": "1582983186483515526",
@@ -2651,5 +2679,5 @@
    ]
   }
  ],
- "updated": 1797739215
+ "updated": 1797739515
 }
