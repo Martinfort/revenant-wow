@@ -951,7 +951,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797798190,
+   "lastUpdated": 1797798601,
    "signUps": [
     {
      "name": "Peek",
@@ -1359,12 +1359,21 @@
      "status": "primary",
      "position": 46,
      "entryTime": 1797798190
+    },
+    {
+     "name": "Beeru",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 47,
+     "entryTime": 1797798601
     }
    ],
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797798190188,
+    "at": 1797798601476,
     "slots": [
      {
       "name": "Peek",
@@ -1691,7 +1700,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797792012,
+   "lastUpdated": 1797798559,
    "signUps": [
     {
      "name": "Mace",
@@ -1908,12 +1917,21 @@
      "status": "primary",
      "position": 24,
      "entryTime": 1797790374
+    },
+    {
+     "name": "Beeru",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 25,
+     "entryTime": 1797798559
     }
    ],
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797792012109,
+    "at": 1797798559311,
     "slots": [
      {
       "name": "Peek",
@@ -3331,5 +3349,5 @@
    ]
   }
  ],
- "updated": 1797798315
+ "updated": 1797798614
 }
