@@ -1071,7 +1071,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797728364,
+   "lastUpdated": 1797741397,
    "signUps": [
     {
      "name": "Peek",
@@ -1466,7 +1466,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797728364768,
+    "at": 1797741397638,
     "slots": [
      {
       "name": "Peek",
@@ -2516,7 +2516,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797740635,
+   "lastUpdated": 1797741449,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2580,6 +2580,51 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1797740635
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797741308
+    },
+    {
+     "name": "Toasty Tofu",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1797741314
+    },
+    {
+     "name": "Trazyn Infinitus (Halorain)",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1797741327
+    },
+    {
+     "name": "Noxygen",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1797741347
+    },
+    {
+     "name": "Anti/Furinex/Mageulook",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1797741449
     }
    ]
   },
@@ -2733,5 +2778,5 @@
    ]
   }
  ],
- "updated": 1797740715
+ "updated": 1797741615
 }
