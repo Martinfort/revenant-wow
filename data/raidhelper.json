@@ -10,7 +10,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797799884,
+   "lastUpdated": 1797800114,
    "signUps": [
     {
      "name": "Peek",
@@ -285,7 +285,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797799884270,
+    "at": 1797800114000,
     "slots": [
      {
       "name": "Peek",
@@ -422,6 +422,14 @@
       "spec": "Fire",
       "role": "Ranged",
       "cf": "c"
+     },
+     {
+      "name": "Drak",
+      "g": 4,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
      },
      {
       "name": "Bem Forever",
@@ -3402,5 +3410,5 @@
    ]
   }
  ],
- "updated": 1797800115
+ "updated": 1797800415
 }
