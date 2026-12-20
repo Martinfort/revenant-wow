@@ -2533,7 +2533,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797753892,
+   "lastUpdated": 1797760015,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2725,21 +2725,12 @@
      "entryTime": 1797747050
     },
     {
-     "name": "Varcoo",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 22,
-     "entryTime": 1797747101
-    },
-    {
      "name": "Dillinger Escapeplan",
      "className": "Healer",
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1797749192
     },
     {
@@ -2748,8 +2739,17 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1797753892
+    },
+    {
+     "name": "Varcoo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 24,
+     "entryTime": 1797760014
     }
    ]
   },
@@ -3004,5 +3004,5 @@
    ]
   }
  ],
- "updated": 1797757815
+ "updated": 1797760215
 }
