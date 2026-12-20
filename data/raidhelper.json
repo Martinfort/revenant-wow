@@ -2419,7 +2419,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797747101,
+   "lastUpdated": 1797749192,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2618,6 +2618,15 @@
      "status": "primary",
      "position": 22,
      "entryTime": 1797747101
+    },
+    {
+     "name": "Dillinger Escapeplan",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 23,
+     "entryTime": 1797749192
     }
    ]
   },
@@ -2872,5 +2881,5 @@
    ]
   }
  ],
- "updated": 1797749114
+ "updated": 1797749414
 }
