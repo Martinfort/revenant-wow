@@ -2887,6 +2887,338 @@
    ]
   },
   {
+   "id": "1583826047277731962",
+   "title": "TEST RAID",
+   "description": "TESTING THINGS AND STUFF",
+   "startTime": 1798207200,
+   "endTime": 1798207200,
+   "leaderName": "Mareeza",
+   "channelName": "mareeza-test-ignore",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797797184,
+   "signUps": [],
+   "comp": {
+    "bench": 0,
+    "groups": 8,
+    "at": 1797797184586,
+    "slots": [
+     {
+      "name": "Assassination",
+      "g": 1,
+      "s": 1,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Survival",
+      "g": 1,
+      "s": 2,
+      "spec": "Survival",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Retribution",
+      "g": 1,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Ranged",
+      "g": 1,
+      "s": 4,
+      "spec": "Ranged",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Tank",
+      "g": 1,
+      "s": 5,
+      "spec": "Tank",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Melee",
+      "g": 2,
+      "s": 1,
+      "spec": "Melee",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Protection",
+      "g": 2,
+      "s": 2,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Fury",
+      "g": 2,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Protection",
+      "g": 2,
+      "s": 4,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Guardian",
+      "g": 2,
+      "s": 5,
+      "spec": "Guardian",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Enhancement",
+      "g": 3,
+      "s": 1,
+      "spec": "Enhancement",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Melee",
+      "g": 3,
+      "s": 2,
+      "spec": "Melee",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Arms",
+      "g": 3,
+      "s": 3,
+      "spec": "Arms",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Fury",
+      "g": 3,
+      "s": 4,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Retribution",
+      "g": 3,
+      "s": 5,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Shockadin",
+      "g": 4,
+      "s": 1,
+      "spec": "Shockadin",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Feral",
+      "g": 4,
+      "s": 2,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Assassination",
+      "g": 4,
+      "s": 3,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Combat",
+      "g": 4,
+      "s": 4,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Subtlety",
+      "g": 4,
+      "s": 5,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Survival",
+      "g": 5,
+      "s": 1,
+      "spec": "Survival",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Enhancement",
+      "g": 5,
+      "s": 2,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Ranged",
+      "g": 5,
+      "s": 3,
+      "spec": "Ranged",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Arcane",
+      "g": 5,
+      "s": 4,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Fire",
+      "g": 5,
+      "s": 5,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Frost",
+      "g": 6,
+      "s": 1,
+      "spec": "Frost",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Affliction",
+      "g": 6,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Demonology",
+      "g": 6,
+      "s": 3,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Beastmastery",
+      "g": 6,
+      "s": 4,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Marksmanship",
+      "g": 6,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Balance",
+      "g": 7,
+      "s": 1,
+      "spec": "Balance",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Shadow",
+      "g": 7,
+      "s": 2,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Smite",
+      "g": 7,
+      "s": 3,
+      "spec": "Smite",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Elemental",
+      "g": 7,
+      "s": 4,
+      "spec": "Elemental",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Discipline",
+      "g": 7,
+      "s": 5,
+      "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Holy",
+      "g": 8,
+      "s": 1,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Holy",
+      "g": 8,
+      "s": 2,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Restoration",
+      "g": 8,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Restoration",
+      "g": 8,
+      "s": 4,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "1573864113795371070",
    "title": "The Iron Bridge - PvP Event 20v20",
    "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
@@ -2990,5 +3322,5 @@
    ]
   }
  ],
- "updated": 1797796813
+ "updated": 1797797415
 }
