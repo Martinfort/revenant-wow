@@ -2533,7 +2533,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797771444,
+   "lastUpdated": 1797772996,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2768,6 +2768,15 @@
      "status": "primary",
      "position": 26,
      "entryTime": 1797771444
+    },
+    {
+     "name": "Sovamere - Pulls Ass",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 27,
+     "entryTime": 1797772996
     }
    ]
   },
@@ -3022,5 +3031,5 @@
    ]
   }
  ],
- "updated": 1797771614
+ "updated": 1797773114
 }
