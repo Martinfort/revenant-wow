@@ -715,7 +715,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797748978,
+   "lastUpdated": 1797751000,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -877,12 +877,21 @@
      "status": "primary",
      "position": 19,
      "entryTime": 1797736006
+    },
+    {
+     "name": "Chillidog Xx",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1797751000
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797748978377,
+    "at": 1797751000546,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2101,7 +2110,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797746320,
+   "lastUpdated": 1797751058,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2295,12 +2304,21 @@
      "status": "primary",
      "position": 22,
      "entryTime": 1797746320
+    },
+    {
+     "name": "Chillidog Xx",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 23,
+     "entryTime": 1797751058
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797746320406,
+    "at": 1797751058749,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2889,5 +2907,5 @@
    ]
   }
  ],
- "updated": 1797750014
+ "updated": 1797751215
 }
