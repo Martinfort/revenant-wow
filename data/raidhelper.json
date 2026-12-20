@@ -9,8 +9,8 @@
    "leaderName": "Peek",
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1797735181,
+   "color": "255,0,0",
+   "lastUpdated": 1797735605,
    "signUps": [
     {
      "name": "Mace",
@@ -2637,5 +2637,5 @@
    ]
   }
  ],
- "updated": 1797735314
+ "updated": 1797735614
 }
