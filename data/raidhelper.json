@@ -976,7 +976,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797743872,
+   "lastUpdated": 1797749699,
    "signUps": [
     {
      "name": "Peek",
@@ -1371,7 +1371,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797743872714,
+    "at": 1797749699944,
     "slots": [
      {
       "name": "Peek",
@@ -1491,6 +1491,14 @@
       "s": 5,
       "spec": "Fury",
       "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Zenith Passage",
+      "g": 4,
+      "s": 1,
+      "spec": "Retribution",
+      "role": "Melee",
       "cf": ""
      },
      {
@@ -2881,5 +2889,5 @@
    ]
   }
  ],
- "updated": 1797749414
+ "updated": 1797749714
 }
