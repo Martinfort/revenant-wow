@@ -960,109 +960,6 @@
    }
   },
   {
-   "id": "1573864113795371070",
-   "title": "The Iron Bridge - PvP Event 20v20",
-   "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
-   "startTime": 1797906600,
-   "endTime": 1797906600,
-   "leaderName": "Daddy \"Little Spoon\" Dalian",
-   "channelName": "wargame-ironbridge-20v2",
-   "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1796468721,
-   "signUps": [
-    {
-     "name": "Daddy \"Little Spoon\" Dalian",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1795308903
-    },
-    {
-     "name": "Jaz",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1795309872
-    },
-    {
-     "name": "Rahs Klaht",
-     "className": "Ranged",
-     "specName": "Elemental",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 3,
-     "entryTime": 1795314924
-    },
-    {
-     "name": "xmadness",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1795318020
-    },
-    {
-     "name": "Dillinger",
-     "className": "Healer",
-     "specName": "Holy",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1795335601
-    },
-    {
-     "name": "Zuriel",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1795362367
-    },
-    {
-     "name": "Daweeki",
-     "className": "Ranged",
-     "specName": "Destruction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1795366025
-    },
-    {
-     "name": "Alessi Britea 🏹",
-     "className": "Tentative",
-     "specName": "Beastmastery",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1795383454
-    },
-    {
-     "name": "Hoggie (SYNAPSΞ)",
-     "className": "Tank",
-     "specName": "Guardian",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1795518833
-    },
-    {
-     "name": "Skyborne Identity",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1796468721
-    }
-   ]
-  },
-  {
    "id": "1582448359648661575",
    "title": "Peek - Monday Onyxia 10pm EST",
    "startTime": 1797908400,
@@ -2821,7 +2718,110 @@
      "entryTime": 1797697365
     }
    ]
+  },
+  {
+   "id": "1573864113795371070",
+   "title": "The Iron Bridge - PvP Event 20v20",
+   "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
+   "startTime": 1800412200,
+   "endTime": 1800412200,
+   "leaderName": "Daddy \"Little Spoon\" Dalian",
+   "channelName": "wargame-ironbridge-20v2",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797746021,
+   "signUps": [
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1795308903
+    },
+    {
+     "name": "Jaz",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1795309872
+    },
+    {
+     "name": "Rahs Klaht",
+     "className": "Ranged",
+     "specName": "Elemental",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1795314924
+    },
+    {
+     "name": "xmadness",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1795318020
+    },
+    {
+     "name": "Dillinger",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1795335601
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1795362367
+    },
+    {
+     "name": "Daweeki",
+     "className": "Ranged",
+     "specName": "Destruction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1795366025
+    },
+    {
+     "name": "Alessi Britea 🏹",
+     "className": "Tentative",
+     "specName": "Beastmastery",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1795383454
+    },
+    {
+     "name": "Hoggie (SYNAPSΞ)",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1795518833
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1796468721
+    }
+   ]
   }
  ],
- "updated": 1797745814
+ "updated": 1797746114
 }
