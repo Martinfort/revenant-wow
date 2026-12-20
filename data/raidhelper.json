@@ -951,7 +951,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797793243,
+   "lastUpdated": 1797798190,
    "signUps": [
     {
      "name": "Peek",
@@ -1350,12 +1350,21 @@
      "status": "primary",
      "position": 45,
      "entryTime": 1797790300
+    },
+    {
+     "name": "ggnoh",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 46,
+     "entryTime": 1797798190
     }
    ],
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797793243937,
+    "at": 1797798190188,
     "slots": [
      {
       "name": "Peek",
@@ -3322,5 +3331,5 @@
    ]
   }
  ],
- "updated": 1797797415
+ "updated": 1797798315
 }
