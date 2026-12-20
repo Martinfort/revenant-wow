@@ -10,7 +10,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797780529,
+   "lastUpdated": 1797781442,
    "signUps": [
     {
      "name": "Peek",
@@ -258,7 +258,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797780529059,
+    "at": 1797781442694,
     "slots": [
      {
       "name": "Peek",
@@ -473,7 +473,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797757770,
+   "lastUpdated": 1797781439,
    "signUps": [
     {
      "name": "wandering spanker",
@@ -577,7 +577,7 @@
    "comp": {
     "bench": 0,
     "groups": 2,
-    "at": 1797757770141,
+    "at": 1797781439142,
     "slots": [
      {
       "name": "neno",
@@ -609,7 +609,7 @@
       "s": 4,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Top Dook",
@@ -2892,5 +2892,5 @@
    ]
   }
  ],
- "updated": 1797780613
+ "updated": 1797781513
 }
