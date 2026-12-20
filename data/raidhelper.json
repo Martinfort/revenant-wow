@@ -934,7 +934,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797787306,
+   "lastUpdated": 1797790307,
    "signUps": [
     {
      "name": "Peek",
@@ -1324,12 +1324,21 @@
      "status": "primary",
      "position": 44,
      "entryTime": 1797727267
+    },
+    {
+     "name": "Bumbummilk",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 45,
+     "entryTime": 1797790300
     }
    ],
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797787306912,
+    "at": 1797790307536,
     "slots": [
      {
       "name": "Peek",
@@ -1656,7 +1665,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797787292,
+   "lastUpdated": 1797790378,
    "signUps": [
     {
      "name": "Mace",
@@ -1864,12 +1873,21 @@
      "status": "primary",
      "position": 23,
      "entryTime": 1797739674
+    },
+    {
+     "name": "Bumbummilk",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 24,
+     "entryTime": 1797790374
     }
    ],
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797787292207,
+    "at": 1797790378088,
     "slots": [
      {
       "name": "Peek",
@@ -2394,7 +2412,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797789074,
+   "lastUpdated": 1797790376,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2656,6 +2674,15 @@
      "status": "primary",
      "position": 29,
      "entryTime": 1797789074
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 30,
+     "entryTime": 1797790376
     }
    ]
   },
@@ -2669,7 +2696,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797786161,
+   "lastUpdated": 1797790399,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2821,6 +2848,15 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1797786161
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1797790399
     }
    ]
   },
@@ -2928,5 +2964,5 @@
    ]
   }
  ],
- "updated": 1797789313
+ "updated": 1797790513
 }
