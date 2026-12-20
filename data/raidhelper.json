@@ -10,7 +10,7 @@
    "channelName": "peek-barrows-sun-5pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797799611,
+   "lastUpdated": 1797799884,
    "signUps": [
     {
      "name": "Peek",
@@ -285,7 +285,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797799611414,
+    "at": 1797799884270,
     "slots": [
      {
       "name": "Peek",
@@ -977,7 +977,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797799730,
+   "lastUpdated": 1797800062,
    "signUps": [
     {
      "name": "Peek",
@@ -1408,7 +1408,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797799730551,
+    "at": 1797800062342,
     "slots": [
      {
       "name": "Peek",
@@ -3402,5 +3402,5 @@
    ]
   }
  ],
- "updated": 1797799815
+ "updated": 1797800115
 }
