@@ -473,7 +473,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797781439,
+   "lastUpdated": 1797784278,
    "signUps": [
     {
      "name": "wandering spanker",
@@ -577,7 +577,7 @@
    "comp": {
     "bench": 0,
     "groups": 2,
-    "at": 1797781439142,
+    "at": 1797784278807,
     "slots": [
      {
       "name": "neno",
@@ -641,7 +641,7 @@
       "s": 3,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Wade Turtle",
@@ -2910,5 +2910,5 @@
    ]
   }
  ],
- "updated": 1797783613
+ "updated": 1797784513
 }
