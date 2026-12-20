@@ -715,7 +715,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797748110,
+   "lastUpdated": 1797748978,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -882,7 +882,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797748110659,
+    "at": 1797748978377,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -909,36 +909,36 @@
       "cf": ""
      },
      {
-      "name": "Tanador",
+      "name": "Ragemachinee/JuJuJunkie",
       "g": 1,
       "s": 4,
-      "spec": "Restoration1",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "SquishDG",
-      "g": 1,
-      "s": 5,
-      "spec": "Fire",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Ragemachinee/JuJuJunkie",
-      "g": 2,
-      "s": 1,
       "spec": "Fury",
       "role": "Melee",
       "cf": ""
      },
      {
       "name": "Zenith Passage",
-      "g": 2,
-      "s": 2,
+      "g": 1,
+      "s": 5,
       "spec": "Retribution",
       "role": "Melee",
       "cf": ""
+     },
+     {
+      "name": "Tanador",
+      "g": 2,
+      "s": 1,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "SquishDG",
+      "g": 2,
+      "s": 2,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": "c"
      },
      {
       "name": "Voy Danlite",
@@ -2872,5 +2872,5 @@
    ]
   }
  ],
- "updated": 1797748214
+ "updated": 1797749114
 }
