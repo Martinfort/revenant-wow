@@ -2660,7 +2660,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797783275,
+   "lastUpdated": 1797786161,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2803,6 +2803,15 @@
      "status": "primary",
      "position": 16,
      "entryTime": 1797783275
+    },
+    {
+     "name": "Bluejay Dread",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1797786161
     }
    ]
   },
@@ -2910,5 +2919,5 @@
    ]
   }
  ],
- "updated": 1797784513
+ "updated": 1797786313
 }
