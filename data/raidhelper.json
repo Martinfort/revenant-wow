@@ -985,7 +985,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797801953,
+   "lastUpdated": 1797804786,
    "signUps": [
     {
      "name": "Peek",
@@ -1395,28 +1395,28 @@
      "entryTime": 1797798190
     },
     {
-     "name": "Beeru",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 47,
-     "entryTime": 1797798601
-    },
-    {
      "name": "Prodigal",
      "className": "Melee",
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 48,
+     "position": 47,
      "entryTime": 1797799525
+    },
+    {
+     "name": "Beeru",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 48,
+     "entryTime": 1797804786
     }
    ],
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797801953131,
+    "at": 1797804786922,
     "slots": [
      {
       "name": "Peek",
@@ -1728,7 +1728,7 @@
       "s": 1,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -2517,7 +2517,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797803232,
+   "lastUpdated": 1797804841,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2790,22 +2790,22 @@
      "entryTime": 1797790376
     },
     {
-     "name": "Beeru",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 31,
-     "entryTime": 1797798627
-    },
-    {
      "name": "Kiumo",
      "className": "Melee",
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1797803232
+    },
+    {
+     "name": "Beeru",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 32,
+     "entryTime": 1797804841
     }
    ]
   },
@@ -3428,5 +3428,5 @@
    ]
   }
  ],
- "updated": 1797804015
+ "updated": 1797804915
 }
