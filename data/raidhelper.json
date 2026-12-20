@@ -603,7 +603,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797709668,
+   "lastUpdated": 1797756860,
    "signUps": [
     {
      "name": "wandering spanker",
@@ -703,7 +703,86 @@
      "position": 11,
      "entryTime": 1797709668
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1797756860132,
+    "slots": [
+     {
+      "name": "neno",
+      "g": 1,
+      "s": 1,
+      "spec": "Guardian",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Wade Turtle",
+      "g": 1,
+      "s": 2,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Moklocke",
+      "g": 1,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Madazz",
+      "g": 1,
+      "s": 4,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Top Dook",
+      "g": 1,
+      "s": 5,
+      "spec": "Balance",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Blink Lesnar",
+      "g": 2,
+      "s": 1,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "neck wizard",
+      "g": 2,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "wandering spanker",
+      "g": 2,
+      "s": 3,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 4,
+      "s": 5,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1582594162220339231",
@@ -2916,5 +2995,5 @@
    ]
   }
  ],
- "updated": 1797753914
+ "updated": 1797756914
 }
