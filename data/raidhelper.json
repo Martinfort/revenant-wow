@@ -10,7 +10,7 @@
    "channelName": "synex-barrows-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797726030,
+   "lastUpdated": 1797732176,
    "signUps": [
     {
      "name": "Mace",
@@ -49,20 +49,12 @@
      "entryTime": 1797711363
     },
     {
-     "name": "Bluejay Dread",
-     "className": "Tentative",
-     "specName": "Affliction",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1797713168
-    },
-    {
      "name": "CBOOGiE509",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1797713840
     },
     {
@@ -71,7 +63,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1797717128
     },
     {
@@ -80,7 +72,7 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1797717803
     },
     {
@@ -89,7 +81,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1797718829
     },
     {
@@ -98,7 +90,7 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1797719663
     },
     {
@@ -107,7 +99,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1797723405
     },
     {
@@ -116,7 +108,7 @@
      "specName": "Elemental",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1797723713
     },
     {
@@ -125,8 +117,15 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1797726030
+    },
+    {
+     "name": "Bluejay Dread",
+     "className": "Absence",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1797732176
     }
    ]
   },
@@ -2629,5 +2628,5 @@
    ]
   }
  ],
- "updated": 1797732014
+ "updated": 1797732314
 }
