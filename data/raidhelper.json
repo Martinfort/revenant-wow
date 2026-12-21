@@ -11,7 +11,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797841541,
+   "lastUpdated": 1797865588,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -182,12 +182,21 @@
      "status": "primary",
      "position": 20,
      "entryTime": 1797751000
+    },
+    {
+     "name": "Bleedspell",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797865588
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797841541570,
+    "at": 1797865588344,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1896,7 +1905,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797862792,
+   "lastUpdated": 1797865536,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1985,6 +1994,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1797862792
+    },
+    {
+     "name": "Bleedspell",
+     "className": "Hunter",
+     "specName": "Marksmanship",
+     "roleName": "Ranged",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1797865536
     }
    ]
   },
@@ -1998,7 +2016,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797860055,
+   "lastUpdated": 1797865630,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2323,6 +2341,24 @@
      "status": "primary",
      "position": 36,
      "entryTime": 1797860055
+    },
+    {
+     "name": "Guffy",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 37,
+     "entryTime": 1797865629
+    },
+    {
+     "name": "Bleedspell",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 38,
+     "entryTime": 1797865629
     }
    ]
   },
@@ -3202,5 +3238,5 @@
    ]
   }
  ],
- "updated": 1797864018
+ "updated": 1797865818
 }
