@@ -2982,7 +2982,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797869046,
+   "lastUpdated": 1797870093,
    "signUps": [
     {
      "name": "Peek",
@@ -3100,6 +3100,15 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1797869046
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1797870093
     }
    ]
   },
@@ -3265,5 +3274,5 @@
    ]
   }
  ],
- "updated": 1797869118
+ "updated": 1797870318
 }
