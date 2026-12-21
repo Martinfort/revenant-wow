@@ -2080,7 +2080,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797831799,
+   "lastUpdated": 1797832906,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2090,6 +2090,15 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1797831690
+    },
+    {
+     "name": "Uncle Wally/Skudush",
+     "className": "Paladin",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797832906
     }
    ]
   },
@@ -3202,5 +3211,5 @@
    ]
   }
  ],
- "updated": 1797832216
+ "updated": 1797833116
 }
