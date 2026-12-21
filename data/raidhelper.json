@@ -2164,7 +2164,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797818762,
+   "lastUpdated": 1797819275,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2408,7 +2408,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797818762311,
+    "at": 1797819275131,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2483,10 +2483,10 @@
       "cf": ""
      },
      {
-      "name": "Mike Kielbasa",
+      "name": "Bluejay Dread",
       "g": 2,
       "s": 5,
-      "spec": "Marksmanship",
+      "spec": "Affliction",
       "role": "Ranged",
       "cf": ""
      },
@@ -2515,6 +2515,14 @@
       "cf": ""
      },
      {
+      "name": "Trazyn Infinitus (Halorain)",
+      "g": 3,
+      "s": 4,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
       "name": "Moopain",
       "g": 4,
       "s": 1,
@@ -2536,6 +2544,14 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Mike Kielbasa",
+      "g": 4,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -3471,5 +3487,5 @@
    ]
   }
  ],
- "updated": 1797819015
+ "updated": 1797819315
 }
