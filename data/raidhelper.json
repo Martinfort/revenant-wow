@@ -11,7 +11,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797886088,
+   "lastUpdated": 1797891974,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -197,7 +197,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797886088679,
+    "at": 1797891974953,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -229,7 +229,7 @@
       "s": 4,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Zenith Passage",
@@ -3648,5 +3648,5 @@
    ]
   }
  ],
- "updated": 1797891016
+ "updated": 1797892216
 }
