@@ -2156,7 +2156,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797824723,
+   "lastUpdated": 1797825586,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2418,7 +2418,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797824723885,
+    "at": 1797825586471,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2490,7 +2490,7 @@
       "s": 4,
       "spec": "Affliction",
       "role": "Tentative",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bluejay Dread",
@@ -3522,5 +3522,5 @@
    ]
   }
  ],
- "updated": 1797825015
+ "updated": 1797825615
 }
