@@ -282,7 +282,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797878958,
+   "lastUpdated": 1797880779,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797878958052,
+    "at": 1797880779589,
     "slots": [
      {
       "name": "Peek",
@@ -844,10 +844,26 @@
       "cf": ""
      },
      {
-      "name": "Blink Lesnar",
+      "name": "Tank Zynatra",
+      "g": 4,
+      "s": 2,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Bumbummilk",
+      "g": 4,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "DORGAIN",
       "g": 4,
       "s": 4,
-      "spec": "Arcane",
+      "spec": "Affliction",
       "role": "Ranged",
       "cf": ""
      },
@@ -868,12 +884,12 @@
       "cf": "c"
      },
      {
-      "name": "Hate Topull",
+      "name": "Dammit Jimmy",
       "g": 5,
       "s": 2,
-      "spec": "Marksmanship",
+      "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": "x"
+      "cf": "c"
      },
      {
       "name": "Madazz",
@@ -884,19 +900,19 @@
       "cf": "c"
      },
      {
-      "name": "Dammit Jimmy",
+      "name": "Blink Lesnar",
       "g": 5,
       "s": 4,
-      "spec": "Beastmastery",
+      "spec": "Arcane",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
-      "name": "DORGAIN",
+      "name": "ggnoh",
       "g": 5,
       "s": 5,
-      "spec": "Affliction",
-      "role": "Ranged",
+      "spec": "Enhancement",
+      "role": "Melee",
       "cf": ""
      },
      {
@@ -933,14 +949,6 @@
      },
      {
       "name": "Semi",
-      "g": 6,
-      "s": 5,
-      "spec": "Balance",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Top Dook",
       "g": 7,
       "s": 1,
       "spec": "Restoration",
@@ -996,12 +1004,12 @@
       "cf": ""
      },
      {
-      "name": "Tanador",
+      "name": "Top Dook",
       "g": 8,
       "s": 3,
       "spec": "Restoration1",
       "role": "Healer",
-      "cf": "x"
+      "cf": "c"
      },
      {
       "name": "Trollanda (Savage)",
@@ -1020,12 +1028,20 @@
       "cf": "c"
      },
      {
-      "name": "Tank Zynatra",
+      "name": "Tanador",
       "g": 9,
-      "s": 1,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": "c"
+      "s": 2,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": "x"
+     },
+     {
+      "name": "Hate Topull",
+      "g": 9,
+      "s": 3,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": "x"
      }
     ]
    }
@@ -3464,5 +3480,5 @@
    ]
   }
  ],
- "updated": 1797879016
+ "updated": 1797880816
 }
