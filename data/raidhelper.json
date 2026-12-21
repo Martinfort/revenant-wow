@@ -1905,7 +1905,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797873199,
+   "lastUpdated": 1797876445,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2040,7 +2040,126 @@
      "position": 15,
      "entryTime": 1797873199
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1797876445710,
+    "slots": [
+     {
+      "name": "Absaloom",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 3,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Wade Turtle",
+      "g": 1,
+      "s": 4,
+      "spec": "Fury",
+      "role": "Warrior",
+      "cf": ""
+     },
+     {
+      "name": "Myrdinn",
+      "g": 1,
+      "s": 5,
+      "spec": "Balance",
+      "role": "Druid",
+      "cf": ""
+     },
+     {
+      "name": "Bumbummilk",
+      "g": 2,
+      "s": 1,
+      "spec": "Retribution",
+      "role": "Paladin",
+      "cf": ""
+     },
+     {
+      "name": "Jersey Jerry",
+      "g": 2,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Paladin",
+      "cf": ""
+     },
+     {
+      "name": "Uncle Wally/Skudush",
+      "g": 2,
+      "s": 3,
+      "spec": "Holy1",
+      "role": "Paladin",
+      "cf": ""
+     },
+     {
+      "name": "Anti/Furinex/Mageulook",
+      "g": 2,
+      "s": 4,
+      "spec": "Subtlety",
+      "role": "Rogue",
+      "cf": ""
+     },
+     {
+      "name": "Hydred",
+      "g": 2,
+      "s": 5,
+      "spec": "Assassination",
+      "role": "Rogue",
+      "cf": ""
+     },
+     {
+      "name": "Bleedspell",
+      "g": 3,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Hunter",
+      "cf": ""
+     },
+     {
+      "name": "Deanzo",
+      "g": 3,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Warlock",
+      "cf": ""
+     },
+     {
+      "name": "Kal",
+      "g": 3,
+      "s": 3,
+      "spec": "Affliction",
+      "role": "Warlock",
+      "cf": ""
+     },
+     {
+      "name": "Top Dook",
+      "g": 3,
+      "s": 4,
+      "spec": "Restoration1",
+      "role": "Shaman",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1581523124900335617",
@@ -3310,5 +3429,5 @@
    ]
   }
  ],
- "updated": 1797875416
+ "updated": 1797876616
 }
