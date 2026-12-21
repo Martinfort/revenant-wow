@@ -2080,7 +2080,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797838691,
+   "lastUpdated": 1797838875,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2133,6 +2133,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1797838691
+    },
+    {
+     "name": "Top Dook",
+     "className": "Shaman",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797838866
     }
    ]
   },
@@ -3245,5 +3254,5 @@
    ]
   }
  ],
- "updated": 1797838816
+ "updated": 1797839116
 }
