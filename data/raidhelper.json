@@ -1643,7 +1643,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797832162,
+   "lastUpdated": 1797834190,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1905,7 +1905,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797832162393,
+    "at": 1797834190619,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2009,7 +2009,7 @@
       "s": 3,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Trazyn Infinitus (Halorain)",
@@ -3227,5 +3227,5 @@
    ]
   }
  ],
- "updated": 1797833716
+ "updated": 1797834316
 }
