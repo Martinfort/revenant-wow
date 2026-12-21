@@ -1056,7 +1056,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797830349,
+   "lastUpdated": 1797883710,
    "signUps": [
     {
      "name": "Mace",
@@ -1287,7 +1287,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797830349027,
+    "at": 1797883710352,
     "slots": [
      {
       "name": "Peek",
@@ -1464,6 +1464,22 @@
       "spec": "Restoration1",
       "role": "Healer",
       "cf": ""
+     },
+     {
+      "name": "Bumbummilk",
+      "g": 5,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Beeru",
+      "g": 5,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
      }
     ]
    }
@@ -1477,7 +1493,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797871893,
+   "lastUpdated": 1797883717,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1746,7 +1762,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797871893515,
+    "at": 1797883717350,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1898,7 +1914,7 @@
       "s": 4,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mike Kielbasa",
@@ -3489,5 +3505,5 @@
    ]
   }
  ],
- "updated": 1797882916
+ "updated": 1797883816
 }
