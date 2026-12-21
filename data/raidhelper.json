@@ -1452,7 +1452,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797862776,
+   "lastUpdated": 1797863921,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1721,7 +1721,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797862776355,
+    "at": 1797863921146,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1809,7 +1809,7 @@
       "s": 1,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Guffy",
@@ -3202,5 +3202,5 @@
    ]
   }
  ],
- "updated": 1797862818
+ "updated": 1797864018
 }
