@@ -3195,7 +3195,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797884932,
+   "lastUpdated": 1797889451,
    "signUps": [
     {
      "name": "Peek",
@@ -3340,12 +3340,20 @@
      "status": "primary",
      "position": 16,
      "entryTime": 1797882794
+    },
+    {
+     "name": "Bleedspell",
+     "className": "Tentative",
+     "specName": "Marksmanship",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1797889451
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797884932716,
+    "at": 1797889451801,
     "slots": [
      {
       "name": "Peek",
@@ -3640,5 +3648,5 @@
    ]
   }
  ],
- "updated": 1797887116
+ "updated": 1797889516
 }
