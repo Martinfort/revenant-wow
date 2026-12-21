@@ -1452,7 +1452,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797861229,
+   "lastUpdated": 1797862776,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1553,28 +1553,19 @@
      "entryTime": 1797659208
     },
     {
-     "name": "Absaloom",
-     "className": "Tank",
-     "specName": "Protection1",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1797659243
-    },
-    {
      "name": "Zenith Passage",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1797659533
     },
     {
      "name": "Zenix",
      "className": "Absence",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1797659604
     },
     {
@@ -1583,7 +1574,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1797661629
     },
     {
@@ -1592,7 +1583,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797665982
     },
     {
@@ -1601,7 +1592,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797696944
     },
     {
@@ -1610,7 +1601,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797702259
     },
     {
@@ -1619,7 +1610,7 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1797703764
     },
     {
@@ -1628,7 +1619,7 @@
      "specName": "Assassination",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1797705327
     },
     {
@@ -1637,14 +1628,14 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1797739898
     },
     {
      "name": "Daweeki",
      "className": "Absence",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1797746320
     },
     {
@@ -1653,7 +1644,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1797751058
     },
     {
@@ -1662,7 +1653,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1797796770
     },
     {
@@ -1671,7 +1662,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1797803025
     },
     {
@@ -1680,7 +1671,7 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1797816952
     },
     {
@@ -1689,7 +1680,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1797818762
     },
     {
@@ -1698,7 +1689,7 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1797820103
     },
     {
@@ -1707,7 +1698,7 @@
      "specName": "Discipline",
      "roleName": "Healers",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1797824114
     },
     {
@@ -1716,14 +1707,21 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1797841811
+    },
+    {
+     "name": "Absaloom",
+     "className": "Absence",
+     "status": "primary",
+     "position": 30,
+     "entryTime": 1797862776
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797861229100,
+    "at": 1797862776355,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1898,7 +1896,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797839243,
+   "lastUpdated": 1797862792,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1978,6 +1976,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1797839243
+    },
+    {
+     "name": "Absaloom",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1797862792
     }
    ]
   },
@@ -3195,5 +3202,5 @@
    ]
   }
  ],
- "updated": 1797861618
+ "updated": 1797862818
 }
