@@ -3436,7 +3436,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797830695,
+   "lastUpdated": 1797830705,
    "signUps": [
     {
      "name": "Peek",
@@ -3482,6 +3482,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1797830695
+    },
+    {
+     "name": "Madazz",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797830705
     }
    ]
   },
@@ -3647,5 +3656,5 @@
    ]
   }
  ],
- "updated": 1797830716
+ "updated": 1797831016
 }
