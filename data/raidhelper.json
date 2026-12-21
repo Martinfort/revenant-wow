@@ -3179,7 +3179,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797878942,
+   "lastUpdated": 1797882794,
    "signUps": [
     {
      "name": "Peek",
@@ -3315,6 +3315,15 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1797878942
+    },
+    {
+     "name": "ShamaMaamu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1797882794
     }
    ]
   },
@@ -3480,5 +3489,5 @@
    ]
   }
  ],
- "updated": 1797881716
+ "updated": 1797882916
 }
