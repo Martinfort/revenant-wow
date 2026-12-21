@@ -2073,14 +2073,25 @@
   {
    "id": "1584443139693871268",
    "title": "Dalian Hyjal 930",
+   "description": "Bring consumes please! Ensure your gear is enchanted! 2SR!!! Study the fights! Let's give it the best we can.",
    "startTime": 1797993000,
    "endTime": 1797993000,
    "leaderName": "Gladstone -  'Buttons'",
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797831108,
-   "signUps": []
+   "lastUpdated": 1797831799,
+   "signUps": [
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797831690
+    }
+   ]
   },
   {
    "id": "1581523124900335617",
@@ -2935,7 +2946,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797831233,
+   "lastUpdated": 1797831895,
    "signUps": [
     {
      "name": "Peek",
@@ -2999,6 +3010,24 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1797831233
+    },
+    {
+     "name": "Toasty Tofu",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797831683
+    },
+    {
+     "name": "Zlappinz Xeekz",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1797831895
     }
    ]
   },
@@ -3164,5 +3193,5 @@
    ]
   }
  ],
- "updated": 1797831616
+ "updated": 1797831916
 }
