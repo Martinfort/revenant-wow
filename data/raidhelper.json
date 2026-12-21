@@ -3427,7 +3427,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797826843,
+   "lastUpdated": 1797827842,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3464,6 +3464,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1797826843
+    },
+    {
+     "name": "Blink Lesnar",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797827842
     }
    ]
   },
@@ -3571,5 +3580,5 @@
    ]
   }
  ],
- "updated": 1797827116
+ "updated": 1797828017
 }
