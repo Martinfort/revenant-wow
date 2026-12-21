@@ -282,7 +282,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797841917,
+   "lastUpdated": 1797867457,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797841917840,
+    "at": 1797867457397,
     "slots": [
      {
       "name": "Peek",
@@ -873,7 +873,7 @@
       "s": 2,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Madazz",
@@ -3247,5 +3247,5 @@
    ]
   }
  ],
- "updated": 1797867018
+ "updated": 1797867618
 }
