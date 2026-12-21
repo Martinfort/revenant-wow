@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797892984,
+   "lastUpdated": 1797894197,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797892984542,
+    "at": 1797894197788,
     "slots": [
      {
       "name": "Peek",
@@ -820,6 +820,14 @@
       "cf": "c"
      },
      {
+      "name": "Beeru",
+      "g": 3,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
       "name": "Larry",
       "g": 3,
       "s": 5,
@@ -833,7 +841,7 @@
       "s": 1,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tank Zynatra",
@@ -3656,5 +3664,5 @@
    ]
   }
  ],
- "updated": 1797893116
+ "updated": 1797894316
 }
