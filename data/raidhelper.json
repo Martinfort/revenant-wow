@@ -282,7 +282,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797883919,
+   "lastUpdated": 1797885083,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797883919495,
+    "at": 1797885083006,
     "slots": [
      {
       "name": "Peek",
@@ -817,7 +817,7 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Larry",
@@ -849,7 +849,7 @@
       "s": 3,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DORGAIN",
@@ -3640,5 +3640,5 @@
    ]
   }
  ],
- "updated": 1797885016
+ "updated": 1797885316
 }
