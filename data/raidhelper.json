@@ -523,7 +523,7 @@
    "leaderName": "Tank Zynatra",
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
+   "color": "255,0,0",
    "lastUpdated": 1797815681,
    "signUps": [
     {
@@ -3462,5 +3462,5 @@
    ]
   }
  ],
- "updated": 1797817515
+ "updated": 1797818415
 }
