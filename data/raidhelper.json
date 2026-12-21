@@ -1056,7 +1056,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797883710,
+   "lastUpdated": 1797890556,
    "signUps": [
     {
      "name": "Mace",
@@ -1287,7 +1287,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797883710352,
+    "at": 1797890556405,
     "slots": [
      {
       "name": "Peek",
@@ -1471,7 +1471,7 @@
       "s": 3,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Beeru",
@@ -1937,7 +1937,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797890040,
+   "lastUpdated": 1797890494,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2085,7 +2085,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797890040001,
+    "at": 1797890494946,
     "slots": [
      {
       "name": "Absaloom",
@@ -2197,7 +2197,7 @@
       "s": 4,
       "spec": "Restoration1",
       "role": "Shaman",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3648,5 +3648,5 @@
    ]
   }
  ],
- "updated": 1797890116
+ "updated": 1797890716
 }
