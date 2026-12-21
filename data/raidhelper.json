@@ -1643,7 +1643,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797853353,
+   "lastUpdated": 1797861229,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1914,7 +1914,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797853353097,
+    "at": 1797861229100,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2050,7 +2050,7 @@
       "s": 2,
       "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Varcoo",
@@ -3386,5 +3386,5 @@
    ]
   }
  ],
- "updated": 1797861019
+ "updated": 1797861319
 }
