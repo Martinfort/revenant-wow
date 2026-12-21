@@ -3016,7 +3016,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797831924,
+   "lastUpdated": 1797840277,
    "signUps": [
     {
      "name": "Peek",
@@ -3107,6 +3107,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1797831924
+    },
+    {
+     "name": "Tank Zynatra",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1797840277
     }
    ]
   },
@@ -3272,5 +3281,5 @@
    ]
   }
  ],
- "updated": 1797839416
+ "updated": 1797840316
 }
