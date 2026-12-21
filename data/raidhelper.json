@@ -1643,7 +1643,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797841811,
+   "lastUpdated": 1797851084,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1914,7 +1914,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797841811313,
+    "at": 1797851084376,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1946,7 +1946,7 @@
       "s": 4,
       "spec": "Assassination",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "SPEED",
@@ -2074,7 +2074,7 @@
       "s": 5,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3290,5 +3290,5 @@
    ]
   }
  ],
- "updated": 1797842116
+ "updated": 1797851118
 }
