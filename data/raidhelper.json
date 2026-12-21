@@ -1905,7 +1905,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797866859,
+   "lastUpdated": 1797871147,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2012,6 +2012,15 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1797866859
+    },
+    {
+     "name": "Deanzo",
+     "className": "Warlock",
+     "specName": "Affliction",
+     "roleName": "Ranged",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1797871147
     }
    ]
   },
@@ -3274,5 +3283,5 @@
    ]
   }
  ],
- "updated": 1797870618
+ "updated": 1797871218
 }
