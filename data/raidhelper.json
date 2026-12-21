@@ -2536,7 +2536,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797875247,
+   "lastUpdated": 1797877284,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2715,12 +2715,20 @@
      "status": "primary",
      "position": 20,
      "entryTime": 1797875247
+    },
+    {
+     "name": "Mike Kielbasa",
+     "className": "Bench",
+     "specName": "Marksmanship",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797877284
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797875247332,
+    "at": 1797877284615,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3438,5 +3446,5 @@
    ]
   }
  ],
- "updated": 1797877216
+ "updated": 1797877516
 }
