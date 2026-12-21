@@ -282,7 +282,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797880779,
+   "lastUpdated": 1797880879,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797880779589,
+    "at": 1797880879673,
     "slots": [
      {
       "name": "Peek",
@@ -756,10 +756,10 @@
       "cf": "c"
      },
      {
-      "name": "Uncle Gloom",
+      "name": "Peptide Respecter",
       "g": 2,
       "s": 1,
-      "spec": "Protection1",
+      "spec": "Protection",
       "role": "Tank",
       "cf": ""
      },
@@ -826,14 +826,6 @@
       "spec": "Enhancement",
       "role": "Melee",
       "cf": "c"
-     },
-     {
-      "name": "Peptide Respecter",
-      "g": 3,
-      "s": 5,
-      "spec": "Fury",
-      "role": "Tank",
-      "cf": ""
      },
      {
       "name": "Zenith Passage",
@@ -913,7 +905,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Junginator",
@@ -1026,6 +1018,14 @@
       "spec": "Affliction",
       "role": "Ranged",
       "cf": "c"
+     },
+     {
+      "name": "Uncle Gloom",
+      "g": 9,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": "x"
      },
      {
       "name": "Tanador",
@@ -3480,5 +3480,5 @@
    ]
   }
  ],
- "updated": 1797880816
+ "updated": 1797881116
 }
