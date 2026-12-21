@@ -2164,7 +2164,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797820103,
+   "lastUpdated": 1797822493,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2417,7 +2417,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797820103957,
+    "at": 1797822493061,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2532,10 +2532,10 @@
       "cf": ""
      },
      {
-      "name": "Larry",
+      "name": "Skyborne Identity",
       "g": 4,
       "s": 1,
-      "spec": "Enhancement",
+      "spec": "Fury",
       "role": "Melee",
       "cf": ""
      },
@@ -3513,5 +3513,5 @@
    ]
   }
  ],
- "updated": 1797821715
+ "updated": 1797822615
 }
