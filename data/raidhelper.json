@@ -977,7 +977,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797824057,
+   "lastUpdated": 1797830341,
    "signUps": [
     {
      "name": "Peek",
@@ -1408,7 +1408,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797824057443,
+    "at": 1797830341198,
     "slots": [
      {
       "name": "Peek",
@@ -1735,7 +1735,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797798559,
+   "lastUpdated": 1797830349,
    "signUps": [
     {
      "name": "Mace",
@@ -1966,7 +1966,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797798559311,
+    "at": 1797830349027,
     "slots": [
      {
       "name": "Peek",
@@ -2014,7 +2014,7 @@
       "s": 1,
       "spec": "Guardian",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zuriel",
@@ -3589,5 +3589,5 @@
    ]
   }
  ],
- "updated": 1797829815
+ "updated": 1797830415
 }
