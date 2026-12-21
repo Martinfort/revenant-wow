@@ -1509,7 +1509,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797890901,
+   "lastUpdated": 1797895235,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1773,12 +1773,21 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1797862776
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1797895235
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797890901132,
+    "at": 1797895235343,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1953,7 +1962,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797890494,
+   "lastUpdated": 1797895269,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2101,7 +2110,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797890494946,
+    "at": 1797895269768,
     "slots": [
      {
       "name": "Absaloom",
@@ -3511,7 +3520,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797827842,
+   "lastUpdated": 1797895350,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3557,6 +3566,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1797827842
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797895350
     }
    ]
   },
@@ -3664,5 +3682,5 @@
    ]
   }
  ],
- "updated": 1797894316
+ "updated": 1797895516
 }
