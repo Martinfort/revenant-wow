@@ -1905,7 +1905,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797872141,
+   "lastUpdated": 1797873199,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2030,6 +2030,15 @@
      "status": "primary",
      "position": 14,
      "entryTime": 1797871853
+    },
+    {
+     "name": "Bumbummilk",
+     "className": "Paladin",
+     "specName": "Retribution",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1797873199
     }
    ]
   },
@@ -3292,5 +3301,5 @@
    ]
   }
  ],
- "updated": 1797872431
+ "updated": 1797873316
 }
