@@ -524,7 +524,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "255,0,0",
-   "lastUpdated": 1797815681,
+   "lastUpdated": 1797818413,
    "signUps": [
     {
      "name": "wandering spanker",
@@ -628,7 +628,7 @@
    "comp": {
     "bench": 0,
     "groups": 2,
-    "at": 1797815681140,
+    "at": 1797818413025,
     "slots": [
      {
       "name": "neno",
@@ -3462,5 +3462,5 @@
    ]
   }
  ],
- "updated": 1797818415
+ "updated": 1797818715
 }
