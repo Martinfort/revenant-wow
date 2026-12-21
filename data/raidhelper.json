@@ -2080,7 +2080,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797838875,
+   "lastUpdated": 1797839243,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2142,6 +2142,24 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1797838866
+    },
+    {
+     "name": "Jersey Jerry",
+     "className": "Paladin",
+     "specName": "Retribution",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797839158
+    },
+    {
+     "name": "Hydred",
+     "className": "Rogue",
+     "specName": "Assassination",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1797839243
     }
    ]
   },
@@ -3254,5 +3272,5 @@
    ]
   }
  ],
- "updated": 1797839116
+ "updated": 1797839416
 }
