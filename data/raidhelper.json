@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797886566,
+   "lastUpdated": 1797886818,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797886566813,
+    "at": 1797886818479,
     "slots": [
      {
       "name": "Peek",
@@ -761,7 +761,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zuriel",
@@ -3640,5 +3640,5 @@
    ]
   }
  ],
- "updated": 1797886816
+ "updated": 1797887116
 }
