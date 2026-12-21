@@ -2982,7 +2982,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797840277,
+   "lastUpdated": 1797867805,
    "signUps": [
     {
      "name": "Peek",
@@ -3082,6 +3082,15 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1797840277
+    },
+    {
+     "name": "Trollanda (Savage)",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1797867805
     }
    ]
   },
@@ -3247,5 +3256,5 @@
    ]
   }
  ],
- "updated": 1797867618
+ "updated": 1797867918
 }
