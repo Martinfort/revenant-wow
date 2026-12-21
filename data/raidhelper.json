@@ -3428,6 +3428,64 @@
    }
   },
   {
+   "id": "1584440943774535733",
+   "title": "Peek Hyjal Sunday 10pm EST",
+   "startTime": 1798426800,
+   "endTime": 1798426800,
+   "leaderName": "Peek",
+   "channelName": "peek-hyjal-sun-10pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797830695,
+   "signUps": [
+    {
+     "name": "Peek",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797830595
+    },
+    {
+     "name": "DORGAIN",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797830638
+    },
+    {
+     "name": "Gladstone -  'Buttons'",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797830652
+    },
+    {
+     "name": "Duffman",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797830668
+    },
+    {
+     "name": "Birubiru",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797830695
+    }
+   ]
+  },
+  {
    "id": "1584425232943423499",
    "title": "Zynatra's Static",
    "startTime": 1798596000,
@@ -3589,5 +3647,5 @@
    ]
   }
  ],
- "updated": 1797830415
+ "updated": 1797830716
 }
