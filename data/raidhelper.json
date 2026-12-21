@@ -2164,7 +2164,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797819470,
+   "lastUpdated": 1797820103,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2403,12 +2403,21 @@
      "status": "primary",
      "position": 27,
      "entryTime": 1797818762
+    },
+    {
+     "name": "Husker Broh",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 28,
+     "entryTime": 1797820103
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797819470154,
+    "at": 1797820103957,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3495,5 +3504,5 @@
    ]
   }
  ],
- "updated": 1797819615
+ "updated": 1797820215
 }
