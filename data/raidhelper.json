@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797885083,
+   "lastUpdated": 1797886447,
    "signUps": [
     {
      "name": "Peek",
@@ -657,21 +657,12 @@
      "entryTime": 1797705437
     },
     {
-     "name": "Zenith Passage",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 43,
-     "entryTime": 1797723508
-    },
-    {
      "name": "Dammit Jimmy",
      "className": "Ranged",
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 44,
+     "position": 43,
      "entryTime": 1797727267
     },
     {
@@ -680,7 +671,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 45,
+     "position": 44,
      "entryTime": 1797798190
     },
     {
@@ -689,7 +680,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 46,
+     "position": 45,
      "entryTime": 1797799525
     },
     {
@@ -698,7 +689,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 47,
+     "position": 46,
      "entryTime": 1797804786
     },
     {
@@ -707,14 +698,22 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 48,
+     "position": 47,
      "entryTime": 1797824057
+    },
+    {
+     "name": "Zenith Passage",
+     "className": "Tentative",
+     "specName": "Retribution",
+     "status": "primary",
+     "position": 48,
+     "entryTime": 1797886447
     }
    ],
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797885083006,
+    "at": 1797886447705,
     "slots": [
      {
       "name": "Peek",
@@ -3641,5 +3640,5 @@
    ]
   }
  ],
- "updated": 1797886216
+ "updated": 1797886516
 }
