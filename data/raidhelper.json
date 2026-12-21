@@ -282,7 +282,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797867457,
+   "lastUpdated": 1797870577,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797867457397,
+    "at": 1797870577793,
     "slots": [
      {
       "name": "Peek",
@@ -945,7 +945,7 @@
       "s": 1,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Uncle Wally/Skudush",
@@ -3274,5 +3274,5 @@
    ]
   }
  ],
- "updated": 1797870318
+ "updated": 1797870618
 }
