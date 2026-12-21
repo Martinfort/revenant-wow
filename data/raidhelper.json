@@ -1905,7 +1905,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797871943,
+   "lastUpdated": 1797872141,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2024,7 +2024,7 @@
     },
     {
      "name": "Myrdinn",
-     "className": "Bench",
+     "className": "Druid",
      "specName": "Balance",
      "roleName": "Ranged",
      "status": "primary",
@@ -3292,5 +3292,5 @@
    ]
   }
  ],
- "updated": 1797872118
+ "updated": 1797872431
 }
