@@ -2982,7 +2982,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797867805,
+   "lastUpdated": 1797869046,
    "signUps": [
     {
      "name": "Peek",
@@ -3091,6 +3091,15 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1797867805
+    },
+    {
+     "name": "Katsu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1797869046
     }
    ]
   },
@@ -3256,5 +3265,5 @@
    ]
   }
  ],
- "updated": 1797867918
+ "updated": 1797869118
 }
