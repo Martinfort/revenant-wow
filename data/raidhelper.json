@@ -2164,7 +2164,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797816646,
+   "lastUpdated": 1797816952,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2385,12 +2385,21 @@
      "status": "primary",
      "position": 25,
      "entryTime": 1797803025
+    },
+    {
+     "name": "Trazyn Infinitus (Halorain)",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1797816952
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797816646614,
+    "at": 1797816952144,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2525,7 +2534,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797804841,
+   "lastUpdated": 1797817087,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2814,6 +2823,15 @@
      "status": "primary",
      "position": 32,
      "entryTime": 1797804841
+    },
+    {
+     "name": "Mighty Boosh",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 33,
+     "entryTime": 1797817087
     }
    ]
   },
@@ -3436,5 +3454,5 @@
    ]
   }
  ],
- "updated": 1797816915
+ "updated": 1797817215
 }
