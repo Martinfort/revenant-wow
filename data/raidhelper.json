@@ -2080,7 +2080,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797833623,
+   "lastUpdated": 1797838691,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2115,6 +2115,24 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1797833623
+    },
+    {
+     "name": "Tank Zynatra",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797838598
+    },
+    {
+     "name": "Wade Turtle",
+     "className": "Warrior",
+     "specName": "Fury",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797838691
     }
    ]
   },
@@ -3227,5 +3245,5 @@
    ]
   }
  ],
- "updated": 1797834316
+ "updated": 1797838816
 }
