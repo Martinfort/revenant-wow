@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797886818,
+   "lastUpdated": 1797892984,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797886818479,
+    "at": 1797892984542,
     "slots": [
      {
       "name": "Peek",
@@ -822,18 +822,18 @@
      {
       "name": "Larry",
       "g": 3,
-      "s": 4,
+      "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
       "cf": "c"
      },
      {
-      "name": "Zenith Passage",
+      "name": "Prodigal",
       "g": 4,
       "s": 1,
-      "spec": "Retribution",
+      "spec": "Combat",
       "role": "Melee",
-      "cf": "x"
+      "cf": ""
      },
      {
       "name": "Tank Zynatra",
@@ -908,14 +908,6 @@
       "cf": "c"
      },
      {
-      "name": "Junginator",
-      "g": 6,
-      "s": 1,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
       "name": "Tharo",
       "g": 6,
       "s": 2,
@@ -937,6 +929,14 @@
       "s": 4,
       "spec": "Demonology",
       "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Junginator",
+      "g": 6,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
       "cf": "c"
      },
      {
@@ -1041,6 +1041,14 @@
       "s": 3,
       "spec": "Marksmanship",
       "role": "Ranged",
+      "cf": "x"
+     },
+     {
+      "name": "Zenith Passage",
+      "g": 9,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
       "cf": "x"
      }
     ]
@@ -3648,5 +3656,5 @@
    ]
   }
  ],
- "updated": 1797892216
+ "updated": 1797893116
 }
