@@ -464,7 +464,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797840825,
+   "lastUpdated": 1797841917,
    "signUps": [
     {
      "name": "Peek",
@@ -895,7 +895,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797840825387,
+    "at": 1797841917840,
     "slots": [
      {
       "name": "Peek",
@@ -1183,7 +1183,7 @@
       "s": 3,
       "spec": "Restoration1",
       "role": "Healer",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Trollanda (Savage)",
@@ -1643,7 +1643,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797834190,
+   "lastUpdated": 1797841811,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1900,12 +1900,21 @@
      "status": "primary",
      "position": 29,
      "entryTime": 1797824114
+    },
+    {
+     "name": "Tanador",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 30,
+     "entryTime": 1797841811
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797834190619,
+    "at": 1797841811313,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3281,5 +3290,5 @@
    ]
   }
  ],
- "updated": 1797841816
+ "updated": 1797842116
 }
