@@ -11,7 +11,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797877590,
+   "lastUpdated": 1797886088,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -135,18 +135,10 @@
      "entryTime": 1797566654
     },
     {
-     "name": "moby extra",
-     "className": "Tentative",
-     "specName": "Enhancement",
-     "status": "primary",
-     "position": 15,
-     "entryTime": 1797582970
-    },
-    {
      "name": "Toasty Tofu",
      "className": "Absence",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797640462
     },
     {
@@ -155,14 +147,14 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797722064
     },
     {
      "name": "Varcoo",
      "className": "Absence",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797729175
     },
     {
@@ -171,7 +163,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1797736006
     },
     {
@@ -180,7 +172,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1797751000
     },
     {
@@ -189,14 +181,23 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1797865588
+    },
+    {
+     "name": "moby extra",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797886088
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797877590845,
+    "at": 1797886088679,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3640,5 +3641,5 @@
    ]
   }
  ],
- "updated": 1797885316
+ "updated": 1797886216
 }
