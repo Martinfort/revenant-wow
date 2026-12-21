@@ -11,7 +11,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797865588,
+   "lastUpdated": 1797877590,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -196,7 +196,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797865588344,
+    "at": 1797877590845,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -236,7 +236,7 @@
       "s": 5,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tanador",
@@ -3446,5 +3446,5 @@
    ]
   }
  ],
- "updated": 1797877516
+ "updated": 1797877816
 }
