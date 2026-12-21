@@ -977,7 +977,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797821388,
+   "lastUpdated": 1797824057,
    "signUps": [
     {
      "name": "Peek",
@@ -1369,21 +1369,12 @@
      "entryTime": 1797727267
     },
     {
-     "name": "Bumbummilk",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 45,
-     "entryTime": 1797790300
-    },
-    {
      "name": "ggnoh",
      "className": "Melee",
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 46,
+     "position": 45,
      "entryTime": 1797798190
     },
     {
@@ -1392,7 +1383,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 47,
+     "position": 46,
      "entryTime": 1797799525
     },
     {
@@ -1401,14 +1392,23 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 48,
+     "position": 47,
      "entryTime": 1797804786
+    },
+    {
+     "name": "Bumbummilk",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 48,
+     "entryTime": 1797824057
     }
    ],
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797821388741,
+    "at": 1797824057443,
     "slots": [
      {
       "name": "Peek",
@@ -3513,5 +3513,5 @@
    ]
   }
  ],
- "updated": 1797823815
+ "updated": 1797824115
 }
