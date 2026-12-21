@@ -2080,7 +2080,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797832906,
+   "lastUpdated": 1797833623,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2099,6 +2099,22 @@
      "status": "primary",
      "position": 2,
      "entryTime": 1797832906
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Absence",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797833418
+    },
+    {
+     "name": "Anti/Furinex/Mageulook",
+     "className": "Rogue",
+     "specName": "Subtlety",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797833623
     }
    ]
   },
@@ -3211,5 +3227,5 @@
    ]
   }
  ],
- "updated": 1797833116
+ "updated": 1797833716
 }
