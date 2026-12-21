@@ -2156,7 +2156,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797825586,
+   "lastUpdated": 1797828379,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2418,7 +2418,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797825586471,
+    "at": 1797828379810,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2562,7 +2562,7 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zenith Passage",
@@ -3580,5 +3580,5 @@
    ]
   }
  ],
- "updated": 1797828017
+ "updated": 1797828616
 }
