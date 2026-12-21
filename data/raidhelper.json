@@ -1921,7 +1921,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797878168,
+   "lastUpdated": 1797881600,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2069,7 +2069,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797878168223,
+    "at": 1797881600941,
     "slots": [
      {
       "name": "Absaloom",
@@ -2149,7 +2149,7 @@
       "s": 5,
       "spec": "Assassination",
       "role": "Rogue",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bleedspell",
@@ -3480,5 +3480,5 @@
    ]
   }
  ],
- "updated": 1797881116
+ "updated": 1797881716
 }
