@@ -715,7 +715,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797826361,
+   "lastUpdated": 1797828969,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -891,7 +891,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797826361769,
+    "at": 1797828969060,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -939,7 +939,7 @@
       "s": 1,
       "spec": "Restoration1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "SquishDG",
@@ -3580,5 +3580,5 @@
    ]
   }
  ],
- "updated": 1797828616
+ "updated": 1797829230
 }
