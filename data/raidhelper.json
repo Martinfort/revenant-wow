@@ -481,7 +481,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797966797,
+   "lastUpdated": 1797968039,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -728,7 +728,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797966797300,
+    "at": 1797968039851,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1572,12 +1572,22 @@
    "channelName": "mareeza-test-ignore",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797797184,
-   "signUps": [],
+   "lastUpdated": 1797968046,
+   "signUps": [
+    {
+     "name": "Mareeza",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797968046
+    }
+   ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797797184586,
+    "at": 1797968046262,
     "slots": [
      {
       "name": "Assassination",
@@ -2518,5 +2528,5 @@
    ]
   }
  ],
- "updated": 1797966913
+ "updated": 1797968113
 }
