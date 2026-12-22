@@ -2611,7 +2611,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797877284,
+   "lastUpdated": 1797899549,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2803,7 +2803,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797877284615,
+    "at": 1797899549860,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2878,10 +2878,10 @@
       "cf": ""
      },
      {
-      "name": "Bluejay Dread",
+      "name": "Voy Danlite",
       "g": 2,
       "s": 5,
-      "spec": "Affliction",
+      "spec": "Shadow",
       "role": "Ranged",
       "cf": ""
      }
@@ -3700,5 +3700,5 @@
    ]
   }
  ],
- "updated": 1797899116
+ "updated": 1797899717
 }
