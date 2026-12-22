@@ -2276,7 +2276,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797966493,
+   "lastUpdated": 1797979475,
    "signUps": [
     {
      "name": "Peek",
@@ -2506,7 +2506,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797966493023,
+    "at": 1797979475768,
     "slots": [
      {
       "name": "Peek",
@@ -2613,10 +2613,10 @@
       "cf": ""
      },
      {
-      "name": "DORGAIN",
+      "name": "Moshcraft (Shooty)",
       "g": 3,
       "s": 4,
-      "spec": "Affliction",
+      "spec": "Marksmanship",
       "role": "Ranged",
       "cf": ""
      },
@@ -2661,6 +2661,14 @@
       "cf": ""
      },
      {
+      "name": "DORGAIN",
+      "g": 4,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
       "name": "Zuriel",
       "g": 5,
       "s": 1,
@@ -2698,14 +2706,6 @@
       "s": 5,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Moshcraft (Shooty)",
-      "g": 6,
-      "s": 1,
-      "spec": "Marksmanship",
-      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -2923,5 +2923,5 @@
    ]
   }
  ],
- "updated": 1797979214
+ "updated": 1797979514
 }
