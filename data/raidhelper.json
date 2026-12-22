@@ -1997,7 +1997,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797904841,
+   "lastUpdated": 1797906228,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2172,7 +2172,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797904841711,
+    "at": 1797906228565,
     "slots": [
      {
       "name": "Absaloom",
@@ -2212,7 +2212,7 @@
       "s": 5,
       "spec": "Balance",
       "role": "Druid",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bumbummilk",
@@ -2664,7 +2664,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797905431,
+   "lastUpdated": 1797906208,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2856,7 +2856,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797905431137,
+    "at": 1797906208488,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2928,7 +2928,7 @@
       "s": 4,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Voy Danlite",
@@ -3282,7 +3282,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797904128,
+   "lastUpdated": 1797906226,
    "signUps": [
     {
      "name": "Peek",
@@ -3467,7 +3467,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797904128945,
+    "at": 1797906226376,
     "slots": [
      {
       "name": "Peek",
@@ -3505,6 +3505,14 @@
       "name": "ShamaMaamu",
       "g": 1,
       "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Demon/Mooanu",
+      "g": 2,
+      "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
       "cf": ""
@@ -3574,6 +3582,14 @@
       "cf": ""
      },
      {
+      "name": "Daddy Moo",
+      "g": 4,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
       "name": "Zuriel",
       "g": 5,
       "s": 1,
@@ -3595,6 +3611,22 @@
       "s": 3,
       "spec": "Retribution",
       "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Ronny Ruckboots",
+      "g": 5,
+      "s": 4,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Bleedspell",
+      "g": 5,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Tentative",
       "cf": ""
      }
     ]
@@ -3771,5 +3803,5 @@
    ]
   }
  ],
- "updated": 1797905716
+ "updated": 1797906316
 }
