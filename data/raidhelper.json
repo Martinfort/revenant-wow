@@ -1576,7 +1576,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797932658,
+   "lastUpdated": 1797942362,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1805,7 +1805,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797932658898,
+    "at": 1797942362599,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1965,7 +1965,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Shaman",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3518,5 +3518,5 @@
    ]
   }
  ],
- "updated": 1797933916
+ "updated": 1797942615
 }
