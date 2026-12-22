@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797905390,
+   "lastUpdated": 1797905504,
    "signUps": [
     {
      "name": "Peek",
@@ -722,7 +722,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797905390270,
+    "at": 1797905504051,
     "slots": [
      {
       "name": "Peek",
@@ -2664,7 +2664,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797904828,
+   "lastUpdated": 1797905431,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2856,7 +2856,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797904828260,
+    "at": 1797905431137,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2888,7 +2888,7 @@
       "s": 4,
       "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Junginator",
@@ -3771,5 +3771,5 @@
    ]
   }
  ],
- "updated": 1797905416
+ "updated": 1797905716
 }
