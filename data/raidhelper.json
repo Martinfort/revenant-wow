@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797902410,
+   "lastUpdated": 1797902867,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797902410782,
+    "at": 1797902867471,
     "slots": [
      {
       "name": "Peek",
@@ -1072,7 +1072,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797890556,
+   "lastUpdated": 1797902919,
    "signUps": [
     {
      "name": "Mace",
@@ -1303,7 +1303,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797890556405,
+    "at": 1797902919294,
     "slots": [
      {
       "name": "Peek",
@@ -3727,5 +3727,5 @@
    ]
   }
  ],
- "updated": 1797902716
+ "updated": 1797903016
 }
