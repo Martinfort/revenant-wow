@@ -1648,7 +1648,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797983112,
+   "lastUpdated": 1797983124,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1840,7 +1840,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797983112971,
+    "at": 1797983124552,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2907,7 +2907,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797981234,
+   "lastUpdated": 1797983199,
    "signUps": [
     {
      "name": "Peek",
@@ -2935,6 +2935,15 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1797981234
+    },
+    {
+     "name": "Moshcraft (Shooty)",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797983199
     }
    ]
   },
@@ -3118,5 +3127,5 @@
    ]
   }
  ],
- "updated": 1797983115
+ "updated": 1797983415
 }
