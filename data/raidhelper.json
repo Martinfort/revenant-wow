@@ -2721,7 +2721,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797981779,
+   "lastUpdated": 1797982292,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2776,6 +2776,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1797981779
+    },
+    {
+     "name": "Zenith Passage",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797982292
     }
    ]
   },
@@ -3091,5 +3100,5 @@
    ]
   }
  ],
- "updated": 1797982215
+ "updated": 1797982515
 }
