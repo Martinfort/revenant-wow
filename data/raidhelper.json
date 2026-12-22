@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797972598,
+   "lastUpdated": 1797972815,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1304,7 +1304,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797972598635,
+    "at": 1797972815845,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1584,7 +1584,7 @@
       "s": 5,
       "spec": "Arcane",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Blink Lesnar",
@@ -2882,5 +2882,5 @@
    ]
   }
  ],
- "updated": 1797972613
+ "updated": 1797972913
 }
