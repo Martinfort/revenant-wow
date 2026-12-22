@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797969586,
+   "lastUpdated": 1797970198,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1300,7 +1300,126 @@
      "position": 44,
      "entryTime": 1797969586
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 8,
+    "at": 1797970208898,
+    "slots": [
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Zerxy (Lawd)",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "HahaCat",
+      "g": 1,
+      "s": 3,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Deanzo",
+      "g": 1,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 1,
+      "s": 5,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "DejaVudu",
+      "g": 2,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Bem Forever",
+      "g": 2,
+      "s": 2,
+      "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Jeffy Sprinkles",
+      "g": 2,
+      "s": 3,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Toasty Tofu",
+      "g": 2,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Trazyn Infinitus (Halorain)",
+      "g": 2,
+      "s": 5,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Noxygen",
+      "g": 3,
+      "s": 1,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Anti/Furinex/Mageulook",
+      "g": 3,
+      "s": 2,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Blink Lesnar",
+      "g": 3,
+      "s": 3,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Uncle Gloom",
+      "g": 3,
+      "s": 4,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1582983186483515526",
@@ -2555,5 +2674,5 @@
    ]
   }
  ],
- "updated": 1797969613
+ "updated": 1797970213
 }
