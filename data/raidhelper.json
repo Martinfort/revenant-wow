@@ -2023,7 +2023,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797926889,
+   "lastUpdated": 1797927877,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2243,7 +2243,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797926889371,
+    "at": 1797927877708,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2350,11 +2350,11 @@
       "cf": ""
      },
      {
-      "name": "Deanzo",
+      "name": "Myrdinn",
       "g": 3,
       "s": 4,
-      "spec": "Affliction",
-      "role": "Warlock",
+      "spec": "Balance",
+      "role": "Druid",
       "cf": "c"
      },
      {
@@ -2366,11 +2366,19 @@
       "cf": "c"
      },
      {
-      "name": "Myrdinn",
+      "name": "Top Dook",
       "g": 4,
       "s": 1,
-      "spec": "Balance",
-      "role": "Druid",
+      "spec": "Restoration1",
+      "role": "Shaman",
+      "cf": "c"
+     },
+     {
+      "name": "Uncle Wally/Skudush",
+      "g": 4,
+      "s": 2,
+      "spec": "Holy1",
+      "role": "Paladin",
       "cf": "c"
      },
      {
@@ -2382,27 +2390,19 @@
       "cf": "c"
      },
      {
-      "name": "Top Dook",
-      "g": 5,
-      "s": 1,
-      "spec": "Restoration1",
-      "role": "Shaman",
-      "cf": "c"
-     },
-     {
-      "name": "Uncle Wally/Skudush",
-      "g": 5,
-      "s": 2,
-      "spec": "Holy1",
-      "role": "Paladin",
-      "cf": "c"
-     },
-     {
       "name": "Synex",
-      "g": 5,
-      "s": 3,
+      "g": 4,
+      "s": 4,
       "spec": "Holy",
       "role": "Priest",
+      "cf": ""
+     },
+     {
+      "name": "Larry",
+      "g": 4,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Shaman",
       "cf": ""
      }
     ]
@@ -3948,5 +3948,5 @@
    ]
   }
  ],
- "updated": 1797927317
+ "updated": 1797927917
 }
