@@ -481,7 +481,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797979990,
+   "lastUpdated": 1797980425,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -728,7 +728,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797979990416,
+    "at": 1797980425023,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -779,11 +779,11 @@
       "cf": "c"
      },
      {
-      "name": "Jersey Jerry",
+      "name": "Bleedspell",
       "g": 2,
       "s": 2,
-      "spec": "Retribution",
-      "role": "Paladin",
+      "spec": "Marksmanship",
+      "role": "Hunter",
       "cf": "c"
      },
      {
@@ -819,11 +819,11 @@
       "cf": ""
      },
      {
-      "name": "Jday",
+      "name": "Jersey Jerry",
       "g": 3,
       "s": 2,
-      "spec": "Elemental",
-      "role": "Shaman",
+      "spec": "Retribution",
+      "role": "Paladin",
       "cf": "c"
      },
      {
@@ -867,11 +867,11 @@
       "cf": "c"
      },
      {
-      "name": "Bleedspell",
+      "name": "Jday",
       "g": 4,
       "s": 3,
-      "spec": "Marksmanship",
-      "role": "Hunter",
+      "spec": "Elemental",
+      "role": "Shaman",
       "cf": "c"
      },
      {
@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797980027,
+   "lastUpdated": 1797980628,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797980027841,
+    "at": 1797980628357,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1625,7 +1625,7 @@
       "s": 4,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Dammit Jimmy",
@@ -2506,7 +2506,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797980333190,
+    "at": 1797980706097,
     "slots": [
      {
       "name": "Peek",
@@ -2562,6 +2562,14 @@
       "s": 2,
       "spec": "Subtlety",
       "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Moshcraft (Shooty)",
+      "g": 2,
+      "s": 3,
+      "spec": "Marksmanship",
+      "role": "Ranged",
       "cf": ""
      },
      {
@@ -2698,14 +2706,6 @@
       "s": 5,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Moshcraft (Shooty)",
-      "g": 6,
-      "s": 1,
-      "spec": "Marksmanship",
-      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -2950,5 +2950,5 @@
    ]
   }
  ],
- "updated": 1797980428
+ "updated": 1797980713
 }
