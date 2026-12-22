@@ -1518,7 +1518,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797897413,
+   "lastUpdated": 1797904778,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1791,12 +1791,21 @@
      "status": "primary",
      "position": 31,
      "entryTime": 1797895657
+    },
+    {
+     "name": "Aragorn Isildur",
+     "className": "Melee",
+     "specName": "Shockadin",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 32,
+     "entryTime": 1797904778
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797897413430,
+    "at": 1797904778578,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3745,5 +3754,5 @@
    ]
   }
  ],
- "updated": 1797904216
+ "updated": 1797904816
 }
