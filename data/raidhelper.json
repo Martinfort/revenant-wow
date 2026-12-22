@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797903131,
+   "lastUpdated": 1797905390,
    "signUps": [
     {
      "name": "Peek",
@@ -708,12 +708,21 @@
      "status": "primary",
      "position": 48,
      "entryTime": 1797886447
+    },
+    {
+     "name": "neno",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 49,
+     "entryTime": 1797905362
     }
    ],
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797903131987,
+    "at": 1797905390270,
     "slots": [
      {
       "name": "Peek",
@@ -897,6 +906,14 @@
       "s": 3,
       "spec": "Beastmastery",
       "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "neno",
+      "g": 5,
+      "s": 4,
+      "spec": "Feral",
+      "role": "Melee",
       "cf": "c"
      },
      {
@@ -3754,5 +3771,5 @@
    ]
   }
  ],
- "updated": 1797905116
+ "updated": 1797905416
 }
