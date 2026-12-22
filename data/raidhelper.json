@@ -1576,7 +1576,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797942362,
+   "lastUpdated": 1797944559,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1805,7 +1805,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797942362599,
+    "at": 1797944559977,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3356,7 +3356,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797895350,
+   "lastUpdated": 1797944658,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3411,6 +3411,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1797895350
+    },
+    {
+     "name": "Bluejay Dread",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797944658
     }
    ]
   },
@@ -3518,5 +3527,5 @@
    ]
   }
  ],
- "updated": 1797942615
+ "updated": 1797944715
 }
