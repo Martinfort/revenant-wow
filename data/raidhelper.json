@@ -1105,8 +1105,8 @@
    "leaderName": "Peek",
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1797906896,
+   "color": "255,0,0",
+   "lastUpdated": 1797912002,
    "signUps": [
     {
      "name": "Mace",
@@ -1346,7 +1346,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797906896807,
+    "at": 1797912002330,
     "slots": [
      {
       "name": "Peek",
@@ -3829,5 +3829,5 @@
    ]
   }
  ],
- "updated": 1797911416
+ "updated": 1797912016
 }
