@@ -1285,7 +1285,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797952723,
+   "lastUpdated": 1797959557,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1477,7 +1477,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797952723851,
+    "at": 1797959557073,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1501,7 +1501,7 @@
       "s": 3,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mcmoon",
@@ -2468,5 +2468,5 @@
    ]
   }
  ],
- "updated": 1797956712
+ "updated": 1797959713
 }
