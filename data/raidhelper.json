@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797900612,
+   "lastUpdated": 1797901128,
    "signUps": [
     {
      "name": "Peek",
@@ -713,7 +713,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797900612544,
+    "at": 1797901128712,
     "slots": [
      {
       "name": "Peek",
@@ -900,14 +900,6 @@
       "cf": "c"
      },
      {
-      "name": "Blink Lesnar",
-      "g": 5,
-      "s": 4,
-      "spec": "Arcane",
-      "role": "Ranged",
-      "cf": "x"
-     },
-     {
       "name": "ggnoh",
       "g": 5,
       "s": 5,
@@ -1057,6 +1049,14 @@
       "s": 4,
       "spec": "Retribution",
       "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Blink Lesnar",
+      "g": 9,
+      "s": 5,
+      "spec": "Arcane",
+      "role": "Ranged",
       "cf": "x"
      }
     ]
@@ -3709,5 +3709,5 @@
    ]
   }
  ],
- "updated": 1797900916
+ "updated": 1797901216
 }
