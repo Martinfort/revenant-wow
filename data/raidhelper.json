@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797970775,
+   "lastUpdated": 1797970948,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1304,7 +1304,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797970775141,
+    "at": 1797970948218,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1480,7 +1480,7 @@
       "s": 2,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Voy Danlite",
@@ -1600,7 +1600,7 @@
       "s": 2,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Guffy",
@@ -2882,5 +2882,5 @@
    ]
   }
  ],
- "updated": 1797970813
+ "updated": 1797971113
 }
