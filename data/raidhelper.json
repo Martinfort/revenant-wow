@@ -2721,7 +2721,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797980173,
+   "lastUpdated": 1797981779,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2767,6 +2767,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1797980173
+    },
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797981779
     }
    ]
   },
@@ -2779,7 +2788,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797981589,
+   "lastUpdated": 1797981606,
    "signUps": [
     {
      "name": "Peek",
@@ -2850,6 +2859,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1797981589
+    },
+    {
+     "name": "Gladstone -  'Buttons'",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1797981606
     }
    ]
   },
@@ -3073,5 +3091,5 @@
    ]
   }
  ],
- "updated": 1797981615
+ "updated": 1797981915
 }
