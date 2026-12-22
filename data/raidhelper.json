@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797980921,
+   "lastUpdated": 1797981260,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797980921654,
+    "at": 1797981260844,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1369,7 +1369,7 @@
       "s": 2,
       "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "juug alot",
@@ -2276,7 +2276,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797980907,
+   "lastUpdated": 1797981272,
    "signUps": [
     {
      "name": "Peek",
@@ -2506,7 +2506,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797980907737,
+    "at": 1797981272670,
     "slots": [
      {
       "name": "Peek",
@@ -2530,7 +2530,7 @@
       "s": 3,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Katsu",
@@ -2578,7 +2578,7 @@
       "s": 4,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Demon/Mooanu",
@@ -2642,7 +2642,7 @@
       "s": 2,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Daddy Moo",
@@ -2674,7 +2674,7 @@
       "s": 1,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": "x"
+      "cf": "c"
      },
      {
       "name": "Beeru",
@@ -2779,8 +2779,101 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797980975,
-   "signUps": []
+   "lastUpdated": 1797981241,
+   "signUps": [
+    {
+     "name": "Peek",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797981075
+    },
+    {
+     "name": "Uncle Wally/Skudush",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797981098
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797981102
+    },
+    {
+     "name": "Synex",
+     "className": "Absence",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797981132
+    },
+    {
+     "name": "Zenith Passage",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797981171
+    },
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797981241
+    }
+   ]
+  },
+  {
+   "id": "1585072170869063864",
+   "title": "Peek Barrows Mon 11pm EST",
+   "startTime": 1798516800,
+   "endTime": 1798516800,
+   "leaderName": "Peek",
+   "channelName": "peek-barrows-mon-11pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797981234,
+   "signUps": [
+    {
+     "name": "Peek",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797981072
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797981092
+    },
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797981234
+    }
+   ]
   },
   {
    "id": "1584425232943423499",
@@ -2962,5 +3055,5 @@
    ]
   }
  ],
- "updated": 1797981014
+ "updated": 1797981315
 }
