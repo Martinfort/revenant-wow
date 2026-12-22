@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797980628,
+   "lastUpdated": 1797980921,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797980628357,
+    "at": 1797980921654,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1425,7 +1425,7 @@
       "s": 4,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Sankura Elite",
@@ -2276,7 +2276,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797980333,
+   "lastUpdated": 1797980907,
    "signUps": [
     {
      "name": "Peek",
@@ -2506,7 +2506,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797980706097,
+    "at": 1797980907737,
     "slots": [
      {
       "name": "Peek",
@@ -2557,27 +2557,27 @@
       "cf": ""
      },
      {
-      "name": "Tank Zynatra",
+      "name": "Birubiru",
       "g": 2,
       "s": 2,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 2,
+      "s": 3,
       "spec": "Subtlety",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Moshcraft (Shooty)",
-      "g": 2,
-      "s": 3,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Birubiru",
+      "name": "Toasty Tofu",
       "g": 2,
       "s": 4,
-      "spec": "Fury",
-      "role": "Melee",
+      "spec": "Affliction",
+      "role": "Ranged",
       "cf": ""
      },
      {
@@ -2613,10 +2613,10 @@
       "cf": ""
      },
      {
-      "name": "Toasty Tofu",
+      "name": "Moshcraft (Shooty)",
       "g": 3,
       "s": 4,
-      "spec": "Affliction",
+      "spec": "Marksmanship",
       "role": "Ranged",
       "cf": ""
      },
@@ -2626,7 +2626,7 @@
       "s": 5,
       "spec": "Balance",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Trollanda (Savage)",
@@ -2674,7 +2674,7 @@
       "s": 1,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Beeru",
@@ -2706,7 +2706,7 @@
       "s": 5,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -2769,6 +2769,18 @@
      "entryTime": 1797980173
     }
    ]
+  },
+  {
+   "id": "1585071834095812639",
+   "title": "Peek Ony Mon 10pm EST",
+   "startTime": 1798513200,
+   "endTime": 1798513200,
+   "leaderName": "Peek",
+   "channelName": "peek-ony-mon-10pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797980975,
+   "signUps": []
   },
   {
    "id": "1584425232943423499",
@@ -2950,5 +2962,5 @@
    ]
   }
  ],
- "updated": 1797980713
+ "updated": 1797981014
 }
