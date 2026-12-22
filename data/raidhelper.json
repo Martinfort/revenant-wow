@@ -11,7 +11,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797891974,
+   "lastUpdated": 1797897475,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -197,7 +197,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797891974953,
+    "at": 1797897475686,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1509,7 +1509,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797895657,
+   "lastUpdated": 1797897413,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1787,7 +1787,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797895657658,
+    "at": 1797897413430,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1835,7 +1835,7 @@
       "s": 1,
       "spec": "Shadow",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Dammit Jimmy",
@@ -1962,7 +1962,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797895675,
+   "lastUpdated": 1797897398,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2119,7 +2119,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797895675561,
+    "at": 1797897398952,
     "slots": [
      {
       "name": "Absaloom",
@@ -2175,7 +2175,7 @@
       "s": 2,
       "spec": "Retribution",
       "role": "Paladin",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Uncle Wally/Skudush",
@@ -3691,5 +3691,5 @@
    ]
   }
  ],
- "updated": 1797896716
+ "updated": 1797897616
 }
