@@ -2712,6 +2712,29 @@
    }
   },
   {
+   "id": "1582594162220339231",
+   "title": "Dalian - 10 Man Barrow Deeps Progression",
+   "description": "Calling this progression because we're going to focus on progging together, learning, and getting better week over week. Consumes are not mandatory. Please have prebis and your gear enchanted. If you can't afford the big boy enchants, get the second best.",
+   "startTime": 1798511400,
+   "endTime": 1798511400,
+   "leaderName": "Daddy \"Little Spoon\" Dalian",
+   "channelName": "dalian-barrowdeeps-930pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797978911,
+   "signUps": [
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797390264
+    }
+   ]
+  },
+  {
    "id": "1584425232943423499",
    "title": "Zynatra's Static",
    "startTime": 1798596000,
@@ -2891,5 +2914,5 @@
    ]
   }
  ],
- "updated": 1797976813
+ "updated": 1797978914
 }
