@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797976528,
+   "lastUpdated": 1797979083,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797976528252,
+    "at": 1797979083433,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1457,7 +1457,7 @@
       "s": 3,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bumbummilk",
@@ -2721,7 +2721,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797978911,
+   "lastUpdated": 1797979014,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2731,6 +2731,15 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1797390264
+    },
+    {
+     "name": "SquishDG",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797979014
     }
    ]
   },
@@ -2914,5 +2923,5 @@
    ]
   }
  ],
- "updated": 1797978914
+ "updated": 1797979214
 }
