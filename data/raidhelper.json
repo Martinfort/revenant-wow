@@ -1903,7 +1903,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797951996,
+   "lastUpdated": 1797966300,
    "signUps": [
     {
      "name": "Peek",
@@ -2110,12 +2110,30 @@
      "status": "primary",
      "position": 23,
      "entryTime": 1797951996
+    },
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 24,
+     "entryTime": 1797966032
+    },
+    {
+     "name": "LadyEight",
+     "className": "Ranged",
+     "specName": "Frost",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 25,
+     "entryTime": 1797966300
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797951996979,
+    "at": 1797966300220,
     "slots": [
      {
       "name": "Peek",
@@ -2468,5 +2486,5 @@
    ]
   }
  ],
- "updated": 1797959713
+ "updated": 1797966313
 }
