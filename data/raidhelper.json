@@ -481,7 +481,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797974071,
+   "lastUpdated": 1797976118,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -728,7 +728,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797974071965,
+    "at": 1797976118931,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2891,5 +2891,5 @@
    ]
   }
  ],
- "updated": 1797975913
+ "updated": 1797976213
 }
