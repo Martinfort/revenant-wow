@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797973138,
+   "lastUpdated": 1797973239,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1304,7 +1304,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797973138219,
+    "at": 1797973239196,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1488,7 +1488,7 @@
       "s": 3,
       "spec": "Shadow",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Godinette",
@@ -2882,5 +2882,5 @@
    ]
   }
  ],
- "updated": 1797973213
+ "updated": 1797973513
 }
