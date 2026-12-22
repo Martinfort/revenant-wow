@@ -481,7 +481,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797955470,
+   "lastUpdated": 1797956589,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -714,12 +714,21 @@
      "status": "primary",
      "position": 26,
      "entryTime": 1797954116
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Warrior",
+     "specName": "Fury",
+     "roleName": "Melee",
+     "status": "primary",
+     "position": 27,
+     "entryTime": 1797956554
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797955470206,
+    "at": 1797956589875,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2459,5 +2468,5 @@
    ]
   }
  ],
- "updated": 1797955513
+ "updated": 1797956712
 }
