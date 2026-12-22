@@ -1903,7 +1903,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797966300,
+   "lastUpdated": 1797966493,
    "signUps": [
     {
      "name": "Peek",
@@ -2132,8 +2132,8 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 5,
-    "at": 1797966300220,
+    "groups": 6,
+    "at": 1797966493023,
     "slots": [
      {
       "name": "Peek",
@@ -2192,10 +2192,10 @@
       "cf": ""
      },
      {
-      "name": "Zlappinz Xeekz",
+      "name": "Toasty Tofu",
       "g": 2,
       "s": 3,
-      "spec": "Beastmastery",
+      "spec": "Affliction",
       "role": "Ranged",
       "cf": ""
      },
@@ -2216,6 +2216,14 @@
       "cf": ""
      },
      {
+      "name": "LadyEight",
+      "g": 3,
+      "s": 1,
+      "spec": "Frost",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
       "name": "Madazz",
       "g": 3,
       "s": 2,
@@ -2224,10 +2232,10 @@
       "cf": ""
      },
      {
-      "name": "Toasty Tofu",
+      "name": "Zlappinz Xeekz",
       "g": 3,
       "s": 3,
-      "spec": "Affliction",
+      "spec": "Beastmastery",
       "role": "Ranged",
       "cf": ""
      },
@@ -2301,6 +2309,30 @@
       "s": 3,
       "spec": "Marksmanship",
       "role": "Tentative",
+      "cf": ""
+     },
+     {
+      "name": "Junginator",
+      "g": 5,
+      "s": 4,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Kiumo",
+      "g": 5,
+      "s": 5,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Moshcraft (Shooty)",
+      "g": 6,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -2486,5 +2518,5 @@
    ]
   }
  ],
- "updated": 1797966313
+ "updated": 1797966613
 }
