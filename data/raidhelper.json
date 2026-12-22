@@ -2690,7 +2690,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797906465,
+   "lastUpdated": 1797911215,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2882,7 +2882,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797906465052,
+    "at": 1797911215942,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2946,7 +2946,7 @@
       "s": 3,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Dillinger Escapeplan",
@@ -3829,5 +3829,5 @@
    ]
   }
  ],
- "updated": 1797908416
+ "updated": 1797911416
 }
