@@ -1098,7 +1098,7 @@
    "channelName": "peek-hyjal-continuation",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797904148,
+   "lastUpdated": 1797906896,
    "signUps": [
     {
      "name": "Mace",
@@ -1338,7 +1338,7 @@
    "comp": {
     "bench": 5,
     "groups": 5,
-    "at": 1797904148432,
+    "at": 1797906896807,
     "slots": [
      {
       "name": "Peek",
@@ -1530,7 +1530,7 @@
       "s": 4,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3812,5 +3812,5 @@
    ]
   }
  ],
- "updated": 1797906616
+ "updated": 1797906916
 }
