@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797970463,
+   "lastUpdated": 1797970775,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1303,8 +1303,8 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 10,
-    "at": 1797970463692,
+    "groups": 8,
+    "at": 1797970775141,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1312,7 +1312,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zerxy (Lawd)",
@@ -1339,10 +1339,10 @@
       "cf": ""
      },
      {
-      "name": "Mcmoon",
+      "name": "Silho (aka Skusting)",
       "g": 1,
       "s": 5,
-      "spec": "Feral",
+      "spec": "Combat",
       "role": "Melee",
       "cf": ""
      },
@@ -1363,28 +1363,36 @@
       "cf": ""
      },
      {
-      "name": "Skyborne Identity",
+      "name": "juug alot",
       "g": 2,
       "s": 3,
-      "spec": "Fury",
+      "spec": "Assassination",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Udder Bastardo",
+      "name": "Zenith Passage",
       "g": 2,
       "s": 4,
-      "spec": "Fury",
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "moby extra",
+      "g": 2,
+      "s": 5,
+      "spec": "Enhancement",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Kiumo",
+      "name": "Mcmoon",
       "g": 3,
       "s": 1,
-      "spec": "Combat",
+      "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Anti/Furinex/Mageulook",
@@ -1395,15 +1403,15 @@
       "cf": ""
      },
      {
-      "name": "juug alot",
+      "name": "Skyborne Identity",
       "g": 3,
       "s": 3,
-      "spec": "Assassination",
+      "spec": "Fury",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Silho (aka Skusting)",
+      "name": "Kiumo",
       "g": 3,
       "s": 4,
       "spec": "Combat",
@@ -1427,10 +1435,10 @@
       "cf": ""
      },
      {
-      "name": "Zenith Passage",
+      "name": "Udder Bastardo",
       "g": 4,
       "s": 2,
-      "spec": "Retribution",
+      "spec": "Fury",
       "role": "Melee",
       "cf": ""
      },
@@ -1488,15 +1496,15 @@
       "s": 4,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
-      "name": "DejaVudu",
+      "name": "HahaCat",
       "g": 5,
       "s": 5,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": ""
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": "c"
      },
      {
       "name": "Bluejay Dread",
@@ -1504,7 +1512,7 @@
       "s": 1,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Jeffy Sprinkles",
@@ -1523,12 +1531,12 @@
       "cf": ""
      },
      {
-      "name": "Deanzo",
+      "name": "Daromard",
       "g": 6,
       "s": 4,
-      "spec": "Affliction",
+      "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Slim Sizzle",
@@ -1544,13 +1552,37 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Deanzo",
+      "g": 7,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Daromard",
+      "name": "SquishDG",
       "g": 7,
-      "s": 2,
-      "spec": "Beastmastery",
+      "s": 3,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Bleedspell",
+      "g": 7,
+      "s": 4,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Trazyn Infinitus (Halorain)",
+      "g": 7,
+      "s": 5,
+      "spec": "Arcane",
       "role": "Ranged",
       "cf": ""
      },
@@ -1563,27 +1595,27 @@
       "cf": ""
      },
      {
-      "name": "Trazyn Infinitus (Halorain)",
+      "name": "DejaVudu",
       "g": 8,
       "s": 2,
-      "spec": "Arcane",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Bleedspell",
-      "g": 8,
-      "s": 3,
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "SquishDG",
+      "name": "Guffy",
+      "g": 8,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Mighty Boosh",
       "g": 8,
       "s": 4,
-      "spec": "Fire",
-      "role": "Ranged",
+      "spec": "Restoration",
+      "role": "Healer",
       "cf": ""
      },
      {
@@ -1592,38 +1624,6 @@
       "s": 5,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "HahaCat",
-      "g": 9,
-      "s": 1,
-      "spec": "Restoration1",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "moby extra",
-      "g": 9,
-      "s": 2,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Mighty Boosh",
-      "g": 9,
-      "s": 3,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Guffy",
-      "g": 9,
-      "s": 4,
-      "spec": "Restoration",
-      "role": "Healer",
       "cf": ""
      }
     ]
@@ -2882,5 +2882,5 @@
    ]
   }
  ],
- "updated": 1797970513
+ "updated": 1797970813
 }
