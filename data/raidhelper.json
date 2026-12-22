@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797970198,
+   "lastUpdated": 1797970463,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1303,8 +1303,8 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 8,
-    "at": 1797970208898,
+    "groups": 10,
+    "at": 1797970463692,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1323,74 +1323,66 @@
       "cf": ""
      },
      {
-      "name": "HahaCat",
+      "name": "Søsørry",
       "g": 1,
       "s": 3,
-      "spec": "Restoration1",
-      "role": "Healer",
+      "spec": "Guardian",
+      "role": "Tank",
       "cf": ""
      },
      {
-      "name": "Deanzo",
+      "name": "Absaloom",
       "g": 1,
       "s": 4,
-      "spec": "Affliction",
-      "role": "Ranged",
+      "spec": "Protection1",
+      "role": "Tank",
       "cf": ""
      },
      {
-      "name": "Voy Danlite",
+      "name": "Mcmoon",
       "g": 1,
       "s": 5,
-      "spec": "Shadow",
-      "role": "Ranged",
+      "spec": "Feral",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "DejaVudu",
+      "name": "Moopain",
       "g": 2,
       "s": 1,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Bem Forever",
-      "g": 2,
-      "s": 2,
-      "spec": "Discipline",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Jeffy Sprinkles",
-      "g": 2,
-      "s": 3,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Toasty Tofu",
-      "g": 2,
-      "s": 4,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Trazyn Infinitus (Halorain)",
-      "g": 2,
-      "s": 5,
-      "spec": "Arcane",
-      "role": "Ranged",
+      "spec": "Fury",
+      "role": "Melee",
       "cf": ""
      },
      {
       "name": "Noxygen",
+      "g": 2,
+      "s": 2,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Skyborne Identity",
+      "g": 2,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Udder Bastardo",
+      "g": 2,
+      "s": 4,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Kiumo",
       "g": 3,
       "s": 1,
-      "spec": "Feral",
+      "spec": "Combat",
       "role": "Melee",
       "cf": ""
      },
@@ -1403,19 +1395,235 @@
       "cf": ""
      },
      {
-      "name": "Blink Lesnar",
+      "name": "juug alot",
       "g": 3,
       "s": 3,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Silho (aka Skusting)",
+      "g": 3,
+      "s": 4,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Sankura Elite",
+      "g": 3,
+      "s": 5,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Hellproof Xx",
+      "g": 4,
+      "s": 1,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Zenith Passage",
+      "g": 4,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Beeru",
+      "g": 4,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Bumbummilk",
+      "g": 4,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Varcoo",
+      "g": 4,
+      "s": 5,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Bem Forever",
+      "g": 5,
+      "s": 1,
+      "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Dillinger Escapeplan",
+      "g": 5,
+      "s": 2,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 5,
+      "s": 3,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Godinette",
+      "g": 5,
+      "s": 4,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "DejaVudu",
+      "g": 5,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Bluejay Dread",
+      "g": 6,
+      "s": 1,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Jeffy Sprinkles",
+      "g": 6,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Toasty Tofu",
+      "g": 6,
+      "s": 3,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Deanzo",
+      "g": 6,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Slim Sizzle",
+      "g": 6,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Sovamere - Pulls Ass",
+      "g": 7,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Daromard",
+      "g": 7,
+      "s": 2,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Blink Lesnar",
+      "g": 8,
+      "s": 1,
       "spec": "Arcane",
       "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Uncle Gloom",
-      "g": 3,
+      "name": "Trazyn Infinitus (Halorain)",
+      "g": 8,
+      "s": 2,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Bleedspell",
+      "g": 8,
+      "s": 3,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "SquishDG",
+      "g": 8,
       "s": 4,
-      "spec": "Protection1",
-      "role": "Tank",
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Dammit Jimmy",
+      "g": 8,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "HahaCat",
+      "g": 9,
+      "s": 1,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "moby extra",
+      "g": 9,
+      "s": 2,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Mighty Boosh",
+      "g": 9,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Guffy",
+      "g": 9,
+      "s": 4,
+      "spec": "Restoration",
+      "role": "Healer",
       "cf": ""
      }
     ]
@@ -2674,5 +2882,5 @@
    ]
   }
  ],
- "updated": 1797970213
+ "updated": 1797970513
 }
