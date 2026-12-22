@@ -1552,7 +1552,7 @@
    "channelName": "zerxspeed-hyjal-9pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797904778,
+   "lastUpdated": 1797912281,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1834,12 +1834,21 @@
      "status": "primary",
      "position": 32,
      "entryTime": 1797904778
+    },
+    {
+     "name": "moby extra",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 33,
+     "entryTime": 1797912281
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797904778578,
+    "at": 1797912281589,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3829,5 +3838,5 @@
    ]
   }
  ],
- "updated": 1797912016
+ "updated": 1797912316
 }
