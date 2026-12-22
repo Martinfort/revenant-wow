@@ -283,7 +283,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797906591,
+   "lastUpdated": 1797907976,
    "signUps": [
     {
      "name": "Peek",
@@ -731,7 +731,7 @@
    "comp": {
     "bench": 9,
     "groups": 9,
-    "at": 1797906591954,
+    "at": 1797907976325,
     "slots": [
      {
       "name": "Peek",
@@ -932,6 +932,14 @@
       "spec": "Enhancement",
       "role": "Melee",
       "cf": "c"
+     },
+     {
+      "name": "Corrupt Forsaken",
+      "g": 6,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
      },
      {
       "name": "Tharo",
@@ -3821,5 +3829,5 @@
    ]
   }
  ],
- "updated": 1797907816
+ "updated": 1797908116
 }
