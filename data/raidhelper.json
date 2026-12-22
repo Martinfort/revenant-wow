@@ -2023,7 +2023,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797924294,
+   "lastUpdated": 1797926697,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2243,7 +2243,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797924294074,
+    "at": 1797926697233,
     "slots": [
      {
       "name": "Absaloom",
@@ -2302,12 +2302,12 @@
       "cf": "c"
      },
      {
-      "name": "Uncle Wally/Skudush",
+      "name": "Bison",
       "g": 2,
       "s": 3,
-      "spec": "Holy1",
-      "role": "Paladin",
-      "cf": "c"
+      "spec": "Feral",
+      "role": "Druid",
+      "cf": ""
      },
      {
       "name": "Anti/Furinex/Mageulook",
@@ -2350,12 +2350,44 @@
       "cf": "c"
      },
      {
-      "name": "Top Dook",
+      "name": "Drak",
       "g": 3,
       "s": 4,
+      "spec": "Retribution",
+      "role": "Paladin",
+      "cf": ""
+     },
+     {
+      "name": "Emerge",
+      "g": 3,
+      "s": 5,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Top Dook",
+      "g": 5,
+      "s": 1,
       "spec": "Restoration1",
       "role": "Shaman",
       "cf": "c"
+     },
+     {
+      "name": "Uncle Wally/Skudush",
+      "g": 5,
+      "s": 2,
+      "spec": "Holy1",
+      "role": "Paladin",
+      "cf": "c"
+     },
+     {
+      "name": "Synex",
+      "g": 5,
+      "s": 3,
+      "spec": "Holy",
+      "role": "Priest",
+      "cf": ""
      }
     ]
    }
@@ -3362,7 +3394,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797925046,
+   "lastUpdated": 1797926643,
    "signUps": [
     {
      "name": "Peek",
@@ -3455,21 +3487,12 @@
      "entryTime": 1797831924
     },
     {
-     "name": "Tank Zynatra",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1797840277
-    },
-    {
      "name": "Trollanda (Savage)",
      "className": "Healer",
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1797867805
     },
     {
@@ -3478,7 +3501,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1797869046
     },
     {
@@ -3487,7 +3510,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1797870093
     },
     {
@@ -3496,7 +3519,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1797878942
     },
     {
@@ -3505,7 +3528,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797882794
     },
     {
@@ -3513,7 +3536,7 @@
      "className": "Tentative",
      "specName": "Marksmanship",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797889451
     },
     {
@@ -3522,7 +3545,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797899023
     },
     {
@@ -3531,7 +3554,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1797902595
     },
     {
@@ -3540,7 +3563,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1797904128
     },
     {
@@ -3549,14 +3572,23 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1797924709
+    },
+    {
+     "name": "Tank Zynatra",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797926643
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797925046603,
+    "at": 1797926643614,
     "slots": [
      {
       "name": "Peek",
@@ -3900,5 +3932,5 @@
    ]
   }
  ],
- "updated": 1797925217
+ "updated": 1797926717
 }
