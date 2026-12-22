@@ -3353,7 +3353,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797906226,
+   "lastUpdated": 1797923998,
    "signUps": [
     {
      "name": "Peek",
@@ -3538,7 +3538,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797906226376,
+    "at": 1797923998350,
     "slots": [
      {
       "name": "Peek",
@@ -3565,10 +3565,10 @@
       "cf": ""
      },
      {
-      "name": "Birubiru",
+      "name": "Katsu",
       "g": 1,
       "s": 4,
-      "spec": "Fury",
+      "spec": "Enhancement",
       "role": "Melee",
       "cf": ""
      },
@@ -3581,15 +3581,23 @@
       "cf": ""
      },
      {
-      "name": "Demon/Mooanu",
+      "name": "Ronny Ruckboots",
       "g": 2,
-      "s": 4,
-      "spec": "Enhancement",
+      "s": 1,
+      "spec": "Fury",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Katsu",
+      "name": "Birubiru",
+      "g": 2,
+      "s": 4,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Demon/Mooanu",
       "g": 2,
       "s": 5,
       "spec": "Enhancement",
@@ -3681,14 +3689,6 @@
       "g": 5,
       "s": 3,
       "spec": "Retribution",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Ronny Ruckboots",
-      "g": 5,
-      "s": 4,
-      "spec": "Fury",
       "role": "Melee",
       "cf": ""
      },
@@ -3874,5 +3874,5 @@
    ]
   }
  ],
- "updated": 1797919517
+ "updated": 1797924017
 }
