@@ -2276,7 +2276,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797981272,
+   "lastUpdated": 1797981528,
    "signUps": [
     {
      "name": "Peek",
@@ -2506,7 +2506,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797981272670,
+    "at": 1797981528287,
     "slots": [
      {
       "name": "Peek",
@@ -2618,7 +2618,7 @@
       "s": 4,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Gladstone -  'Buttons'",
@@ -2779,7 +2779,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797981241,
+   "lastUpdated": 1797981589,
    "signUps": [
     {
      "name": "Peek",
@@ -2832,6 +2832,24 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1797981241
+    },
+    {
+     "name": "LadyEight",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797981352
+    },
+    {
+     "name": "Daddy Moo",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797981589
     }
    ]
   },
@@ -3055,5 +3073,5 @@
    ]
   }
  ],
- "updated": 1797981315
+ "updated": 1797981615
 }
