@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797931644,
+   "lastUpdated": 1797968257,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1272,6 +1272,15 @@
      "status": "primary",
      "position": 41,
      "entryTime": 1797931644
+    },
+    {
+     "name": "Godinette",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 42,
+     "entryTime": 1797968257
     }
    ]
   },
@@ -2528,5 +2537,5 @@
    ]
   }
  ],
- "updated": 1797968113
+ "updated": 1797968413
 }
