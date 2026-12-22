@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797973910,
+   "lastUpdated": 1797975274,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1304,7 +1304,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797973910819,
+    "at": 1797975274030,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1576,7 +1576,7 @@
       "s": 4,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Trazyn Infinitus (Halorain)",
@@ -2882,5 +2882,5 @@
    ]
   }
  ],
- "updated": 1797974113
+ "updated": 1797975313
 }
