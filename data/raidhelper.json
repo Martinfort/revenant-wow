@@ -481,7 +481,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "209,211,57",
-   "lastUpdated": 1797979632,
+   "lastUpdated": 1797979990,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -728,7 +728,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797979632726,
+    "at": 1797979990416,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -835,19 +835,19 @@
       "cf": "c"
      },
      {
-      "name": "Myrdinn",
+      "name": "Larry",
       "g": 3,
       "s": 4,
-      "spec": "Balance",
-      "role": "Druid",
+      "spec": "Enhancement",
+      "role": "Shaman",
       "cf": "c"
      },
      {
-      "name": "Bleedspell",
+      "name": "Kal",
       "g": 3,
       "s": 5,
-      "spec": "Marksmanship",
-      "role": "Hunter",
+      "spec": "Affliction",
+      "role": "Warlock",
       "cf": "c"
      },
      {
@@ -867,11 +867,11 @@
       "cf": "c"
      },
      {
-      "name": "Kal",
+      "name": "Bleedspell",
       "g": 4,
       "s": 3,
-      "spec": "Affliction",
-      "role": "Warlock",
+      "spec": "Marksmanship",
+      "role": "Hunter",
       "cf": "c"
      },
      {
@@ -883,11 +883,11 @@
       "cf": "c"
      },
      {
-      "name": "Larry",
+      "name": "Myrdinn",
       "g": 4,
       "s": 5,
-      "spec": "Enhancement",
-      "role": "Shaman",
+      "spec": "Restoration",
+      "role": "Druid",
       "cf": "c"
      }
     ]
@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797979083,
+   "lastUpdated": 1797980027,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797979083433,
+    "at": 1797980027841,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1409,7 +1409,7 @@
       "s": 2,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Skyborne Identity",
@@ -2721,7 +2721,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797979014,
+   "lastUpdated": 1797979824,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2740,6 +2740,15 @@
      "status": "primary",
      "position": 2,
      "entryTime": 1797979014
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797979824
     }
    ]
   },
@@ -2923,5 +2932,5 @@
    ]
   }
  ],
- "updated": 1797979814
+ "updated": 1797980114
 }
