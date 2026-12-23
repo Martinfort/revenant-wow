@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797991283,
+   "lastUpdated": 1797997073,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797991283248,
+    "at": 1797997073202,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1345,7 +1345,7 @@
       "s": 4,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Silho (aka Skusting)",
@@ -3347,5 +3347,5 @@
    ]
   }
  ],
- "updated": 1797995416
+ "updated": 1797997217
 }
