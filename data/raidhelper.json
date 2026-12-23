@@ -3033,7 +3033,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797989801,
+   "lastUpdated": 1798000189,
    "signUps": [
     {
      "name": "Peek",
@@ -3045,21 +3045,12 @@
      "entryTime": 1797981072
     },
     {
-     "name": "Zuriel",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1797981092
-    },
-    {
      "name": "Mace",
      "className": "Healer",
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 3,
+     "position": 2,
      "entryTime": 1797981234
     },
     {
@@ -3068,7 +3059,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 4,
+     "position": 3,
      "entryTime": 1797983199
     },
     {
@@ -3077,7 +3068,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1797986496
     },
     {
@@ -3086,7 +3077,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1797986908
     },
     {
@@ -3095,7 +3086,7 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1797987656
     },
     {
@@ -3104,7 +3095,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1797989111
     },
     {
@@ -3113,8 +3104,15 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1797989801
+    },
+    {
+     "name": "Zuriel",
+     "className": "Absence",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798000189
     }
    ]
   },
@@ -3356,5 +3354,5 @@
    ]
   }
  ],
- "updated": 1797997817
+ "updated": 1798000217
 }
