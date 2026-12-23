@@ -2303,7 +2303,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798011366,
+   "lastUpdated": 1798027445,
    "signUps": [
     {
      "name": "Peek",
@@ -2560,7 +2560,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798011366381,
+    "at": 1798027445717,
     "slots": [
      {
       "name": "Peek",
@@ -2768,7 +2768,7 @@
       "s": 1,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Deanzo",
@@ -3662,5 +3662,5 @@
    ]
   }
  ],
- "updated": 1798026618
+ "updated": 1798027518
 }
