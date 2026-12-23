@@ -2766,7 +2766,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797982292,
+   "lastUpdated": 1798005468,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2830,6 +2830,15 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1797982292
+    },
+    {
+     "name": "Bison",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798005468
     }
    ]
   },
@@ -3287,6 +3296,56 @@
    ]
   },
   {
+   "id": "1585174204289130519",
+   "title": "ZerxSpeed Hyjal",
+   "description": "Show up with consumes and enchants and ready to pull at 9",
+   "startTime": 1798682400,
+   "endTime": 1798682400,
+   "leaderName": "Zerxy (Lawd)",
+   "channelName": "zerxspeed-hyjal-9pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798005592,
+   "signUps": [
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1798005389
+    },
+    {
+     "name": "Husker Broh",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1798005441
+    },
+    {
+     "name": "SquishDG",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798005448
+    },
+    {
+     "name": "Mighty Boosh",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1798005592
+    }
+   ]
+  },
+  {
    "id": "1573864113795371070",
    "title": "The Iron Bridge - PvP Event 20v20",
    "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
@@ -3390,5 +3449,5 @@
    ]
   }
  ],
- "updated": 1798005317
+ "updated": 1798005619
 }
