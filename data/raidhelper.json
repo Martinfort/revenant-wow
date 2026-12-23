@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798001172,
+   "lastUpdated": 1798004635,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1308,12 +1308,30 @@
      "status": "primary",
      "position": 45,
      "entryTime": 1797975857
+    },
+    {
+     "name": "Emerge",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 46,
+     "entryTime": 1798004477
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 47,
+     "entryTime": 1798004635
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798001172671,
+    "at": 1798004635349,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3372,5 +3390,5 @@
    ]
   }
  ],
- "updated": 1798004417
+ "updated": 1798004717
 }
