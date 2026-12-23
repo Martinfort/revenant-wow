@@ -3437,7 +3437,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798011146,
+   "lastUpdated": 1798011958,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3519,6 +3519,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798011146
+    },
+    {
+     "name": "Tanador",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798011958
     }
    ]
   },
@@ -3626,5 +3635,5 @@
    ]
   }
  ],
- "updated": 1798011619
+ "updated": 1798012219
 }
