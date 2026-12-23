@@ -3323,7 +3323,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798005674,
+   "lastUpdated": 1798006513,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3369,6 +3369,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798005674
+    },
+    {
+     "name": "Moopain",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798006513
     }
    ]
   },
@@ -3476,5 +3485,5 @@
    ]
   }
  ],
- "updated": 1798006518
+ "updated": 1798006818
 }
