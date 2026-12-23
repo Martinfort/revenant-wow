@@ -1401,7 +1401,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798048478,
+   "lastUpdated": 1798049347,
    "signUps": [
     {
      "name": "Peek",
@@ -1658,7 +1658,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798048478992,
+    "at": 1798049347688,
     "slots": [
      {
       "name": "Peek",
@@ -1826,7 +1826,7 @@
       "s": 1,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Beeru",
@@ -2920,5 +2920,5 @@
    ]
   }
  ],
- "updated": 1798049116
+ "updated": 1798049416
 }
