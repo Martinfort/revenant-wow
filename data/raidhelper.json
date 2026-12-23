@@ -3096,7 +3096,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798010824,
+   "lastUpdated": 1798011221,
    "signUps": [
     {
      "name": "Peek",
@@ -3195,7 +3195,70 @@
      "position": 11,
      "entryTime": 1798010824
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1798011221195,
+    "slots": [
+     {
+      "name": "Peek",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Birubiru",
+      "g": 1,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "ShamaMaamu",
+      "g": 1,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Zlappinz Xeekz",
+      "g": 2,
+      "s": 1,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Mace",
+      "g": 2,
+      "s": 3,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Trollanda (Savage)",
+      "g": 2,
+      "s": 4,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Katsu",
+      "g": 2,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1585124568593338419",
@@ -3350,7 +3413,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798010846,
+   "lastUpdated": 1798011146,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3423,6 +3486,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798010846
+    },
+    {
+     "name": "Zenith Passage",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798011146
     }
    ]
   },
@@ -3530,5 +3602,5 @@
    ]
   }
  ],
- "updated": 1798011018
+ "updated": 1798011318
 }
