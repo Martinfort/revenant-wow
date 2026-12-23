@@ -3464,7 +3464,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798011958,
+   "lastUpdated": 1798027596,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3555,6 +3555,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1798011958
+    },
+    {
+     "name": "Mike Kielbasa",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798027596
     }
    ]
   },
@@ -3662,5 +3671,5 @@
    ]
   }
  ],
- "updated": 1798027518
+ "updated": 1798027818
 }
