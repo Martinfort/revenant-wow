@@ -2589,7 +2589,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798031039,
+   "lastUpdated": 1798037038,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2707,6 +2707,15 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1798031039
+    },
+    {
+     "name": "Varcoo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1798037038
     }
    ]
   },
@@ -2814,5 +2823,5 @@
    ]
   }
  ],
- "updated": 1798036216
+ "updated": 1798037116
 }
