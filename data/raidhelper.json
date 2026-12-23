@@ -2583,13 +2583,13 @@
    "id": "1585174204289130519",
    "title": "ZerxSpeed Hyjal",
    "description": "Show up with consumes and enchants and ready to pull at 9",
-   "startTime": 1798682400,
-   "endTime": 1798682400,
+   "startTime": 1798596000,
+   "endTime": 1798596000,
    "leaderName": "Zerxy (Lawd)",
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798037038,
+   "lastUpdated": 1798037381,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2823,5 +2823,5 @@
    ]
   }
  ],
- "updated": 1798037116
+ "updated": 1798037416
 }
