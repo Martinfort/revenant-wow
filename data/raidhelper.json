@@ -1648,7 +1648,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797989158,
+   "lastUpdated": 1797995288,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1840,7 +1840,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797989158257,
+    "at": 1797995288287,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1872,7 +1872,7 @@
       "s": 4,
       "spec": "Feral",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Junginator",
@@ -3347,5 +3347,5 @@
    ]
   }
  ],
- "updated": 1797995116
+ "updated": 1797995416
 }
