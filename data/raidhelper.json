@@ -433,7 +433,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798015857,
+   "lastUpdated": 1798035236,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -861,7 +861,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798015857744,
+    "at": 1798035236420,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -904,12 +904,12 @@
       "cf": "c"
      },
      {
-      "name": "Moopain",
+      "name": "Moshcraft (Shooty)",
       "g": 2,
       "s": 1,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "c"
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
      },
      {
       "name": "Noxygen",
@@ -944,12 +944,12 @@
       "cf": "c"
      },
      {
-      "name": "Mcmoon",
+      "name": "Apothekary Maomao",
       "g": 3,
       "s": 1,
-      "spec": "Feral",
-      "role": "Melee",
-      "cf": "x"
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
      },
      {
       "name": "Anti/Furinex/Mageulook",
@@ -1110,14 +1110,6 @@
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": "c"
-     },
-     {
-      "name": "Deanzo",
-      "g": 7,
-      "s": 2,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "x"
      },
      {
       "name": "SquishDG",
@@ -2414,7 +2406,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798029486,
+   "lastUpdated": 1798035132,
    "signUps": [
     {
      "name": "Peek",
@@ -2647,6 +2639,15 @@
      "status": "primary",
      "position": 26,
      "entryTime": 1798029486
+    },
+    {
+     "name": "Moopain",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 27,
+     "entryTime": 1798035132
     }
    ]
   },
@@ -3235,5 +3236,5 @@
    ]
   }
  ],
- "updated": 1798034417
+ "updated": 1798035317
 }
