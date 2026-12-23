@@ -2860,7 +2860,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798006974,
+   "lastUpdated": 1798010803,
    "signUps": [
     {
      "name": "Peek",
@@ -3075,6 +3075,15 @@
      "status": "primary",
      "position": 24,
      "entryTime": 1798006974
+    },
+    {
+     "name": "ShamaMaamu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 25,
+     "entryTime": 1798010803
     }
    ]
   },
@@ -3087,7 +3096,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798006267,
+   "lastUpdated": 1798010824,
    "signUps": [
     {
      "name": "Peek",
@@ -3176,6 +3185,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1798006267
+    },
+    {
+     "name": "ShamaMaamu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798010824
     }
    ]
   },
@@ -3332,7 +3350,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798010277,
+   "lastUpdated": 1798010846,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3396,6 +3414,15 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1798010277
+    },
+    {
+     "name": "moby extra",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798010846
     }
    ]
   },
@@ -3503,5 +3530,5 @@
    ]
   }
  ],
- "updated": 1798010718
+ "updated": 1798011018
 }
