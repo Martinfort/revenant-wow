@@ -1915,7 +1915,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798005468,
+   "lastUpdated": 1798054455,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1988,6 +1988,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798005468
+    },
+    {
+     "name": "Moshcraft (Shooty)",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798054455
     }
    ]
   },
@@ -2941,5 +2950,5 @@
    ]
   }
  ],
- "updated": 1798052116
+ "updated": 1798054516
 }
