@@ -3210,7 +3210,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797989852,
+   "lastUpdated": 1798005142,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3258,21 +3258,12 @@
      "entryTime": 1797827842
     },
     {
-     "name": "Drak",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1797895350
-    },
-    {
      "name": "Bluejay Dread",
      "className": "Ranged",
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1797944658
     },
     {
@@ -3281,8 +3272,17 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1797989852
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798005142
     }
    ]
   },
@@ -3390,5 +3390,5 @@
    ]
   }
  ],
- "updated": 1798004717
+ "updated": 1798005317
 }
