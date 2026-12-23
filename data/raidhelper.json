@@ -1666,7 +1666,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797995288,
+   "lastUpdated": 1798006070,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1853,12 +1853,21 @@
      "status": "primary",
      "position": 21,
      "entryTime": 1797983112
+    },
+    {
+     "name": "Bumbummilk",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 22,
+     "entryTime": 1798006053
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797995288287,
+    "at": 1798006070817,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3458,5 +3467,5 @@
    ]
   }
  ],
- "updated": 1798005918
+ "updated": 1798006218
 }
