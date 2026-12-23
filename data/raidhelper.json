@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797982729,
+   "lastUpdated": 1797983909,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797982729685,
+    "at": 1797983909391,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1473,7 +1473,7 @@
       "s": 5,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bem Forever",
@@ -2276,7 +2276,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797982924,
+   "lastUpdated": 1797983894,
    "signUps": [
     {
      "name": "Peek",
@@ -2501,12 +2501,21 @@
      "status": "primary",
      "position": 25,
      "entryTime": 1797966300
+    },
+    {
+     "name": "Varcoo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1797983780
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797982924187,
+    "at": 1797983894653,
     "slots": [
      {
       "name": "Peek",
@@ -2538,7 +2547,7 @@
       "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "ShamaMaamu",
@@ -3127,5 +3136,5 @@
    ]
   }
  ],
- "updated": 1797983415
+ "updated": 1797984015
 }
