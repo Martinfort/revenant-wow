@@ -3320,7 +3320,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798024161,
+   "lastUpdated": 1798033374,
    "signUps": [
     {
      "name": "Semi",
@@ -3375,6 +3375,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1798024161
+    },
+    {
+     "name": "Shaedow",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798033374
     }
    ]
   },
@@ -3696,5 +3705,5 @@
    ]
   }
  ],
- "updated": 1798031718
+ "updated": 1798033518
 }
