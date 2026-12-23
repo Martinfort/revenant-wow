@@ -3332,7 +3332,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798006513,
+   "lastUpdated": 1798010277,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3387,6 +3387,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1798006513
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798010277
     }
    ]
   },
@@ -3494,5 +3503,5 @@
    ]
   }
  ],
- "updated": 1798009818
+ "updated": 1798010419
 }
