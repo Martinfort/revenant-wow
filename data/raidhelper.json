@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798057630,
+   "lastUpdated": 1798064526,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -140,21 +140,12 @@
      "entryTime": 1797742182
     },
     {
-     "name": "Sankura Elite",
-     "className": "Melee",
-     "specName": "Subtlety",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 15,
-     "entryTime": 1797743841
-    },
-    {
      "name": "Hellproof Xx",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797744896
     },
     {
@@ -163,7 +154,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797745759
     },
     {
@@ -172,7 +163,7 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797746298
     },
     {
@@ -181,7 +172,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1797746611
     },
     {
@@ -190,7 +181,7 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1797746850
     },
     {
@@ -199,7 +190,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1797747050
     },
     {
@@ -208,7 +199,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1797749192
     },
     {
@@ -217,7 +208,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1797753892
     },
     {
@@ -226,7 +217,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1797760014
     },
     {
@@ -235,7 +226,7 @@
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1797765581
     },
     {
@@ -244,7 +235,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1797771444
     },
     {
@@ -253,7 +244,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1797772996
     },
     {
@@ -262,7 +253,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1797782586
     },
     {
@@ -271,7 +262,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1797789074
     },
     {
@@ -280,7 +271,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1797790376
     },
     {
@@ -289,7 +280,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1797803232
     },
     {
@@ -298,7 +289,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1797804841
     },
     {
@@ -307,7 +298,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1797817087
     },
     {
@@ -316,7 +307,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1797821478
     },
     {
@@ -325,7 +316,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1797829653
     },
     {
@@ -334,7 +325,7 @@
      "specName": "Assassination",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1797860055
     },
     {
@@ -343,7 +334,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1797865629
     },
     {
@@ -352,7 +343,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 38,
+     "position": 37,
      "entryTime": 1797865629
     },
     {
@@ -361,7 +352,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 39,
+     "position": 38,
      "entryTime": 1797876918
     },
     {
@@ -370,7 +361,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 40,
+     "position": 39,
      "entryTime": 1797907755
     },
     {
@@ -378,7 +369,7 @@
      "className": "Tentative",
      "specName": "Affliction",
      "status": "primary",
-     "position": 41,
+     "position": 40,
      "entryTime": 1797931644
     },
     {
@@ -387,7 +378,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 42,
+     "position": 41,
      "entryTime": 1797968257
     },
     {
@@ -396,7 +387,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 43,
+     "position": 42,
      "entryTime": 1797969488
     },
     {
@@ -405,7 +396,7 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 44,
+     "position": 43,
      "entryTime": 1797969586
     },
     {
@@ -414,7 +405,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 45,
+     "position": 44,
      "entryTime": 1798004477
     },
     {
@@ -423,14 +414,14 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 46,
+     "position": 45,
      "entryTime": 1798004635
     },
     {
      "name": "Dairyus",
      "className": "Absence",
      "status": "primary",
-     "position": 47,
+     "position": 46,
      "entryTime": 1798042906
     },
     {
@@ -439,7 +430,7 @@
      "specName": "Elemental",
      "roleName": "Dps",
      "status": "primary",
-     "position": 48,
+     "position": 47,
      "entryTime": 1798051302
     },
     {
@@ -448,7 +439,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 49,
+     "position": 48,
      "entryTime": 1798051956
     },
     {
@@ -457,14 +448,23 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 50,
+     "position": 49,
      "entryTime": 1798057594
+    },
+    {
+     "name": "Sankura Elite",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 50,
+     "entryTime": 1798064526
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798057630108,
+    "at": 1798064526558,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -584,7 +584,7 @@
       "s": 5,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Hellproof Xx",
@@ -3011,5 +3011,5 @@
    ]
   }
  ],
- "updated": 1798062017
+ "updated": 1798064716
 }
