@@ -2018,7 +2018,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798058656,
+   "lastUpdated": 1798061320,
    "signUps": [
     {
      "name": "Peek",
@@ -2301,6 +2301,15 @@
      "status": "primary",
      "position": 32,
      "entryTime": 1798058656
+    },
+    {
+     "name": "Hans Moleman",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 33,
+     "entryTime": 1798061320
     }
    ]
   },
@@ -3002,5 +3011,5 @@
    ]
   }
  ],
- "updated": 1798060816
+ "updated": 1798061416
 }
