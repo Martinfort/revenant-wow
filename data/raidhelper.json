@@ -480,7 +480,7 @@
    "leaderName": "Gladstone -  'Buttons'",
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
-   "color": "209,211,57",
+   "color": "255,0,0",
    "lastUpdated": 1797989983,
    "signUps": [
     {
@@ -728,7 +728,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797989983219,
+    "at": 1797993007247,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3307,5 +3307,5 @@
    ]
   }
  ],
- "updated": 1797991815
+ "updated": 1797993015
 }
