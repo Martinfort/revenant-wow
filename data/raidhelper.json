@@ -9,7 +9,7 @@
    "leaderName": "SPEED",
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
+   "color": "255,0,0",
    "lastUpdated": 1797949944,
    "signUps": [
     {
@@ -2276,7 +2276,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797989825,
+   "lastUpdated": 1797990967,
    "signUps": [
     {
      "name": "Peek",
@@ -2524,7 +2524,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797989825048,
+    "at": 1797990967964,
     "slots": [
      {
       "name": "Peek",
@@ -2716,7 +2716,7 @@
       "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Kiumo",
@@ -2815,7 +2815,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797989798,
+   "lastUpdated": 1797991188,
    "signUps": [
     {
      "name": "Peek",
@@ -2994,6 +2994,15 @@
      "status": "primary",
      "position": 20,
      "entryTime": 1797989798
+    },
+    {
+     "name": "Junginator",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797991188
     }
    ]
   },
@@ -3280,5 +3289,5 @@
    ]
   }
  ],
- "updated": 1797990615
+ "updated": 1797991215
 }
