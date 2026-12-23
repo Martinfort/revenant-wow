@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798042906,
+   "lastUpdated": 1798043953,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -437,7 +437,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798042906303,
+    "at": 1798043953877,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1401,7 +1401,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798034061,
+   "lastUpdated": 1798043792,
    "signUps": [
     {
      "name": "Peek",
@@ -1658,7 +1658,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798034061271,
+    "at": 1798043792230,
     "slots": [
      {
       "name": "Peek",
@@ -1874,7 +1874,7 @@
       "s": 2,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Varcoo",
@@ -2839,5 +2839,5 @@
    ]
   }
  ],
- "updated": 1798043116
+ "updated": 1798044016
 }
