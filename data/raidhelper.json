@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797983909,
+   "lastUpdated": 1797985054,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797983909391,
+    "at": 1797985054552,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1393,7 +1393,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mcmoon",
@@ -3145,5 +3145,5 @@
    ]
   }
  ],
- "updated": 1797984315
+ "updated": 1797985215
 }
