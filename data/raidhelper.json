@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798043953,
+   "lastUpdated": 1798044450,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -437,7 +437,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798043953877,
+    "at": 1798044450956,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -541,7 +541,7 @@
       "s": 3,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Kiumo",
@@ -2848,5 +2848,5 @@
    ]
   }
  ],
- "updated": 1798044316
+ "updated": 1798044616
 }
