@@ -481,7 +481,7 @@
    "channelName": "dalian-hyjal-930pm",
    "templateId": "wowforever2",
    "color": "255,0,0",
-   "lastUpdated": 1797989983,
+   "lastUpdated": 1797993007,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1935,7 +1935,7 @@
    "channelName": "mareeza-test-ignore",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797968046,
+   "lastUpdated": 1797993293,
    "signUps": [
     {
      "name": "Mareeza",
@@ -1950,7 +1950,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797968046262,
+    "at": 1797993293455,
     "slots": [
      {
       "name": "Assassination",
@@ -3307,5 +3307,5 @@
    ]
   }
  ],
- "updated": 1797993015
+ "updated": 1797993315
 }
