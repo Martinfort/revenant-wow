@@ -3305,7 +3305,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798005592,
+   "lastUpdated": 1798005674,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3342,6 +3342,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1798005592
+    },
+    {
+     "name": "Trazyn Infinitus (Halorain)",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798005674
     }
    ]
   },
@@ -3449,5 +3458,5 @@
    ]
   }
  ],
- "updated": 1798005619
+ "updated": 1798005918
 }
