@@ -3119,6 +3119,18 @@
    ]
   },
   {
+   "id": "1585124568593338419",
+   "title": "Demon Barrows Deep Mon 11PM EST",
+   "startTime": 1798516800,
+   "endTime": 1798516800,
+   "leaderName": "Peek",
+   "channelName": "demon-barrows-mon-11pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1797993548,
+   "signUps": []
+  },
+  {
    "id": "1584425232943423499",
    "title": "Zynatra's Static",
    "startTime": 1798596000,
@@ -3307,5 +3319,5 @@
    ]
   }
  ],
- "updated": 1797993315
+ "updated": 1797993616
 }
