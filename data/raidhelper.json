@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798051303,
+   "lastUpdated": 1798051966,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -441,12 +441,21 @@
      "status": "primary",
      "position": 48,
      "entryTime": 1798051302
+    },
+    {
+     "name": "Wade Turtle",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 49,
+     "entryTime": 1798051956
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798051303001,
+    "at": 1798051966564,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1410,7 +1419,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798049347,
+   "lastUpdated": 1798051952,
    "signUps": [
     {
      "name": "Peek",
@@ -1667,7 +1676,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798049347688,
+    "at": 1798051952785,
     "slots": [
      {
       "name": "Peek",
@@ -1843,7 +1852,7 @@
       "s": 2,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Bleedspell",
@@ -1991,7 +2000,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798050393,
+   "lastUpdated": 1798052103,
    "signUps": [
     {
      "name": "Peek",
@@ -2249,6 +2258,13 @@
      "status": "primary",
      "position": 29,
      "entryTime": 1798050393
+    },
+    {
+     "name": "Beeru",
+     "className": "Absence",
+     "status": "primary",
+     "position": 30,
+     "entryTime": 1798052103
     }
    ]
   },
@@ -2925,5 +2941,5 @@
    ]
   }
  ],
- "updated": 1798051516
+ "updated": 1798052116
 }
