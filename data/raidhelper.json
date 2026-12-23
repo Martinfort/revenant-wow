@@ -2254,7 +2254,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798044090,
+   "lastUpdated": 1798047504,
    "signUps": [
     {
      "name": "Peek",
@@ -2384,7 +2384,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798044090073,
+    "at": 1798047504054,
     "slots": [
      {
       "name": "Peek",
@@ -2395,10 +2395,26 @@
       "cf": ""
      },
      {
+      "name": "Emerge",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
       "name": "Birubiru",
       "g": 1,
       "s": 3,
       "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Varcoo",
+      "g": 1,
+      "s": 4,
+      "spec": "Combat",
       "role": "Melee",
       "cf": ""
      },
@@ -2855,5 +2871,5 @@
    ]
   }
  ],
- "updated": 1798045816
+ "updated": 1798047615
 }
