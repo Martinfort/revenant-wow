@@ -3127,7 +3127,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797994861,
+   "lastUpdated": 1797997655,
    "signUps": [
     {
      "name": "Semi",
@@ -3155,6 +3155,15 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1797994861
+    },
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797997655
     }
    ]
   },
@@ -3347,5 +3356,5 @@
    ]
   }
  ],
- "updated": 1797997217
+ "updated": 1797997817
 }
