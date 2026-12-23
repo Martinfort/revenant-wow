@@ -3127,8 +3127,27 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797993548,
-   "signUps": []
+   "lastUpdated": 1797994080,
+   "signUps": [
+    {
+     "name": "Semi",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797993990
+    },
+    {
+     "name": "Demon/Mooanu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797994080
+    }
+   ]
   },
   {
    "id": "1584425232943423499",
@@ -3319,5 +3338,5 @@
    ]
   }
  ],
- "updated": 1797993616
+ "updated": 1797994216
 }
