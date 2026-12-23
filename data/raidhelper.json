@@ -2009,7 +2009,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798052103,
+   "lastUpdated": 1798055950,
    "signUps": [
     {
      "name": "Peek",
@@ -2274,6 +2274,15 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1798052103
+    },
+    {
+     "name": "Ronny Ruckboots",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1798055950
     }
    ]
   },
@@ -2950,5 +2959,5 @@
    ]
   }
  ],
- "updated": 1798055416
+ "updated": 1798056016
 }
