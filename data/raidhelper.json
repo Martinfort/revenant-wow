@@ -10,7 +10,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "255,0,0",
-   "lastUpdated": 1797949944,
+   "lastUpdated": 1797991224,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -306,7 +306,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1797949944785,
+    "at": 1797991224226,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797985054,
+   "lastUpdated": 1797991283,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797985054552,
+    "at": 1797991283248,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1401,7 +1401,7 @@
       "s": 1,
       "spec": "Feral",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Anti/Furinex/Mageulook",
@@ -2276,7 +2276,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797990967,
+   "lastUpdated": 1797991256,
    "signUps": [
     {
      "name": "Peek",
@@ -2519,12 +2519,21 @@
      "status": "primary",
      "position": 27,
      "entryTime": 1797989746
+    },
+    {
+     "name": "Deanzo",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 28,
+     "entryTime": 1797991256
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1797990967964,
+    "at": 1797991256486,
     "slots": [
      {
       "name": "Peek",
@@ -3289,5 +3298,5 @@
    ]
   }
  ],
- "updated": 1797991215
+ "updated": 1797991515
 }
