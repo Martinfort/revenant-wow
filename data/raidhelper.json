@@ -2569,7 +2569,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798050412,
+   "lastUpdated": 1798060545,
    "signUps": [
     {
      "name": "Semi",
@@ -2629,6 +2629,15 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1798050412
+    },
+    {
+     "name": "Daddy Moo",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798060545
     }
    ]
   },
@@ -2993,5 +3002,5 @@
    ]
   }
  ],
- "updated": 1798060216
+ "updated": 1798060816
 }
