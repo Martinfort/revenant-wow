@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797997073,
+   "lastUpdated": 1798001172,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797997073202,
+    "at": 1798001172671,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1553,7 +1553,7 @@
       "s": 5,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Sovamere - Pulls Ass",
@@ -3354,5 +3354,5 @@
    ]
   }
  ],
- "updated": 1798000217
+ "updated": 1798001417
 }
