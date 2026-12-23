@@ -1982,7 +1982,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798045563,
+   "lastUpdated": 1798048820,
    "signUps": [
     {
      "name": "Peek",
@@ -2254,7 +2254,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798048115,
+   "lastUpdated": 1798048903,
    "signUps": [
     {
      "name": "Peek",
@@ -2384,7 +2384,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798048115779,
+    "at": 1798048903287,
     "slots": [
      {
       "name": "Peek",
@@ -2496,14 +2496,6 @@
       "s": 4,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Zuriel",
-      "g": 3,
-      "s": 5,
-      "spec": "Absence",
-      "role": "Absence",
       "cf": ""
      }
     ]
@@ -2928,5 +2920,5 @@
    ]
   }
  ],
- "updated": 1798048516
+ "updated": 1798049116
 }
