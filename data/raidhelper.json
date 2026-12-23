@@ -903,7 +903,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798004635,
+   "lastUpdated": 1798009778,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1331,7 +1331,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798004635349,
+    "at": 1798009778313,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1587,7 +1587,7 @@
       "s": 2,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "SquishDG",
@@ -3494,5 +3494,5 @@
    ]
   }
  ],
- "updated": 1798007119
+ "updated": 1798009818
 }
