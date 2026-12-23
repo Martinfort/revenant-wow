@@ -2254,7 +2254,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798047504,
+   "lastUpdated": 1798047824,
    "signUps": [
     {
      "name": "Peek",
@@ -2384,7 +2384,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798047504054,
+    "at": 1798047824467,
     "slots": [
      {
       "name": "Peek",
@@ -2392,7 +2392,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Emerge",
@@ -2416,7 +2416,7 @@
       "s": 4,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "ShamaMaamu",
@@ -2431,6 +2431,14 @@
       "g": 2,
       "s": 1,
       "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Toasty Tofu",
+      "g": 2,
+      "s": 2,
+      "spec": "Affliction",
       "role": "Ranged",
       "cf": ""
      },
@@ -2456,6 +2464,46 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Daddy Moo",
+      "g": 3,
+      "s": 1,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Zlappinz Xeekz",
+      "g": 3,
+      "s": 2,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Moshcraft (Shooty)",
+      "g": 3,
+      "s": 3,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Semi",
+      "g": 3,
+      "s": 4,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Zuriel",
+      "g": 3,
+      "s": 5,
+      "spec": "Absence",
+      "role": "Absence",
       "cf": ""
      }
     ]
@@ -2628,7 +2676,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798041378,
+   "lastUpdated": 1798047682,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2764,6 +2812,15 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1798041378
+    },
+    {
+     "name": "Arak Mongwu",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798047682
     }
    ]
   },
@@ -2871,5 +2928,5 @@
    ]
   }
  ],
- "updated": 1798047615
+ "updated": 1798047916
 }
