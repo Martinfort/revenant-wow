@@ -3311,7 +3311,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798003784,
+   "lastUpdated": 1798024161,
    "signUps": [
     {
      "name": "Semi",
@@ -3357,6 +3357,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798003784
+    },
+    {
+     "name": "Anti/Furinex/Mageulook",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798024161
     }
    ]
   },
@@ -3653,5 +3662,5 @@
    ]
   }
  ],
- "updated": 1798016119
+ "updated": 1798024218
 }
