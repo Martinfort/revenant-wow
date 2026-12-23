@@ -3125,7 +3125,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797997655,
+   "lastUpdated": 1798003784,
    "signUps": [
     {
      "name": "Semi",
@@ -3162,6 +3162,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1797997655
+    },
+    {
+     "name": "Hydred",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798003784
     }
    ]
   },
@@ -3354,5 +3363,5 @@
    ]
   }
  ],
- "updated": 1798002617
+ "updated": 1798003817
 }
