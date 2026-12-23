@@ -2445,7 +2445,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798033374,
+   "lastUpdated": 1798045442,
    "signUps": [
     {
      "name": "Semi",
@@ -2503,12 +2503,10 @@
     },
     {
      "name": "Shaedow",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
+     "className": "Absence",
      "status": "primary",
      "position": 7,
-     "entryTime": 1798033374
+     "entryTime": 1798045442
     }
    ]
   },
@@ -2848,5 +2846,5 @@
    ]
   }
  ],
- "updated": 1798044616
+ "updated": 1798045515
 }
