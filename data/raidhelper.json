@@ -2806,7 +2806,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1797982865,
+   "lastUpdated": 1797984289,
    "signUps": [
     {
      "name": "Peek",
@@ -2904,6 +2904,15 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1797982865
+    },
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1797984289
     }
    ]
   },
@@ -3136,5 +3145,5 @@
    ]
   }
  ],
- "updated": 1797984015
+ "updated": 1797984315
 }
