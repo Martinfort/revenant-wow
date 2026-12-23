@@ -2303,7 +2303,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798010612,
+   "lastUpdated": 1798011366,
    "signUps": [
     {
      "name": "Peek",
@@ -2560,7 +2560,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798010612681,
+    "at": 1798011366381,
     "slots": [
      {
       "name": "Peek",
@@ -2761,6 +2761,30 @@
       "spec": "Combat",
       "role": "Melee",
       "cf": "c"
+     },
+     {
+      "name": "Froggy",
+      "g": 6,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Deanzo",
+      "g": 6,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Varcoo",
+      "g": 6,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
      }
     ]
    }
@@ -3602,5 +3626,5 @@
    ]
   }
  ],
- "updated": 1798011318
+ "updated": 1798011619
 }
