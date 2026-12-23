@@ -2295,7 +2295,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798050238,
+   "lastUpdated": 1798056921,
    "signUps": [
     {
      "name": "Peek",
@@ -2425,7 +2425,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798050238393,
+    "at": 1798056921812,
     "slots": [
      {
       "name": "Peek",
@@ -2441,7 +2441,7 @@
       "s": 2,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Birubiru",
@@ -2623,7 +2623,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798028693,
+   "lastUpdated": 1798057098,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2694,6 +2694,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798028693
+    },
+    {
+     "name": "Jersey Jerry",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798057098
     }
    ]
   },
@@ -2959,5 +2968,5 @@
    ]
   }
  ],
- "updated": 1798056916
+ "updated": 1798057216
 }
