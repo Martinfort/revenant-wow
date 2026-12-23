@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798064526,
+   "lastUpdated": 1798067893,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -464,7 +464,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798064526558,
+    "at": 1798067893869,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -616,7 +616,7 @@
       "s": 4,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Varcoo",
@@ -3020,5 +3020,5 @@
    ]
   }
  ],
- "updated": 1798066216
+ "updated": 1798068015
 }
