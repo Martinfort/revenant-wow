@@ -2331,7 +2331,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798065455,
+   "lastUpdated": 1798068526,
    "signUps": [
     {
      "name": "Peek",
@@ -2461,7 +2461,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798065455044,
+    "at": 1798068526464,
     "slots": [
      {
       "name": "Peek",
@@ -2533,7 +2533,7 @@
       "s": 4,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Katsu",
@@ -3020,5 +3020,5 @@
    ]
   }
  ],
- "updated": 1798068015
+ "updated": 1798068615
 }
