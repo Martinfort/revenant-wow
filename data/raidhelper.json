@@ -1666,7 +1666,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798026373,
+   "lastUpdated": 1798031471,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1867,7 +1867,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798026373908,
+    "at": 1798031471487,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -1899,7 +1899,7 @@
       "s": 4,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Junginator",
@@ -3696,5 +3696,5 @@
    ]
   }
  ],
- "updated": 1798031118
+ "updated": 1798031718
 }
