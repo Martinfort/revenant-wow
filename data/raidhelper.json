@@ -949,7 +949,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798144931,
+   "lastUpdated": 1798152839,
    "signUps": [
     {
      "name": "Peek",
@@ -1195,17 +1195,10 @@
      "entryTime": 1798045563
     },
     {
-     "name": "Zuriel",
-     "className": "Absence",
-     "status": "primary",
-     "position": 28,
-     "entryTime": 1798050393
-    },
-    {
      "name": "Beeru",
      "className": "Absence",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1798052103
     },
     {
@@ -1214,14 +1207,14 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1798055950
     },
     {
      "name": "Synex",
      "className": "Absence",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1798056797
     },
     {
@@ -1230,7 +1223,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1798061320
     },
     {
@@ -1239,7 +1232,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1798077090
     },
     {
@@ -1248,7 +1241,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1798077819
     },
     {
@@ -1257,14 +1250,14 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1798088528
     },
     {
      "name": "Blink Lesnar",
      "className": "Absence",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1798091209
     },
     {
@@ -1273,8 +1266,17 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1798144931
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 37,
+     "entryTime": 1798152839
     }
    ]
   },
@@ -1553,7 +1555,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798150612,
+   "lastUpdated": 1798152684,
    "signUps": [
     {
      "name": "Semi",
@@ -1674,7 +1676,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798150612239,
+    "at": 1798152684390,
     "slots": [
      {
       "name": "Jibbling",
@@ -1738,7 +1740,7 @@
       "s": 4,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "GunJammer",
@@ -2222,5 +2224,5 @@
    ]
   }
  ],
- "updated": 1798150814
+ "updated": 1798152914
 }
