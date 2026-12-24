@@ -1976,7 +1976,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798088528,
+   "lastUpdated": 1798091209,
    "signUps": [
     {
      "name": "Peek",
@@ -2261,21 +2261,12 @@
      "entryTime": 1798061320
     },
     {
-     "name": "Blink Lesnar",
-     "className": "Ranged",
-     "specName": "Arcane",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 33,
-     "entryTime": 1798071360
-    },
-    {
      "name": "Moklocke",
      "className": "Melee",
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1798077090
     },
     {
@@ -2284,7 +2275,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1798077819
     },
     {
@@ -2293,8 +2284,15 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1798088528
+    },
+    {
+     "name": "Blink Lesnar",
+     "className": "Absence",
+     "status": "primary",
+     "position": 36,
+     "entryTime": 1798091209
     }
    ]
   },
@@ -3092,5 +3090,5 @@
    ]
   }
  ],
- "updated": 1798091117
+ "updated": 1798091417
 }
