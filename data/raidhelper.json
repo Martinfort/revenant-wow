@@ -1555,7 +1555,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798152684,
+   "lastUpdated": 1798155283,
    "signUps": [
     {
      "name": "Semi",
@@ -1676,7 +1676,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798152684390,
+    "at": 1798155283543,
     "slots": [
      {
       "name": "Jibbling",
@@ -1708,7 +1708,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moshcraft (Shooty)",
@@ -2224,5 +2224,5 @@
    ]
   }
  ],
- "updated": 1798154714
+ "updated": 1798155314
 }
