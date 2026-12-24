@@ -1976,7 +1976,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798077090,
+   "lastUpdated": 1798077819,
    "signUps": [
     {
      "name": "Peek",
@@ -2261,21 +2261,12 @@
      "entryTime": 1798061320
     },
     {
-     "name": "Drak",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 33,
-     "entryTime": 1798065968
-    },
-    {
      "name": "Blink Lesnar",
      "className": "Ranged",
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1798071360
     },
     {
@@ -2284,8 +2275,17 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1798077090
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 35,
+     "entryTime": 1798077819
     }
    ]
   },
@@ -3014,5 +3014,5 @@
    ]
   }
  ],
- "updated": 1798077615
+ "updated": 1798077915
 }
