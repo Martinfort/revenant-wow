@@ -2546,7 +2546,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798081288,
+   "lastUpdated": 1798081767,
    "signUps": [
     {
      "name": "Semi",
@@ -2624,6 +2624,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798081288
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798081767
     }
    ]
   },
@@ -3015,5 +3024,5 @@
    ]
   }
  ],
- "updated": 1798081515
+ "updated": 1798081815
 }
