@@ -2571,7 +2571,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798087274,
+   "lastUpdated": 1798119540,
    "signUps": [
     {
      "name": "Semi",
@@ -2626,19 +2626,12 @@
      "entryTime": 1798045442
     },
     {
-     "name": "Mace",
-     "className": "Absence",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1798050412
-    },
-    {
      "name": "Daddy Moo",
      "className": "Healer",
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1798060545
     },
     {
@@ -2647,7 +2640,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1798081288
     },
     {
@@ -2656,7 +2649,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1798081767
     },
     {
@@ -2665,8 +2658,17 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1798087274
+    },
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798119540
     }
    ]
   },
@@ -3117,5 +3119,5 @@
    ]
   }
  ],
- "updated": 1798118416
+ "updated": 1798119616
 }
