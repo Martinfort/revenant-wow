@@ -1855,7 +1855,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798054455,
+   "lastUpdated": 1798073030,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1921,22 +1921,20 @@
      "entryTime": 1797982292
     },
     {
-     "name": "Bison",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1798005468
-    },
-    {
      "name": "Moshcraft (Shooty)",
      "className": "Ranged",
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1798054455
+    },
+    {
+     "name": "Bison",
+     "className": "Absence",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798073030
     }
    ]
   },
@@ -2262,7 +2260,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798068526,
+   "lastUpdated": 1798072864,
    "signUps": [
     {
      "name": "Peek",
@@ -2392,7 +2390,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798068526464,
+    "at": 1798072864267,
     "slots": [
      {
       "name": "Peek",
@@ -2472,7 +2470,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Daddy Moo",
@@ -2960,5 +2958,5 @@
    ]
   }
  ],
- "updated": 1798072515
+ "updated": 1798073115
 }
