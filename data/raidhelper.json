@@ -2298,7 +2298,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798080247,
+   "lastUpdated": 1798087280,
    "signUps": [
     {
      "name": "Peek",
@@ -2423,12 +2423,21 @@
      "status": "primary",
      "position": 14,
      "entryTime": 1798044090
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1798087280
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798080247074,
+    "at": 1798087280383,
     "slots": [
      {
       "name": "Peek",
@@ -2546,7 +2555,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798081767,
+   "lastUpdated": 1798087274,
    "signUps": [
     {
      "name": "Semi",
@@ -2633,6 +2642,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1798081767
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798087274
     }
    ]
   },
@@ -3024,5 +3042,5 @@
    ]
   }
  ],
- "updated": 1798084215
+ "updated": 1798087515
 }
