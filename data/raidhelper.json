@@ -2966,7 +2966,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798089836,
+   "lastUpdated": 1798090935,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2976,6 +2976,15 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1798089836
+    },
+    {
+     "name": "Junginator",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1798090935
     }
    ]
   },
@@ -3083,5 +3092,5 @@
    ]
   }
  ],
- "updated": 1798089917
+ "updated": 1798091117
 }
