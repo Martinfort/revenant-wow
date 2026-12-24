@@ -352,7 +352,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798144927,
+   "lastUpdated": 1798150733,
    "signUps": [
     {
      "name": "Peek",
@@ -572,7 +572,7 @@
     {
      "name": "LadyEight",
      "className": "Ranged",
-     "specName": "Frost",
+     "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
      "position": 25,
@@ -609,7 +609,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798144927029,
+    "at": 1798150733088,
     "slots": [
      {
       "name": "Peek",
@@ -695,7 +695,7 @@
       "name": "LadyEight",
       "g": 3,
       "s": 1,
-      "spec": "Frost",
+      "spec": "Fire",
       "role": "Ranged",
       "cf": ""
      },
@@ -1287,7 +1287,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798120548,
+   "lastUpdated": 1798150640,
    "signUps": [
     {
      "name": "Peek",
@@ -1434,8 +1434,8 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 5,
-    "at": 1798120548475,
+    "groups": 3,
+    "at": 1798150640523,
     "slots": [
      {
       "name": "Peek",
@@ -1553,7 +1553,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798142567,
+   "lastUpdated": 1798150612,
    "signUps": [
     {
      "name": "Semi",
@@ -1673,9 +1673,17 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 5,
-    "at": 1798142567861,
+    "groups": 3,
+    "at": 1798150612239,
     "slots": [
+     {
+      "name": "Jibbling",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
      {
       "name": "Hydred",
       "g": 1,
@@ -2214,5 +2222,5 @@
    ]
   }
  ],
- "updated": 1798145114
+ "updated": 1798150814
 }
