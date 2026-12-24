@@ -810,8 +810,8 @@
    "leaderName": "Zerxy (Lawd)",
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798076137,
+   "color": "255,0,0",
+   "lastUpdated": 1798081209,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3006,5 +3006,5 @@
    ]
   }
  ],
- "updated": 1798080315
+ "updated": 1798081215
 }
