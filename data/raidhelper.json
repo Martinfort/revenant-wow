@@ -1855,7 +1855,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798073030,
+   "lastUpdated": 1798073428,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1885,21 +1885,12 @@
      "entryTime": 1797979824
     },
     {
-     "name": "Deanzo",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1797980150
-    },
-    {
      "name": "Jeffy Sprinkles",
      "className": "Ranged",
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1797980173
     },
     {
@@ -1908,7 +1899,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1797981779
     },
     {
@@ -1917,7 +1908,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1797982292
     },
     {
@@ -1926,15 +1917,22 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1798054455
     },
     {
      "name": "Bison",
      "className": "Absence",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1798073030
+    },
+    {
+     "name": "Deanzo",
+     "className": "Absence",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798073428
     }
    ]
   },
@@ -2958,5 +2956,5 @@
    ]
   }
  ],
- "updated": 1798073115
+ "updated": 1798073716
 }
