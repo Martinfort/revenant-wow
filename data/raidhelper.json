@@ -1544,7 +1544,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798132973,
+   "lastUpdated": 1798142567,
    "signUps": [
     {
      "name": "Semi",
@@ -1651,12 +1651,21 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1798125681
+    },
+    {
+     "name": "Jibbling",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1798142567
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798132973740,
+    "at": 1798142567861,
     "slots": [
      {
       "name": "Hydred",
@@ -2196,5 +2205,5 @@
    ]
   }
  ],
- "updated": 1798133114
+ "updated": 1798142714
 }
