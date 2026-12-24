@@ -2964,7 +2964,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798090935,
+   "lastUpdated": 1798093618,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2983,6 +2983,15 @@
      "status": "primary",
      "position": 2,
      "entryTime": 1798090935
+    },
+    {
+     "name": "Moopain",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798093618
     }
    ]
   },
@@ -3090,5 +3099,5 @@
    ]
   }
  ],
- "updated": 1798092016
+ "updated": 1798093817
 }
