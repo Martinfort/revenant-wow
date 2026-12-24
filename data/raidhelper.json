@@ -2957,6 +2957,29 @@
    ]
   },
   {
+   "id": "1585528347201634305",
+   "title": "Barrows so deeps",
+   "description": "right after ony",
+   "startTime": 1798686000,
+   "endTime": 1798686000,
+   "leaderName": "Zerxy (Lawd)",
+   "channelName": "zerxspeed-barrowdeeps-10pm",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798089836,
+   "signUps": [
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1798089836
+    }
+   ]
+  },
+  {
    "id": "1573864113795371070",
    "title": "The Iron Bridge - PvP Event 20v20",
    "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
@@ -3060,5 +3083,5 @@
    ]
   }
  ],
- "updated": 1798088715
+ "updated": 1798089917
 }
