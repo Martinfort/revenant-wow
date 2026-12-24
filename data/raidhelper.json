@@ -2597,7 +2597,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798071730,
+   "lastUpdated": 1798075499,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2686,6 +2686,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1798071730
+    },
+    {
+     "name": "Wade Turtle",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798075499
     }
    ]
   },
@@ -2958,5 +2967,5 @@
    ]
   }
  ],
- "updated": 1798074915
+ "updated": 1798075515
 }
