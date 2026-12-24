@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798076865,
+   "lastUpdated": 1798077230,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -500,7 +500,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798076865913,
+    "at": 1798077230019,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -647,14 +647,6 @@
       "cf": "c"
      },
      {
-      "name": "Bumbummilk",
-      "g": 4,
-      "s": 4,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
       "name": "Varcoo",
       "g": 4,
       "s": 5,
@@ -773,14 +765,6 @@
       "spec": "Arcane",
       "role": "Ranged",
       "cf": "c"
-     },
-     {
-      "name": "Blink Lesnar",
-      "g": 8,
-      "s": 1,
-      "spec": "Arcane",
-      "role": "Ranged",
-      "cf": ""
      },
      {
       "name": "DejaVudu",
@@ -1891,7 +1875,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798074101,
+   "lastUpdated": 1798077048,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1971,6 +1955,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798074101
+    },
+    {
+     "name": "moby extra",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798077048
     }
    ]
   },
@@ -1983,7 +1976,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798071360,
+   "lastUpdated": 1798077090,
    "signUps": [
     {
      "name": "Peek",
@@ -2284,6 +2277,15 @@
      "status": "primary",
      "position": 34,
      "entryTime": 1798071360
+    },
+    {
+     "name": "Moklocke",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 35,
+     "entryTime": 1798077090
     }
    ]
   },
@@ -3012,5 +3014,5 @@
    ]
   }
  ],
- "updated": 1798077015
+ "updated": 1798077315
 }
