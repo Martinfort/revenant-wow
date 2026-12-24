@@ -2546,7 +2546,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798060545,
+   "lastUpdated": 1798081288,
    "signUps": [
     {
      "name": "Semi",
@@ -2615,6 +2615,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798060545
+    },
+    {
+     "name": "Moshcraft (Shooty)",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798081288
     }
    ]
   },
@@ -3006,5 +3015,5 @@
    ]
   }
  ],
- "updated": 1798081215
+ "updated": 1798081515
 }
