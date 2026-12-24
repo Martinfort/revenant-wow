@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798067893,
+   "lastUpdated": 1798071594,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -464,7 +464,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798067893869,
+    "at": 1798071594161,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -776,7 +776,7 @@
       "s": 5,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -791,7 +791,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798071292,
+   "lastUpdated": 1798071319,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -997,94 +997,7 @@
      "position": 23,
      "entryTime": 1798068766
     }
-   ],
-   "comp": {
-    "bench": 0,
-    "groups": 5,
-    "at": 1798071292290,
-    "slots": [
-     {
-      "name": "Zerxy (Lawd)",
-      "g": 1,
-      "s": 1,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Moopain",
-      "g": 1,
-      "s": 2,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "SPEED",
-      "g": 1,
-      "s": 3,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Bluejay Dread",
-      "g": 1,
-      "s": 4,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Junginator",
-      "g": 1,
-      "s": 5,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "juug alot",
-      "g": 2,
-      "s": 1,
-      "spec": "Assassination",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Dammit Jimmy",
-      "g": 2,
-      "s": 2,
-      "spec": "Beastmastery",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Mighty Boosh",
-      "g": 2,
-      "s": 3,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Dillinger Escapeplan",
-      "g": 2,
-      "s": 4,
-      "spec": "Holy",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Voy Danlite",
-      "g": 2,
-      "s": 5,
-      "spec": "Shadow",
-      "role": "Ranged",
-      "cf": "c"
-     }
-    ]
-   }
+   ]
   },
   {
    "id": "1583826047277731962",
@@ -2027,7 +1940,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798065968,
+   "lastUpdated": 1798071360,
    "signUps": [
     {
      "name": "Peek",
@@ -2303,21 +2216,12 @@
      "entryTime": 1798056797
     },
     {
-     "name": "Blink Lesnar",
-     "className": "Ranged",
-     "specName": "Arcane",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 32,
-     "entryTime": 1798058656
-    },
-    {
      "name": "Hans Moleman",
      "className": "Melee",
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1798061320
     },
     {
@@ -2326,8 +2230,17 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1798065968
+    },
+    {
+     "name": "Blink Lesnar",
+     "className": "Ranged",
+     "specName": "Arcane",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 34,
+     "entryTime": 1798071360
     }
    ]
   },
@@ -3029,5 +2942,5 @@
    ]
   }
  ],
- "updated": 1798071315
+ "updated": 1798071615
 }
