@@ -10,8 +10,8 @@
    "leaderName": "Daddy \"Little Spoon\" Dalian",
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798077230,
+   "color": "255,0,0",
+   "lastUpdated": 1798077610,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -500,7 +500,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798077230019,
+    "at": 1798077610213,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -583,14 +583,6 @@
       "cf": "c"
      },
      {
-      "name": "Apothekary Maomao",
-      "g": 3,
-      "s": 1,
-      "spec": "Shadow",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
       "name": "Anti/Furinex/Mageulook",
       "g": 3,
       "s": 2,
@@ -645,6 +637,14 @@
       "spec": "Retribution",
       "role": "Melee",
       "cf": "c"
+     },
+     {
+      "name": "GunJammer",
+      "g": 4,
+      "s": 4,
+      "spec": "Elemental",
+      "role": "Ranged",
+      "cf": ""
      },
      {
       "name": "Varcoo",
@@ -3014,5 +3014,5 @@
    ]
   }
  ],
- "updated": 1798077315
+ "updated": 1798077615
 }
