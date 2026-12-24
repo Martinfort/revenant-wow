@@ -1379,7 +1379,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798084196,
+   "lastUpdated": 1798091709,
    "signUps": [
     {
      "name": "Peek",
@@ -1636,7 +1636,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798084196763,
+    "at": 1798091709584,
     "slots": [
      {
       "name": "Peek",
@@ -3090,5 +3090,5 @@
    ]
   }
  ],
- "updated": 1798091417
+ "updated": 1798092016
 }
