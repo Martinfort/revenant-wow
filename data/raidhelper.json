@@ -2964,7 +2964,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798116101,
+   "lastUpdated": 1798118352,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3001,6 +3001,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1798116101
+    },
+    {
+     "name": "Dillinger Escapeplan",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798118352
     }
    ]
   },
@@ -3108,5 +3117,5 @@
    ]
   }
  ],
- "updated": 1798116316
+ "updated": 1798118416
 }
