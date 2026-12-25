@@ -2402,7 +2402,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798185488,
+   "lastUpdated": 1798206648,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2466,6 +2466,15 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1798185488
+    },
+    {
+     "name": "Ragemachinee/JuJuJunkie",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798206648
     }
    ]
   },
@@ -2573,5 +2582,5 @@
    ]
   }
  ],
- "updated": 1798202415
+ "updated": 1798206916
 }
