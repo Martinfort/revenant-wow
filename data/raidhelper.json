@@ -949,7 +949,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798152839,
+   "lastUpdated": 1798185291,
    "signUps": [
     {
      "name": "Peek",
@@ -1278,7 +1278,286 @@
      "position": 37,
      "entryTime": 1798152839
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 10,
+    "at": 1798185291039,
+    "slots": [
+     {
+      "name": "Peek",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Duffman",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Birubiru",
+      "g": 1,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "ShamaMaamu",
+      "g": 1,
+      "s": 4,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Katsu",
+      "g": 1,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Peptide Respecter",
+      "g": 2,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Moopain",
+      "g": 2,
+      "s": 2,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Moklocke",
+      "g": 2,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Zuriel",
+      "g": 2,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Demon/Mooanu",
+      "g": 2,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Hans Moleman",
+      "g": 3,
+      "s": 1,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Jibbling",
+      "g": 3,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Drak",
+      "g": 3,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Chillidog Xx",
+      "g": 3,
+      "s": 4,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Junginator",
+      "g": 3,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Ronny Ruckboots",
+      "g": 4,
+      "s": 1,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Cades",
+      "g": 4,
+      "s": 2,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 4,
+      "s": 3,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Middleman",
+      "g": 4,
+      "s": 4,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Zenith Passage",
+      "g": 4,
+      "s": 5,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Hydred",
+      "g": 5,
+      "s": 1,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "LadyEight",
+      "g": 5,
+      "s": 2,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Froggy",
+      "g": 5,
+      "s": 3,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Madazz",
+      "g": 5,
+      "s": 4,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Zlappinz Xeekz",
+      "g": 5,
+      "s": 5,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Gladstone -  'Buttons'",
+      "g": 6,
+      "s": 1,
+      "spec": "Balance",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Kal",
+      "g": 6,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Shaedow",
+      "g": 6,
+      "s": 3,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Trollanda (Savage)",
+      "g": 7,
+      "s": 1,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Daddy Moo",
+      "g": 7,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Uncle Wally/Skudush",
+      "g": 7,
+      "s": 3,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "WhoAteMyPoptarts",
+      "g": 8,
+      "s": 1,
+      "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Semi",
+      "g": 8,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Mace",
+      "g": 8,
+      "s": 3,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1585072170869063864",
@@ -1289,7 +1568,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798172602,
+   "lastUpdated": 1798185127,
    "signUps": [
     {
      "name": "Peek",
@@ -1437,7 +1716,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798172602197,
+    "at": 1798185127074,
     "slots": [
      {
       "name": "Peek",
@@ -1542,6 +1821,22 @@
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": "c"
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 3,
+      "s": 4,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Drak",
+      "g": 3,
+      "s": 5,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
      }
     ]
    }
@@ -2260,5 +2555,5 @@
    ]
   }
  ],
- "updated": 1798181415
+ "updated": 1798185315
 }
