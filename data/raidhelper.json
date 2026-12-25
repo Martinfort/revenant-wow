@@ -2201,7 +2201,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798202307,
+   "lastUpdated": 1798217856,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2398,6 +2398,15 @@
      "status": "primary",
      "position": 22,
      "entryTime": 1798202307
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 23,
+     "entryTime": 1798217805
     }
    ]
   },
@@ -2591,5 +2600,5 @@
    ]
   }
  ],
- "updated": 1798217716
+ "updated": 1798218029
 }
