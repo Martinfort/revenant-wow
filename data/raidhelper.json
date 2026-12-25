@@ -352,7 +352,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798225430,
+   "lastUpdated": 1798227366,
    "signUps": [
     {
      "name": "Peek",
@@ -609,7 +609,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798225430498,
+    "at": 1798227366866,
     "slots": [
      {
       "name": "Peek",
@@ -668,12 +668,12 @@
       "cf": "c"
      },
      {
-      "name": "Tank Zynatra",
+      "name": "Varcoo",
       "g": 2,
       "s": 3,
-      "spec": "Subtlety",
+      "spec": "Combat",
       "role": "Melee",
-      "cf": "x"
+      "cf": ""
      },
      {
       "name": "Toasty Tofu",
@@ -828,12 +828,12 @@
       "cf": "c"
      },
      {
-      "name": "Varcoo",
+      "name": "Tank Zynatra",
       "g": 6,
-      "s": 3,
-      "spec": "Combat",
+      "s": 4,
+      "spec": "Subtlety",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      }
     ]
    }
@@ -2618,5 +2618,5 @@
    ]
   }
  ],
- "updated": 1798226714
+ "updated": 1798227614
 }
