@@ -848,7 +848,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798077048,
+   "lastUpdated": 1798240711,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -938,7 +938,62 @@
      "position": 10,
      "entryTime": 1798077048
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1798240711073,
+    "slots": [
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Zenith Passage",
+      "g": 1,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Kiumo",
+      "g": 1,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "DejaVudu",
+      "g": 2,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "SquishDG",
+      "g": 2,
+      "s": 2,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Jeffy Sprinkles",
+      "g": 2,
+      "s": 3,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1585071834095812639",
@@ -2618,5 +2673,5 @@
    ]
   }
  ],
- "updated": 1798227614
+ "updated": 1798240814
 }
