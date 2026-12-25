@@ -848,7 +848,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798241159,
+   "lastUpdated": 1798242009,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -942,7 +942,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798241159664,
+    "at": 1798242009362,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -982,7 +982,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "SquishDG",
@@ -2681,5 +2681,5 @@
    ]
   }
  ],
- "updated": 1798241414
+ "updated": 1798242015
 }
