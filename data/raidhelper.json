@@ -1897,7 +1897,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798179009,
+   "lastUpdated": 1798181124,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2076,6 +2076,15 @@
      "status": "primary",
      "position": 20,
      "entryTime": 1798179009
+    },
+    {
+     "name": "Chillidog Xx",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1798181124
     }
    ]
   },
@@ -2251,5 +2260,5 @@
    ]
   }
  ],
- "updated": 1798179317
+ "updated": 1798181415
 }
