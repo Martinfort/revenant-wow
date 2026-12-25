@@ -949,7 +949,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798185291,
+   "lastUpdated": 1798185342,
    "signUps": [
     {
      "name": "Peek",
@@ -1282,7 +1282,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798185291039,
+    "at": 1798185342213,
     "slots": [
      {
       "name": "Peek",
@@ -1381,10 +1381,10 @@
       "cf": ""
      },
      {
-      "name": "Drak",
+      "name": "Hydred",
       "g": 3,
       "s": 3,
-      "spec": "Retribution",
+      "spec": "Assassination",
       "role": "Melee",
       "cf": ""
      },
@@ -1445,10 +1445,10 @@
       "cf": ""
      },
      {
-      "name": "Hydred",
+      "name": "Drak",
       "g": 5,
       "s": 1,
-      "spec": "Assassination",
+      "spec": "Retribution",
       "role": "Melee",
       "cf": ""
      },
@@ -1493,7 +1493,7 @@
       "cf": ""
      },
      {
-      "name": "Kal",
+      "name": "Shaedow",
       "g": 6,
       "s": 2,
       "spec": "Affliction",
@@ -1501,7 +1501,7 @@
       "cf": ""
      },
      {
-      "name": "Shaedow",
+      "name": "Kal",
       "g": 6,
       "s": 3,
       "spec": "Affliction",
@@ -2393,7 +2393,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798169994,
+   "lastUpdated": 1798185488,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2448,6 +2448,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1798169994
+    },
+    {
+     "name": "Mighty Boosh",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798185488
     }
    ]
   },
@@ -2555,5 +2564,5 @@
    ]
   }
  ],
- "updated": 1798185315
+ "updated": 1798185615
 }
