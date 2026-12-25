@@ -352,7 +352,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798154662,
+   "lastUpdated": 1798225430,
    "signUps": [
     {
      "name": "Peek",
@@ -609,7 +609,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798154662645,
+    "at": 1798225430498,
     "slots": [
      {
       "name": "Peek",
@@ -673,7 +673,7 @@
       "s": 3,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      },
      {
       "name": "Toasty Tofu",
@@ -2609,5 +2609,5 @@
    ]
   }
  ],
- "updated": 1798223414
+ "updated": 1798225514
 }
