@@ -1897,7 +1897,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798178879,
+   "lastUpdated": 1798179009,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2067,6 +2067,15 @@
      "status": "primary",
      "position": 19,
      "entryTime": 1798178879
+    },
+    {
+     "name": "Voy Danlite",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1798179009
     }
    ]
   },
@@ -2242,5 +2251,5 @@
    ]
   }
  ],
- "updated": 1798179015
+ "updated": 1798179317
 }
