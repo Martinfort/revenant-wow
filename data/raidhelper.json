@@ -1897,7 +1897,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798076961,
+   "lastUpdated": 1798178879,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2058,6 +2058,15 @@
      "status": "primary",
      "position": 18,
      "entryTime": 1798076961
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1798178879
     }
    ]
   },
@@ -2233,5 +2242,5 @@
    ]
   }
  ],
- "updated": 1798172714
+ "updated": 1798179015
 }
