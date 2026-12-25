@@ -10,8 +10,8 @@
    "leaderName": "Mareeza",
    "channelName": "mareeza-test-ignore",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1797993293,
+   "color": "255,0,0",
+   "lastUpdated": 1798207202,
    "signUps": [
     {
      "name": "Mareeza",
@@ -26,7 +26,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1797993293455,
+    "at": 1798207202213,
     "slots": [
      {
       "name": "Assassination",
@@ -1850,7 +1850,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798193585,
+   "lastUpdated": 1798207029,
    "signUps": [
     {
      "name": "Semi",
@@ -1971,7 +1971,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798193585080,
+    "at": 1798207029640,
     "slots": [
      {
       "name": "Jibbling",
@@ -2043,7 +2043,7 @@
       "s": 5,
       "spec": "Elemental",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Anti/Furinex/Mageulook",
@@ -2582,5 +2582,5 @@
    ]
   }
  ],
- "updated": 1798206916
+ "updated": 1798207216
 }
