@@ -1859,7 +1859,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798207029,
+   "lastUpdated": 1798221712,
    "signUps": [
     {
      "name": "Semi",
@@ -1980,7 +1980,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798207029640,
+    "at": 1798221712056,
     "slots": [
      {
       "name": "Jibbling",
@@ -2020,7 +2020,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DejaVudu",
@@ -2600,5 +2600,5 @@
    ]
   }
  ],
- "updated": 1798218029
+ "updated": 1798221914
 }
