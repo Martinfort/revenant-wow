@@ -2071,7 +2071,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798118352,
+   "lastUpdated": 1798169994,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2117,6 +2117,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798118352
+    },
+    {
+     "name": "Mike Kielbasa",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798169994
     }
    ]
   },
@@ -2224,5 +2233,5 @@
    ]
   }
  ],
- "updated": 1798158314
+ "updated": 1798170014
 }
