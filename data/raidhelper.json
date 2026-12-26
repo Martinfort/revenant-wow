@@ -10,7 +10,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798301860,
+   "lastUpdated": 1798317312,
    "signUps": [
     {
      "name": "Peek",
@@ -294,7 +294,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798301860927,
+    "at": 1798317312516,
     "slots": [
      {
       "name": "Peek",
@@ -454,7 +454,7 @@
       "s": 5,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zuriel",
@@ -3246,5 +3246,5 @@
    ]
   }
  ],
- "updated": 1798316116
+ "updated": 1798317616
 }
