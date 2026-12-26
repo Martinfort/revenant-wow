@@ -757,7 +757,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798325960,
+   "lastUpdated": 1798327797,
    "signUps": [
     {
      "name": "Peek",
@@ -832,21 +832,12 @@
      "entryTime": 1797982865
     },
     {
-     "name": "Froggy",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1797984289
-    },
-    {
      "name": "Birubiru",
      "className": "Melee",
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1797986510
     },
     {
@@ -855,7 +846,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1797986895
     },
     {
@@ -864,7 +855,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1797987279
     },
     {
@@ -873,7 +864,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1797987295
     },
     {
@@ -882,7 +873,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1797987678
     },
     {
@@ -891,7 +882,7 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1797988454
     },
     {
@@ -900,7 +891,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1797989095
     },
     {
@@ -909,7 +900,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1797989798
     },
     {
@@ -918,7 +909,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1797991188
     },
     {
@@ -927,7 +918,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1797991773
     },
     {
@@ -936,7 +927,7 @@
      "specName": "Assassination",
      "roleName": "Dps",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1798004197
     },
     {
@@ -945,7 +936,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1798006974
     },
     {
@@ -954,7 +945,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1798010803
     },
     {
@@ -963,7 +954,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1798029486
     },
     {
@@ -972,7 +963,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1798035132
     },
     {
@@ -981,7 +972,7 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1798042957
     },
     {
@@ -990,14 +981,14 @@
      "specName": "Discipline",
      "roleName": "Healers",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1798045563
     },
     {
      "name": "Beeru",
      "className": "Absence",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1798052103
     },
     {
@@ -1006,14 +997,14 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1798055950
     },
     {
      "name": "Synex",
      "className": "Absence",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1798056797
     },
     {
@@ -1022,7 +1013,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1798061320
     },
     {
@@ -1031,7 +1022,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1798077090
     },
     {
@@ -1040,7 +1031,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1798077819
     },
     {
@@ -1049,14 +1040,14 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1798088528
     },
     {
      "name": "Blink Lesnar",
      "className": "Absence",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1798091209
     },
     {
@@ -1065,7 +1056,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1798144931
     },
     {
@@ -1074,7 +1065,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1798217643
     },
     {
@@ -1083,7 +1074,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1798223290
     },
     {
@@ -1092,7 +1083,7 @@
      "specName": "Feral",
      "roleName": "Dps",
      "status": "primary",
-     "position": 38,
+     "position": 37,
      "entryTime": 1798250267
     },
     {
@@ -1101,7 +1092,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 39,
+     "position": 38,
      "entryTime": 1798294702
     },
     {
@@ -1110,7 +1101,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 40,
+     "position": 39,
      "entryTime": 1798301193
     },
     {
@@ -1119,14 +1110,14 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 41,
+     "position": 40,
      "entryTime": 1798307157
     },
     {
      "name": "Zuriel",
      "className": "Absence",
      "status": "primary",
-     "position": 42,
+     "position": 41,
      "entryTime": 1798307616
     },
     {
@@ -1135,7 +1126,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 43,
+     "position": 42,
      "entryTime": 1798324184
     },
     {
@@ -1144,14 +1135,23 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 44,
+     "position": 43,
      "entryTime": 1798325781
+    },
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 44,
+     "entryTime": 1798327796
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798325960130,
+    "at": 1798327797070,
     "slots": [
      {
       "name": "Peek",
@@ -3321,5 +3321,5 @@
    ]
   }
  ],
- "updated": 1798326616
+ "updated": 1798327816
 }
