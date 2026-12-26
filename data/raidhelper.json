@@ -1692,7 +1692,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798311903,
+   "lastUpdated": 1798311926,
    "signUps": [
     {
      "name": "Semi",
@@ -1831,13 +1831,21 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798311903410,
+    "at": 1798311926668,
     "slots": [
      {
       "name": "Jibbling",
       "g": 1,
       "s": 1,
       "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Ronny Ruckboots",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection",
       "role": "Tank",
       "cf": ""
      },
@@ -3211,5 +3219,5 @@
    ]
   }
  ],
- "updated": 1798311916
+ "updated": 1798312216
 }
