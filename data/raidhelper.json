@@ -2193,6 +2193,397 @@
    ]
   },
   {
+   "id": "1581523124900335617",
+   "title": "Dalian - 40man Onyxia",
+   "description": "Bring consumes/flasks, enchanted gear, and try and be pre-bis. I will start inspecting gear. We will be doing 1SR for this fight and they are HIDDEN. Make sure to get your 1SR done.",
+   "startTime": 1798682400,
+   "endTime": 1798682400,
+   "leaderName": "Daddy \"Little Spoon\" Dalian",
+   "channelName": "dalian-40man-onyxia",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798253109,
+   "signUps": [
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797739295
+    }
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 8,
+    "at": 1798253109431,
+    "slots": [
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Zerxy (Lawd)",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Uncle Gloom",
+      "g": 1,
+      "s": 3,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Emerge",
+      "g": 1,
+      "s": 4,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Absaloom",
+      "g": 1,
+      "s": 5,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Moopain",
+      "g": 2,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Søsørry",
+      "g": 2,
+      "s": 2,
+      "spec": "Guardian",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Sankura Elite",
+      "g": 2,
+      "s": 3,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Anti/Furinex/Mageulook",
+      "g": 2,
+      "s": 4,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Hellproof Xx",
+      "g": 2,
+      "s": 5,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Zenith Passage",
+      "g": 3,
+      "s": 1,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Drak",
+      "g": 3,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Jersey Jerry",
+      "g": 3,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Beeru",
+      "g": 3,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Bumbummilk",
+      "g": 3,
+      "s": 5,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Udder Bastardo",
+      "g": 4,
+      "s": 1,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Skyborne Identity",
+      "g": 4,
+      "s": 2,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Wade Turtle",
+      "g": 4,
+      "s": 3,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Mcmoon",
+      "g": 4,
+      "s": 4,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Noxygen",
+      "g": 4,
+      "s": 5,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "moby extra",
+      "g": 5,
+      "s": 1,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "ggnoh",
+      "g": 5,
+      "s": 2,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Meltore",
+      "g": 5,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Varcoo",
+      "g": 5,
+      "s": 4,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Kiumo",
+      "g": 5,
+      "s": 5,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Silho (aka Skusting)",
+      "g": 6,
+      "s": 1,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "juug alot",
+      "g": 6,
+      "s": 2,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Apothekary Maomao",
+      "g": 6,
+      "s": 3,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 6,
+      "s": 4,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Bleedspell",
+      "g": 6,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "DejaVudu",
+      "g": 7,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Sovamere - Pulls Ass",
+      "g": 7,
+      "s": 2,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Moshcraft (Shooty)",
+      "g": 7,
+      "s": 3,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Dammit Jimmy",
+      "g": 7,
+      "s": 4,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Tharo",
+      "g": 7,
+      "s": 5,
+      "spec": "Frost",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "SquishDG",
+      "g": 8,
+      "s": 1,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Daromard",
+      "g": 8,
+      "s": 2,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Blink Lesnar",
+      "g": 8,
+      "s": 3,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "GunJammer",
+      "g": 8,
+      "s": 4,
+      "spec": "Elemental",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Trazyn Infinitus (Halorain)",
+      "g": 8,
+      "s": 5,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "1586213948318027809",
+   "title": "20 man Hyjal - Post-Onyxia",
+   "description": "Knocking this out before New Years Eve! Bring your consumes and please make sure your gear is enchanted. For the love of all that is good, please watch the fights! https://www.youtube.com/watch?v=RKR6pqExohE",
+   "startTime": 1798684200,
+   "endTime": 1798684200,
+   "leaderName": "Daddy \"Little Spoon\" Dalian",
+   "channelName": "dalian-20man-hyjal-after-ony",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798253393,
+   "signUps": [
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1798253283
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1798253378
+    },
+    {
+     "name": "Hydred",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798253393
+    }
+   ]
+  },
+  {
    "id": "1585528347201634305",
    "title": "Barrows so deeps",
    "description": "right after ony",
@@ -2382,5 +2773,5 @@
    ]
   }
  ],
- "updated": 1798252814
+ "updated": 1798253416
 }
