@@ -1931,7 +1931,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798226420,
+   "lastUpdated": 1798243644,
    "signUps": [
     {
      "name": "Semi",
@@ -2061,7 +2061,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798226420398,
+    "at": 1798243644101,
     "slots": [
      {
       "name": "Jibbling",
@@ -2158,6 +2158,14 @@
       "spec": "Retribution",
       "role": "Melee",
       "cf": "x"
+     },
+     {
+      "name": "Matchsticks",
+      "g": 3,
+      "s": 4,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
      }
     ]
    }
@@ -2681,5 +2689,5 @@
    ]
   }
  ],
- "updated": 1798242015
+ "updated": 1798243815
 }
