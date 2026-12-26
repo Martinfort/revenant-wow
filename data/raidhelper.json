@@ -3039,7 +3039,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798311571,
+   "lastUpdated": 1798312829,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3121,6 +3121,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798311571
+    },
+    {
+     "name": "Voy Danlite",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798312829
     }
    ]
   },
@@ -3228,5 +3237,5 @@
    ]
   }
  ],
- "updated": 1798312816
+ "updated": 1798313116
 }
