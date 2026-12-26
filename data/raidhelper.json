@@ -2211,7 +2211,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798253781,
+   "lastUpdated": 1798254601,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2257,12 +2257,30 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798253781
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798254540
+    },
+    {
+     "name": "Noxygen",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798254601
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798253781881,
+    "at": 1798254601733,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2867,5 +2885,5 @@
    ]
   }
  ],
- "updated": 1798254016
+ "updated": 1798254616
 }
