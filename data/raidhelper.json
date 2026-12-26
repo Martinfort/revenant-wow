@@ -848,7 +848,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798248114,
+   "lastUpdated": 1798249084,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -951,7 +951,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798248114611,
+    "at": 1798249084561,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -991,7 +991,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "SquishDG",
@@ -1008,6 +1008,14 @@
       "spec": "Affliction",
       "role": "Ranged",
       "cf": "c"
+     },
+     {
+      "name": "Bem Forever",
+      "g": 2,
+      "s": 4,
+      "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
      }
     ]
    }
@@ -2698,5 +2706,5 @@
    ]
   }
  ],
- "updated": 1798248314
+ "updated": 1798249214
 }
