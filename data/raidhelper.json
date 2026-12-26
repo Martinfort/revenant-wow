@@ -757,7 +757,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798307616,
+   "lastUpdated": 1798323268,
    "signUps": [
     {
      "name": "Peek",
@@ -1133,7 +1133,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798307616019,
+    "at": 1798323268974,
     "slots": [
      {
       "name": "Peek",
@@ -3246,5 +3246,5 @@
    ]
   }
  ],
- "updated": 1798317616
+ "updated": 1798323316
 }
