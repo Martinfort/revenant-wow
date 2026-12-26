@@ -10,7 +10,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798297745,
+   "lastUpdated": 1798298065,
    "signUps": [
     {
      "name": "Peek",
@@ -279,13 +279,13 @@
      "roleName": "Dps",
      "status": "primary",
      "position": 30,
-     "entryTime": 1798297137
+     "entryTime": 1798297991
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798297745164,
+    "at": 1798298065432,
     "slots": [
      {
       "name": "Peek",
@@ -3100,5 +3100,5 @@
    ]
   }
  ],
- "updated": 1798297816
+ "updated": 1798298116
 }
