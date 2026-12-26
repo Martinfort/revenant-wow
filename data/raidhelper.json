@@ -757,7 +757,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798323268,
+   "lastUpdated": 1798323475,
    "signUps": [
     {
      "name": "Peek",
@@ -1133,7 +1133,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798323268974,
+    "at": 1798323475736,
     "slots": [
      {
       "name": "Peek",
@@ -1280,10 +1280,10 @@
       "cf": ""
      },
      {
-      "name": "Middleman",
+      "name": "ggnoh",
       "g": 4,
       "s": 4,
-      "spec": "Combat",
+      "spec": "Enhancement",
       "role": "Melee",
       "cf": ""
      },
@@ -1304,35 +1304,35 @@
       "cf": ""
      },
      {
-      "name": "LadyEight",
+      "name": "Udder Bastardo",
       "g": 5,
       "s": 2,
-      "spec": "Fire",
-      "role": "Ranged",
+      "spec": "Fury",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Froggy",
+      "name": "Bison",
       "g": 5,
       "s": 3,
-      "spec": "Demonology",
-      "role": "Ranged",
+      "spec": "Feral",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Madazz",
+      "name": "Diesal",
       "g": 5,
       "s": 4,
-      "spec": "Beastmastery",
-      "role": "Ranged",
+      "spec": "Subtlety",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Zlappinz Xeekz",
+      "name": "Middleman",
       "g": 5,
       "s": 5,
-      "spec": "Beastmastery",
-      "role": "Ranged",
+      "spec": "Combat",
+      "role": "Melee",
       "cf": ""
      },
      {
@@ -1356,6 +1356,22 @@
       "g": 6,
       "s": 3,
       "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Froggy",
+      "g": 6,
+      "s": 4,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Madazz",
+      "g": 6,
+      "s": 5,
+      "spec": "Beastmastery",
       "role": "Ranged",
       "cf": ""
      },
@@ -1384,6 +1400,14 @@
       "cf": ""
      },
      {
+      "name": "Zlappinz Xeekz",
+      "g": 7,
+      "s": 5,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
       "name": "WhoAteMyPoptarts",
       "g": 8,
       "s": 1,
@@ -1405,6 +1429,22 @@
       "s": 3,
       "spec": "Holy1",
       "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "fuggle",
+      "g": 8,
+      "s": 4,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "LadyEight",
+      "g": 8,
+      "s": 5,
+      "spec": "Fire",
+      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -3246,5 +3286,5 @@
    ]
   }
  ],
- "updated": 1798323316
+ "updated": 1798323616
 }
