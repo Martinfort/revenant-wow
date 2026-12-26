@@ -10,7 +10,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798271184,
+   "lastUpdated": 1798291715,
    "signUps": [
     {
      "name": "Peek",
@@ -276,7 +276,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798271184080,
+    "at": 1798291715459,
     "slots": [
      {
       "name": "Peek",
@@ -333,14 +333,6 @@
       "spec": "Fury",
       "role": "Melee",
       "cf": "c"
-     },
-     {
-      "name": "Varcoo",
-      "g": 2,
-      "s": 3,
-      "spec": "Combat",
-      "role": "Melee",
-      "cf": "x"
      },
      {
       "name": "Toasty Tofu",
@@ -499,6 +491,14 @@
       "g": 6,
       "s": 3,
       "spec": "Subtlety",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Varcoo",
+      "g": 6,
+      "s": 4,
+      "spec": "Combat",
       "role": "Melee",
       "cf": "x"
      }
@@ -3082,5 +3082,5 @@
    ]
   }
  ],
- "updated": 1798281316
+ "updated": 1798291816
 }
