@@ -2210,7 +2210,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798261887,
+   "lastUpdated": 1798262284,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2364,12 +2364,21 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1798261887
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1798262284
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798261887153,
+    "at": 1798262284745,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2704,7 +2713,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798258971,
+   "lastUpdated": 1798262372,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2777,12 +2786,21 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798258971
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798262372
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798258971393,
+    "at": 1798262372774,
     "slots": [
      {
       "name": "Hydred",
@@ -3001,5 +3019,5 @@
    ]
   }
  ],
- "updated": 1798262115
+ "updated": 1798262415
 }
