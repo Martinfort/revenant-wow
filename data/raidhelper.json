@@ -506,7 +506,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798252621,
+   "lastUpdated": 1798253526,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -613,12 +613,21 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1798252621
+    },
+    {
+     "name": "Haliax Stormblessed",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1798253526
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798252621464,
+    "at": 1798253526695,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1624,7 +1633,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798248208,
+   "lastUpdated": 1798253602,
    "signUps": [
     {
      "name": "Semi",
@@ -1754,7 +1763,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798248208884,
+    "at": 1798253602914,
     "slots": [
      {
       "name": "Jibbling",
@@ -1810,7 +1819,7 @@
       "s": 3,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mace",
@@ -2202,7 +2211,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798253109,
+   "lastUpdated": 1798253494,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2212,12 +2221,30 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1797739295
+    },
+    {
+     "name": "Hydred",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1798253489
+    },
+    {
+     "name": "Bison",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798253494
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798253109431,
+    "at": 1798253494898,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2552,7 +2579,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798253393,
+   "lastUpdated": 1798253523,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2580,8 +2607,57 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1798253393
+    },
+    {
+     "name": "Bison",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1798253503
+    },
+    {
+     "name": "Uncle Wally/Skudush",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798253523
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1798253523636,
+    "slots": [
+     {
+      "name": "Hydred",
+      "g": 1,
+      "s": 1,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Jeffy Sprinkles",
+      "g": 1,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 3,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1585528347201634305",
@@ -2773,5 +2849,5 @@
    ]
   }
  ],
- "updated": 1798253416
+ "updated": 1798253716
 }
