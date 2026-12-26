@@ -757,7 +757,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798323475,
+   "lastUpdated": 1798324185,
    "signUps": [
     {
      "name": "Peek",
@@ -1128,12 +1128,21 @@
      "status": "primary",
      "position": 42,
      "entryTime": 1798307616
+    },
+    {
+     "name": "DORGAIN",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 43,
+     "entryTime": 1798324184
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798323475736,
+    "at": 1798324185129,
     "slots": [
      {
       "name": "Peek",
@@ -3286,5 +3295,5 @@
    ]
   }
  ],
- "updated": 1798323616
+ "updated": 1798324216
 }
