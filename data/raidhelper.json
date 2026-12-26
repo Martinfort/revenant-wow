@@ -2060,7 +2060,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798264310,
+   "lastUpdated": 1798311493,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2275,6 +2275,15 @@
      "status": "primary",
      "position": 24,
      "entryTime": 1798264310
+    },
+    {
+     "name": "Dammit Jimmy",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 25,
+     "entryTime": 1798311493
     }
    ]
   },
@@ -2288,7 +2297,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798310265,
+   "lastUpdated": 1798311531,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2513,12 +2522,21 @@
      "status": "primary",
      "position": 25,
      "entryTime": 1798310264
+    },
+    {
+     "name": "Dammit Jimmy",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1798311531
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798310265150,
+    "at": 1798311531203,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3004,7 +3022,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798206648,
+   "lastUpdated": 1798311571,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3077,6 +3095,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798206648
+    },
+    {
+     "name": "Dammit Jimmy",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798311571
     }
    ]
   },
@@ -3184,5 +3211,5 @@
    ]
   }
  ],
- "updated": 1798310416
+ "updated": 1798311616
 }
