@@ -2305,7 +2305,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798311531,
+   "lastUpdated": 1798312705,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2539,12 +2539,21 @@
      "status": "primary",
      "position": 26,
      "entryTime": 1798311531
+    },
+    {
+     "name": "Voy Danlite",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 27,
+     "entryTime": 1798312705
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798311531203,
+    "at": 1798312705890,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3219,5 +3228,5 @@
    ]
   }
  ],
- "updated": 1798312216
+ "updated": 1798312816
 }
