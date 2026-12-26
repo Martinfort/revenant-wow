@@ -2237,7 +2237,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798273513,
+   "lastUpdated": 1798281069,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2418,12 +2418,21 @@
      "status": "primary",
      "position": 20,
      "entryTime": 1798273513
+    },
+    {
+     "name": "Ragemachinee/JuJuJunkie",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1798281069
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798273513659,
+    "at": 1798281069212,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3073,5 +3082,5 @@
    ]
   }
  ],
- "updated": 1798281015
+ "updated": 1798281316
 }
