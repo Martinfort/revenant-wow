@@ -713,7 +713,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798250267,
+   "lastUpdated": 1798294702,
    "signUps": [
     {
      "name": "Peek",
@@ -1068,12 +1068,21 @@
      "status": "primary",
      "position": 40,
      "entryTime": 1798250267
+    },
+    {
+     "name": "fuggle",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 41,
+     "entryTime": 1798294702
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798250267594,
+    "at": 1798294702145,
     "slots": [
      {
       "name": "Peek",
@@ -3082,5 +3091,5 @@
    ]
   }
  ],
- "updated": 1798291816
+ "updated": 1798294816
 }
