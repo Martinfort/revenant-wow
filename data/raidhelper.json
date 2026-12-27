@@ -2289,7 +2289,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798411938,
+   "lastUpdated": 1798412146,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2543,7 +2543,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798411938476,
+    "at": 1798412146305,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2567,7 +2567,7 @@
       "s": 3,
       "spec": "Fury",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zenith Passage",
@@ -3783,5 +3783,5 @@
    ]
   }
  ],
- "updated": 1798412117
+ "updated": 1798412431
 }
