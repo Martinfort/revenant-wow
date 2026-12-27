@@ -798,7 +798,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798343768,
+   "lastUpdated": 1798414001,
    "signUps": [
     {
      "name": "Peek",
@@ -1185,12 +1185,21 @@
      "status": "primary",
      "position": 44,
      "entryTime": 1798343768
+    },
+    {
+     "name": "Emerge",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 45,
+     "entryTime": 1798414000
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798343768403,
+    "at": 1798414001013,
     "slots": [
      {
       "name": "Peek",
@@ -2289,7 +2298,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798413122,
+   "lastUpdated": 1798414038,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2542,7 +2551,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798413122554,
+    "at": 1798414038804,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2686,7 +2695,7 @@
       "s": 3,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bem Forever",
@@ -3798,5 +3807,5 @@
    ]
   }
  ],
- "updated": 1798413316
+ "updated": 1798414216
 }
