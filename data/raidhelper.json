@@ -10,7 +10,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798331021,
+   "lastUpdated": 1798392278,
    "signUps": [
     {
      "name": "Peek",
@@ -293,8 +293,8 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 6,
-    "at": 1798331021197,
+    "groups": 7,
+    "at": 1798392278287,
     "slots": [
      {
       "name": "Peek",
@@ -527,6 +527,22 @@
       "spec": "Combat",
       "role": "Melee",
       "cf": "x"
+     },
+     {
+      "name": "Name Pending",
+      "g": 6,
+      "s": 5,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Corrupt Forsaken",
+      "g": 7,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
      }
     ]
    }
@@ -3432,5 +3448,5 @@
    ]
   }
  ],
- "updated": 1798382718
+ "updated": 1798392316
 }
