@@ -557,7 +557,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798396713,
+   "lastUpdated": 1798397057,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -690,12 +690,21 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1798314039
+    },
+    {
+     "name": "Jaz",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798396846
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798396713822,
+    "at": 1798397057741,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -703,7 +712,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zenith Passage",
@@ -712,6 +721,14 @@
       "spec": "Retribution",
       "role": "Melee",
       "cf": "c"
+     },
+     {
+      "name": "Drak",
+      "g": 1,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
      },
      {
       "name": "moby extra",
@@ -758,6 +775,14 @@
       "g": 2,
       "s": 4,
       "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Jaz",
+      "g": 2,
+      "s": 5,
+      "spec": "Restoration",
       "role": "Healer",
       "cf": ""
      }
@@ -3474,5 +3499,5 @@
    ]
   }
  ],
- "updated": 1798396816
+ "updated": 1798397116
 }
