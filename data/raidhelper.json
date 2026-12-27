@@ -2097,7 +2097,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798411410,
+   "lastUpdated": 1798411580,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2218,7 +2218,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798411410279,
+    "at": 1798411580595,
     "slots": [
      {
       "name": "Tank Zynatra",
@@ -2242,7 +2242,7 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Wade Turtle",
@@ -2289,7 +2289,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798411436,
+   "lastUpdated": 1798411589,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2543,7 +2543,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798411436194,
+    "at": 1798411589363,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2606,6 +2606,14 @@
       "g": 2,
       "s": 3,
       "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Chillidog Xx",
+      "g": 2,
+      "s": 4,
+      "spec": "Feral",
       "role": "Melee",
       "cf": ""
      },
@@ -2710,7 +2718,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798409792,
+   "lastUpdated": 1798411741,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3025,12 +3033,21 @@
      "status": "primary",
      "position": 35,
      "entryTime": 1798409792
+    },
+    {
+     "name": "Daromard",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 36,
+     "entryTime": 1798411741
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798409792337,
+    "at": 1798411741148,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3766,5 +3783,5 @@
    ]
   }
  ],
- "updated": 1798411517
+ "updated": 1798411817
 }
