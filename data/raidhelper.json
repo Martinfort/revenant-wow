@@ -10,7 +10,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798394250,
+   "lastUpdated": 1798400250,
    "signUps": [
     {
      "name": "Peek",
@@ -294,7 +294,7 @@
    "comp": {
     "bench": 0,
     "groups": 7,
-    "at": 1798394250564,
+    "at": 1798400250031,
     "slots": [
      {
       "name": "Peek",
@@ -486,7 +486,7 @@
       "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": "x"
+      "cf": "c"
      },
      {
       "name": "Kiumo",
@@ -557,7 +557,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798397725,
+   "lastUpdated": 1798400280,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -704,7 +704,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798397725214,
+    "at": 1798400280988,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3499,5 +3499,5 @@
    ]
   }
  ],
- "updated": 1798399816
+ "updated": 1798400416
 }
