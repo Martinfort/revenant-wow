@@ -3310,7 +3310,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798312829,
+   "lastUpdated": 1798403438,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3376,21 +3376,12 @@
      "entryTime": 1798185488
     },
     {
-     "name": "Ragemachinee/JuJuJunkie",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1798206648
-    },
-    {
      "name": "Dammit Jimmy",
      "className": "Ranged",
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1798311571
     },
     {
@@ -3399,8 +3390,16 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1798312829
+    },
+    {
+     "name": "Ragemachinee/JuJuJunkie",
+     "className": "Tentative",
+     "specName": "Fury",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798403438
     }
    ]
   },
@@ -3508,5 +3507,5 @@
    ]
   }
  ],
- "updated": 1798400716
+ "updated": 1798403716
 }
