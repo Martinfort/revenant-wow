@@ -2097,7 +2097,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798409633,
+   "lastUpdated": 1798410044,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2195,12 +2195,21 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1798075499
+    },
+    {
+     "name": "Rokthar",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1798410026
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798409633235,
+    "at": 1798410044009,
     "slots": [
      {
       "name": "Tank Zynatra",
@@ -2249,6 +2258,14 @@
       "spec": "Arcane",
       "role": "Ranged",
       "cf": "c"
+     },
+     {
+      "name": "Rokthar",
+      "g": 2,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
      }
     ]
    }
@@ -3581,5 +3598,5 @@
    ]
   }
  ],
- "updated": 1798410016
+ "updated": 1798410316
 }
