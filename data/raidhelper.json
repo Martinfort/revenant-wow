@@ -2143,7 +2143,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798311493,
+   "lastUpdated": 1798337661,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2367,6 +2367,15 @@
      "status": "primary",
      "position": 25,
      "entryTime": 1798311493
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1798337661
     }
    ]
   },
@@ -3346,5 +3355,5 @@
    ]
   }
  ],
- "updated": 1798337116
+ "updated": 1798337716
 }
