@@ -3389,7 +3389,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798407419,
+   "lastUpdated": 1798412707,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3465,9 +3465,9 @@
     },
     {
      "name": "Udder Bastardo",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
      "status": "primary",
      "position": 9,
      "entryTime": 1798262372
@@ -3554,7 +3554,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798407419460,
+    "at": 1798412707742,
     "slots": [
      {
       "name": "Hydred",
@@ -3798,5 +3798,5 @@
    ]
   }
  ],
- "updated": 1798412716
+ "updated": 1798413016
 }
