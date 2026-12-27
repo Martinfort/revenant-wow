@@ -2141,7 +2141,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798347065,
+   "lastUpdated": 1798356355,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2377,12 +2377,10 @@
     },
     {
      "name": "Miss Medic",
-     "className": "Healer",
-     "specName": "Holy",
-     "roleName": "Healers",
+     "className": "Absence",
      "status": "primary",
      "position": 27,
-     "entryTime": 1798347065
+     "entryTime": 1798356355
     }
    ]
   },
@@ -3398,5 +3396,5 @@
    ]
   }
  ],
- "updated": 1798347316
+ "updated": 1798356618
 }
