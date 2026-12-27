@@ -10,7 +10,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798392278,
+   "lastUpdated": 1798394250,
    "signUps": [
     {
      "name": "Peek",
@@ -294,7 +294,7 @@
    "comp": {
     "bench": 0,
     "groups": 7,
-    "at": 1798392278287,
+    "at": 1798394250564,
     "slots": [
      {
       "name": "Peek",
@@ -534,7 +534,7 @@
       "s": 5,
       "spec": "Assassination",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Corrupt Forsaken",
@@ -557,7 +557,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798326350,
+   "lastUpdated": 1798394409,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -695,7 +695,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798326350356,
+    "at": 1798394409091,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -735,7 +735,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "SquishDG",
@@ -1781,7 +1781,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798393026,
+   "lastUpdated": 1798394369,
    "signUps": [
     {
      "name": "Semi",
@@ -1928,8 +1928,8 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 3,
-    "at": 1798393026961,
+    "groups": 4,
+    "at": 1798394369446,
     "slots": [
      {
       "name": "Jibbling",
@@ -1985,7 +1985,7 @@
       "s": 2,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Daddy Moo",
@@ -2010,6 +2010,14 @@
       "spec": "Elemental",
       "role": "Ranged",
       "cf": "c"
+     },
+     {
+      "name": "Froggy",
+      "g": 3,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
      },
      {
       "name": "Semi",
@@ -2419,7 +2427,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798380659,
+   "lastUpdated": 1798394216,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2716,12 +2724,21 @@
      "status": "primary",
      "position": 33,
      "entryTime": 1798380659
+    },
+    {
+     "name": "juug alot",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 34,
+     "entryTime": 1798394205
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798380659898,
+    "at": 1798394216872,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3457,5 +3474,5 @@
    ]
   }
  ],
- "updated": 1798393216
+ "updated": 1798394416
 }
