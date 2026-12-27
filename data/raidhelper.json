@@ -2208,7 +2208,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798356355,
+   "lastUpdated": 1798404065,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2448,6 +2448,15 @@
      "status": "primary",
      "position": 27,
      "entryTime": 1798356355
+    },
+    {
+     "name": "Søsørry",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 28,
+     "entryTime": 1798404065
     }
    ]
   },
@@ -3507,5 +3516,5 @@
    ]
   }
  ],
- "updated": 1798403716
+ "updated": 1798404316
 }
