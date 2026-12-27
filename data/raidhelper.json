@@ -2387,7 +2387,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798343787,
+   "lastUpdated": 1798344550,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2657,12 +2657,21 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1798343787
+    },
+    {
+     "name": "Hellproof Xx",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1798344550
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798343787308,
+    "at": 1798344550560,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2997,7 +3006,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798344047,
+   "lastUpdated": 1798344563,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3129,12 +3138,21 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1798344047
+    },
+    {
+     "name": "Hellproof Xx",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798344563
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798344047980,
+    "at": 1798344563951,
     "slots": [
      {
       "name": "Hydred",
@@ -3371,5 +3389,5 @@
    ]
   }
  ],
- "updated": 1798344316
+ "updated": 1798344616
 }
