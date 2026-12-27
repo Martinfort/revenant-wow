@@ -1781,7 +1781,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798382492,
+   "lastUpdated": 1798393026,
    "signUps": [
     {
      "name": "Semi",
@@ -1915,12 +1915,21 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1798265059
+    },
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798393018
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798382492753,
+    "at": 1798393026961,
     "slots": [
      {
       "name": "Jibbling",
@@ -3448,5 +3457,5 @@
    ]
   }
  ],
- "updated": 1798392316
+ "updated": 1798393216
 }
