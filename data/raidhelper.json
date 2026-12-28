@@ -3305,7 +3305,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798467469,
+   "lastUpdated": 1798467760,
    "signUps": [
     {
      "name": "Peek",
@@ -3554,7 +3554,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798467469368,
+    "at": 1798467760304,
     "slots": [
      {
       "name": "Peek",
@@ -3754,7 +3754,7 @@
       "s": 5,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Froggy",
@@ -3871,5 +3871,5 @@
    ]
   }
  ],
- "updated": 1798467616
+ "updated": 1798467916
 }
