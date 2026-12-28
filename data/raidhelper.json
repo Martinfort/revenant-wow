@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798499228,
+   "lastUpdated": 1798499893,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798499228466,
+    "at": 1798499893099,
     "slots": [
      {
       "name": "Peek",
@@ -791,7 +791,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Ronny Ruckboots",
@@ -3992,5 +3992,5 @@
    ]
   }
  ],
- "updated": 1798499417
+ "updated": 1798500017
 }
