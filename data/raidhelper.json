@@ -2315,7 +2315,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798420248,
+   "lastUpdated": 1798423113,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2563,12 +2563,21 @@
      "status": "primary",
      "position": 28,
      "entryTime": 1798412651
+    },
+    {
+     "name": "Noxygen",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 29,
+     "entryTime": 1798423113
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798420248787,
+    "at": 1798423113667,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3626,7 +3635,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798412483,
+   "lastUpdated": 1798422973,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3724,6 +3733,15 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1798412483
+    },
+    {
+     "name": "Noxygen",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1798422973
     }
    ]
   },
@@ -3831,5 +3849,5 @@
    ]
   }
  ],
- "updated": 1798422916
+ "updated": 1798423216
 }
