@@ -1854,7 +1854,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798498145,
+   "lastUpdated": 1798500770,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2125,7 +2125,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798498145129,
+    "at": 1798500770232,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2285,7 +2285,7 @@
       "s": 5,
       "spec": "Shadow",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -4001,5 +4001,5 @@
    ]
   }
  ],
- "updated": 1798500318
+ "updated": 1798500917
 }
