@@ -3305,7 +3305,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798464785,
+   "lastUpdated": 1798465585,
    "signUps": [
     {
      "name": "Peek",
@@ -3545,7 +3545,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798464785272,
+    "at": 1798465585613,
     "slots": [
      {
       "name": "Peek",
@@ -3561,7 +3561,7 @@
       "s": 2,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Synex",
@@ -3862,5 +3862,5 @@
    ]
   }
  ],
- "updated": 1798464916
+ "updated": 1798465816
 }
