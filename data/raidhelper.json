@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798476714,
+   "lastUpdated": 1798477201,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798476714981,
+    "at": 1798477201424,
     "slots": [
      {
       "name": "Peek",
@@ -847,7 +847,7 @@
       "s": 2,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bison",
@@ -927,7 +927,7 @@
       "s": 2,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Uncle Wally/Skudush",
@@ -951,7 +951,7 @@
       "s": 5,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "WhoAteMyPoptarts",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798476916
+ "updated": 1798477230
 }
