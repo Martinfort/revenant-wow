@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798477972,
+   "lastUpdated": 1798478383,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798477972947,
+    "at": 1798478383115,
     "slots": [
      {
       "name": "Peek",
@@ -1015,7 +1015,7 @@
       "s": 3,
       "spec": "Restoration1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Family Tree",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798478115
+ "updated": 1798478417
 }
