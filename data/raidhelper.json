@@ -557,7 +557,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798407146,
+   "lastUpdated": 1798417124,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -704,7 +704,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798407146792,
+    "at": 1798417124875,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -776,7 +776,7 @@
       "s": 4,
       "spec": "Discipline",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Jaz",
@@ -3807,5 +3807,5 @@
    ]
   }
  ],
- "updated": 1798416616
+ "updated": 1798417216
 }
