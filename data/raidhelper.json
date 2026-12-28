@@ -1833,7 +1833,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798399050,
+   "lastUpdated": 1798444764,
    "signUps": [
     {
      "name": "Semi",
@@ -1981,7 +1981,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798399050701,
+    "at": 1798444764055,
     "slots": [
      {
       "name": "Jibbling",
@@ -3928,5 +3928,5 @@
    ]
   }
  ],
- "updated": 1798442418
+ "updated": 1798444818
 }
