@@ -3287,7 +3287,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798448698,
+   "lastUpdated": 1798448803,
    "signUps": [
     {
      "name": "Peek",
@@ -3518,7 +3518,7 @@
    "comp": {
     "bench": 0,
     "groups": 7,
-    "at": 1798448698224,
+    "at": 1798448803174,
     "slots": [
      {
       "name": "Peek",
@@ -3526,7 +3526,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Duffman",
@@ -3534,7 +3534,7 @@
       "s": 2,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Synex",
@@ -3542,7 +3542,7 @@
       "s": 3,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Katsu",
@@ -3550,7 +3550,7 @@
       "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "ShamaMaamu",
@@ -3558,7 +3558,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Ronny Ruckboots",
@@ -3566,7 +3566,7 @@
       "s": 1,
       "spec": "Fury",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Birubiru",
@@ -3574,7 +3574,7 @@
       "s": 2,
       "spec": "Fury",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "neno",
@@ -3582,7 +3582,7 @@
       "s": 3,
       "spec": "Feral",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Toasty Tofu",
@@ -3590,7 +3590,7 @@
       "s": 4,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Demon/Mooanu",
@@ -3598,7 +3598,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "LadyEight",
@@ -3606,7 +3606,7 @@
       "s": 1,
       "spec": "Fire",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Madazz",
@@ -3614,15 +3614,15 @@
       "s": 2,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Zlappinz Xeekz",
       "g": 3,
       "s": 3,
-      "spec": "Beastmastery",
+      "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Moshcraft (Shooty)",
@@ -3630,7 +3630,7 @@
       "s": 4,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Gladstone -  'Buttons'",
@@ -3638,7 +3638,7 @@
       "s": 5,
       "spec": "Balance",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Trollanda (Savage)",
@@ -3646,7 +3646,7 @@
       "s": 1,
       "spec": "Holy",
       "role": "Healer",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Mace",
@@ -3654,7 +3654,7 @@
       "s": 2,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Daddy Moo",
@@ -3662,7 +3662,7 @@
       "s": 3,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Semi",
@@ -3670,7 +3670,7 @@
       "s": 4,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "DORGAIN",
@@ -3678,15 +3678,15 @@
       "s": 5,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
-      "name": "Zuriel",
+      "name": "Tank Zynatra",
       "g": 5,
       "s": 1,
-      "spec": "Retribution",
+      "spec": "Subtlety",
       "role": "Melee",
-      "cf": "x"
+      "cf": ""
      },
      {
       "name": "Beeru",
@@ -3694,23 +3694,23 @@
       "s": 2,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Bleedspell",
-      "g": 5,
-      "s": 3,
-      "spec": "Marksmanship",
-      "role": "Tentative",
       "cf": ""
      },
      {
-      "name": "Junginator",
+      "name": "Varcoo",
+      "g": 5,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Name Pending",
       "g": 5,
       "s": 4,
-      "spec": "Enhancement",
+      "spec": "Assassination",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Kiumo",
@@ -3718,54 +3718,6 @@
       "s": 5,
       "spec": "Combat",
       "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Froggy",
-      "g": 6,
-      "s": 1,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "x"
-     },
-     {
-      "name": "Deanzo",
-      "g": 6,
-      "s": 2,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Tank Zynatra",
-      "g": 6,
-      "s": 3,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Varcoo",
-      "g": 6,
-      "s": 4,
-      "spec": "Combat",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Name Pending",
-      "g": 6,
-      "s": 5,
-      "spec": "Assassination",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Corrupt Forsaken",
-      "g": 7,
-      "s": 1,
-      "spec": "Demonology",
-      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -3875,5 +3827,5 @@
    ]
   }
  ],
- "updated": 1798448718
+ "updated": 1798449018
 }
