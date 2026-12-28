@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798479331,
+   "lastUpdated": 1798480688,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798479331754,
+    "at": 1798480688762,
     "slots": [
      {
       "name": "Peek",
@@ -783,7 +783,7 @@
       "s": 4,
       "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Junginator",
@@ -919,7 +919,7 @@
       "s": 1,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Daddy Moo",
@@ -1023,7 +1023,7 @@
       "s": 4,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3355,7 +3355,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798479316,
+   "lastUpdated": 1798480714,
    "signUps": [
     {
      "name": "Peek",
@@ -3604,7 +3604,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798479316065,
+    "at": 1798480714992,
     "slots": [
      {
       "name": "Peek",
@@ -3732,7 +3732,7 @@
       "s": 1,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mace",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798479615
+ "updated": 1798480815
 }
