@@ -3287,7 +3287,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798448803,
+   "lastUpdated": 1798449304,
    "signUps": [
     {
      "name": "Peek",
@@ -3513,12 +3513,21 @@
      "status": "primary",
      "position": 25,
      "entryTime": 1798301860
+    },
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1798449288
     }
    ],
    "comp": {
     "bench": 0,
-    "groups": 7,
-    "at": 1798448803174,
+    "groups": 6,
+    "at": 1798449304207,
     "slots": [
      {
       "name": "Peek",
@@ -3526,7 +3535,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Duffman",
@@ -3590,7 +3599,7 @@
       "s": 4,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Demon/Mooanu",
@@ -3719,6 +3728,14 @@
       "spec": "Combat",
       "role": "Melee",
       "cf": ""
+     },
+     {
+      "name": "Froggy",
+      "g": 6,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
      }
     ]
    }
@@ -3827,5 +3844,5 @@
    ]
   }
  ],
- "updated": 1798449018
+ "updated": 1798449318
 }
