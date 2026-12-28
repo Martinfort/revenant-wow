@@ -3314,7 +3314,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798468978,
+   "lastUpdated": 1798470766,
    "signUps": [
     {
      "name": "Peek",
@@ -3563,7 +3563,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798468978668,
+    "at": 1798470766555,
     "slots": [
      {
       "name": "Peek",
@@ -3659,7 +3659,7 @@
       "s": 2,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zlappinz Xeekz",
@@ -3880,5 +3880,5 @@
    ]
   }
  ],
- "updated": 1798469116
+ "updated": 1798470916
 }
