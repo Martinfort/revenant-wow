@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798483609,
+   "lastUpdated": 1798484666,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798483609216,
+    "at": 1798484666732,
     "slots": [
      {
       "name": "Peek",
@@ -815,7 +815,7 @@
       "s": 3,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "ggnoh",
@@ -999,7 +999,7 @@
       "s": 1,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Pooter McSnooter",
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798483815
+ "updated": 1798484715
 }
