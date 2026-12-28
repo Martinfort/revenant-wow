@@ -3296,7 +3296,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798449304,
+   "lastUpdated": 1798454943,
    "signUps": [
     {
      "name": "Peek",
@@ -3536,7 +3536,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798449304207,
+    "at": 1798454943772,
     "slots": [
      {
       "name": "Peek",
@@ -3592,7 +3592,7 @@
       "s": 2,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "neno",
@@ -3853,5 +3853,5 @@
    ]
   }
  ],
- "updated": 1798452918
+ "updated": 1798455018
 }
