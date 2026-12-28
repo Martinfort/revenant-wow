@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798481670,
+   "lastUpdated": 1798481950,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798481670904,
+    "at": 1798481950997,
     "slots": [
      {
       "name": "Peek",
@@ -735,7 +735,7 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zuriel",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798481716
+ "updated": 1798482016
 }
