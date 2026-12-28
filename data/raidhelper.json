@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798478383,
+   "lastUpdated": 1798478690,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798478383115,
+    "at": 1798478690936,
     "slots": [
      {
       "name": "Peek",
@@ -879,7 +879,7 @@
       "s": 1,
       "spec": "Balance",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Shaedow",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798478417
+ "updated": 1798478715
 }
