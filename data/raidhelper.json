@@ -2106,7 +2106,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798418932,
+   "lastUpdated": 1798419977,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2236,7 +2236,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798418932130,
+    "at": 1798419977191,
     "slots": [
      {
       "name": "Tank Zynatra",
@@ -2268,7 +2268,7 @@
       "s": 4,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Madazz",
@@ -3833,5 +3833,5 @@
    ]
   }
  ],
- "updated": 1798419916
+ "updated": 1798420216
 }
