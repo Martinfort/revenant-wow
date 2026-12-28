@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798475996,
+   "lastUpdated": 1798476200,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798475996009,
+    "at": 1798476200779,
     "slots": [
      {
       "name": "Peek",
@@ -679,7 +679,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Duffman",
@@ -903,7 +903,7 @@
       "s": 4,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Madazz",
@@ -935,7 +935,7 @@
       "s": 3,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DORGAIN",
@@ -983,7 +983,7 @@
       "s": 4,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "LadyEight",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798476016
+ "updated": 1798476316
 }
