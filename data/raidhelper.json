@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798476200,
+   "lastUpdated": 1798476455,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798476200779,
+    "at": 1798476455533,
     "slots": [
      {
       "name": "Peek",
@@ -863,7 +863,7 @@
       "s": 4,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Middleman",
@@ -887,7 +887,7 @@
       "s": 2,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Kal",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798476316
+ "updated": 1798476616
 }
