@@ -2324,7 +2324,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798438211,
+   "lastUpdated": 1798442065,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2586,7 +2586,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798438211687,
+    "at": 1798442065541,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2642,7 +2642,7 @@
       "s": 2,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "juug alot",
@@ -3919,5 +3919,5 @@
    ]
   }
  ],
- "updated": 1798438518
+ "updated": 1798442118
 }
