@@ -2315,7 +2315,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798423113,
+   "lastUpdated": 1798425347,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2577,7 +2577,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798423113667,
+    "at": 1798425347614,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2657,7 +2657,7 @@
       "s": 5,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mike Kielbasa",
@@ -3849,5 +3849,5 @@
    ]
   }
  ],
- "updated": 1798424716
+ "updated": 1798425616
 }
