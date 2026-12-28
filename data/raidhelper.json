@@ -3305,7 +3305,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798463309,
+   "lastUpdated": 1798464509,
    "signUps": [
     {
      "name": "Peek",
@@ -3545,7 +3545,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798463309063,
+    "at": 1798464509319,
     "slots": [
      {
       "name": "Peek",
@@ -3705,7 +3705,7 @@
       "s": 5,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tank Zynatra",
@@ -3721,7 +3721,7 @@
       "s": 2,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Varcoo",
@@ -3862,5 +3862,5 @@
    ]
   }
  ],
- "updated": 1798463416
+ "updated": 1798464616
 }
