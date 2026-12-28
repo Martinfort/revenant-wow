@@ -2324,7 +2324,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798425347,
+   "lastUpdated": 1798430156,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2586,7 +2586,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798425347614,
+    "at": 1798430156224,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2761,7 +2761,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798429816,
+   "lastUpdated": 1798430195,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3120,12 +3120,21 @@
      "status": "primary",
      "position": 40,
      "entryTime": 1798429816
+    },
+    {
+     "name": "Aragorn Isildur",
+     "className": "Melee",
+     "specName": "Shockadin",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 41,
+     "entryTime": 1798430195
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798429816692,
+    "at": 1798430195202,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3460,7 +3469,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798429793,
+   "lastUpdated": 1798430188,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3636,12 +3645,21 @@
      "status": "primary",
      "position": 20,
      "entryTime": 1798429779
+    },
+    {
+     "name": "Aragorn Isildur",
+     "className": "Melee",
+     "specName": "Shockadin",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1798430188
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798429793604,
+    "at": 1798430188981,
     "slots": [
      {
       "name": "Hydred",
@@ -3894,5 +3912,5 @@
    ]
   }
  ],
- "updated": 1798430116
+ "updated": 1798430416
 }
