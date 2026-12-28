@@ -3305,7 +3305,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798457319,
+   "lastUpdated": 1798463309,
    "signUps": [
     {
      "name": "Peek",
@@ -3545,7 +3545,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798457319470,
+    "at": 1798463309063,
     "slots": [
      {
       "name": "Peek",
@@ -3649,7 +3649,7 @@
       "s": 3,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moshcraft (Shooty)",
@@ -3862,5 +3862,5 @@
    ]
   }
  ],
- "updated": 1798461016
+ "updated": 1798463416
 }
