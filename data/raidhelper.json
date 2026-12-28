@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798489501,
+   "lastUpdated": 1798489972,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798489501384,
+    "at": 1798489972840,
     "slots": [
      {
       "name": "Peek",
@@ -871,7 +871,7 @@
       "s": 5,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Gladstone -  'Buttons'",
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798489516
+ "updated": 1798490116
 }
