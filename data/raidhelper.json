@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798485679,
+   "lastUpdated": 1798486004,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798485679639,
+    "at": 1798486004232,
     "slots": [
      {
       "name": "Peek",
@@ -695,7 +695,7 @@
       "s": 3,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "ShamaMaamu",
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798485916
+ "updated": 1798486216
 }
