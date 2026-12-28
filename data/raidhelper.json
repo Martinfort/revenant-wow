@@ -2106,7 +2106,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798411580,
+   "lastUpdated": 1798418932,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2222,12 +2222,21 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1798411410
+    },
+    {
+     "name": "neck wizard",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1798418926
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798411580595,
+    "at": 1798418932130,
     "slots": [
      {
       "name": "Tank Zynatra",
@@ -2283,6 +2292,14 @@
       "s": 3,
       "spec": "Restoration",
       "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "neck wizard",
+      "g": 2,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
       "cf": ""
      }
     ]
@@ -3807,5 +3824,5 @@
    ]
   }
  ],
- "updated": 1798417216
+ "updated": 1798419016
 }
