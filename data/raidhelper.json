@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798482962,
+   "lastUpdated": 1798483609,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798482962610,
+    "at": 1798483609216,
     "slots": [
      {
       "name": "Peek",
@@ -719,7 +719,7 @@
       "s": 1,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moopain",
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798483516
+ "updated": 1798483815
 }
