@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798476455,
+   "lastUpdated": 1798476714,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798476455533,
+    "at": 1798476714981,
     "slots": [
      {
       "name": "Peek",
@@ -711,7 +711,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Peptide Respecter",
@@ -895,7 +895,7 @@
       "s": 3,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Froggy",
@@ -1337,7 +1337,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798444764,
+   "lastUpdated": 1798476784,
    "signUps": [
     {
      "name": "Semi",
@@ -1485,7 +1485,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798444764055,
+    "at": 1798476784334,
     "slots": [
      {
       "name": "Jibbling",
@@ -3921,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798476616
+ "updated": 1798476916
 }
