@@ -2274,7 +2274,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798483443,
+   "lastUpdated": 1798484827,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2668,13 +2668,13 @@
      "roleName": "Dps",
      "status": "primary",
      "position": 44,
-     "entryTime": 1798483443
+     "entryTime": 1798484827
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798483443824,
+    "at": 1798484827284,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798484715
+ "updated": 1798485016
 }
