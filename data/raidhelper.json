@@ -2324,7 +2324,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798430156,
+   "lastUpdated": 1798437090,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2586,7 +2586,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798430156224,
+    "at": 1798437090194,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2658,7 +2658,7 @@
       "s": 4,
       "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Dammit Jimmy",
@@ -3469,7 +3469,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798433556,
+   "lastUpdated": 1798437139,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3612,9 +3612,7 @@
     },
     {
      "name": "Chillidog Xx",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
+     "className": "Absence",
      "status": "primary",
      "position": 17,
      "entryTime": 1798357313
@@ -3668,7 +3666,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798433556953,
+    "at": 1798437139472,
     "slots": [
      {
       "name": "Hydred",
@@ -3921,5 +3919,5 @@
    ]
   }
  ],
- "updated": 1798433716
+ "updated": 1798437318
 }
