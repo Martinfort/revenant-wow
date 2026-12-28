@@ -996,7 +996,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798400493,
+   "lastUpdated": 1798452662,
    "signUps": [
     {
      "name": "Peek",
@@ -1148,12 +1148,21 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1798400477
+    },
+    {
+     "name": "neno",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1798452649
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798400493896,
+    "at": 1798452662103,
     "slots": [
      {
       "name": "Peek",
@@ -3844,5 +3853,5 @@
    ]
   }
  ],
- "updated": 1798449318
+ "updated": 1798452918
 }
