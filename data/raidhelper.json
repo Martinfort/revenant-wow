@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798487472,
+   "lastUpdated": 1798488570,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798487472300,
+    "at": 1798488570480,
     "slots": [
      {
       "name": "Peek",
@@ -736,14 +736,6 @@
       "spec": "Combat",
       "role": "Melee",
       "cf": "c"
-     },
-     {
-      "name": "Zuriel",
-      "g": 2,
-      "s": 4,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": ""
      },
      {
       "name": "Demon/Mooanu",
@@ -848,14 +840,6 @@
       "spec": "Fury",
       "role": "Melee",
       "cf": "c"
-     },
-     {
-      "name": "Bison",
-      "g": 5,
-      "s": 3,
-      "spec": "Feral",
-      "role": "Melee",
-      "cf": "x"
      },
      {
       "name": "Diesal",
@@ -1024,6 +1008,22 @@
       "spec": "Restoration",
       "role": "Healer",
       "cf": "c"
+     },
+     {
+      "name": "Zuriel",
+      "g": 10,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Bison",
+      "g": 10,
+      "s": 5,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": "x"
      }
     ]
    }
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798487716
+ "updated": 1798488616
 }
