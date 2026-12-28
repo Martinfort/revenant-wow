@@ -1337,7 +1337,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798476784,
+   "lastUpdated": 1798496109,
    "signUps": [
     {
      "name": "Semi",
@@ -1485,7 +1485,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798476784334,
+    "at": 1798496109419,
     "slots": [
      {
       "name": "Jibbling",
@@ -1508,14 +1508,6 @@
       "g": 1,
       "s": 3,
       "spec": "Assassination",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Anti/Furinex/Mageulook",
-      "g": 1,
-      "s": 4,
-      "spec": "Subtlety",
       "role": "Melee",
       "cf": "c"
      },
@@ -1605,6 +1597,14 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
+      "cf": "x"
+     },
+     {
+      "name": "Anti/Furinex/Mageulook",
+      "g": 4,
+      "s": 2,
+      "spec": "Subtlety",
+      "role": "Melee",
       "cf": "x"
      }
     ]
@@ -3966,5 +3966,5 @@
    ]
   }
  ],
- "updated": 1798495516
+ "updated": 1798496116
 }
