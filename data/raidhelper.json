@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798489092,
+   "lastUpdated": 1798489501,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798489092762,
+    "at": 1798489501384,
     "slots": [
      {
       "name": "Peek",
@@ -735,6 +735,14 @@
       "s": 3,
       "spec": "Combat",
       "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Emerge",
+      "g": 2,
+      "s": 4,
+      "spec": "Protection1",
+      "role": "Tank",
       "cf": "c"
      },
      {
@@ -839,6 +847,14 @@
       "s": 2,
       "spec": "Fury",
       "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Mareeza",
+      "g": 5,
+      "s": 3,
+      "spec": "Restoration1",
+      "role": "Healer",
       "cf": "c"
      },
      {
@@ -978,27 +994,11 @@
       "cf": ""
      },
      {
-      "name": "Emerge",
-      "g": 9,
-      "s": 1,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
       "name": "Pooter McSnooter",
       "g": 9,
       "s": 2,
       "spec": "Combat",
       "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Mareeza",
-      "g": 9,
-      "s": 3,
-      "spec": "Restoration1",
-      "role": "Healer",
       "cf": "c"
      },
      {
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798489216
+ "updated": 1798489516
 }
