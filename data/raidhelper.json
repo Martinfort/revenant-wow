@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798484666,
+   "lastUpdated": 1798485679,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798484666732,
+    "at": 1798485679639,
     "slots": [
      {
       "name": "Peek",
@@ -967,7 +967,7 @@
       "s": 2,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mace",
@@ -3373,7 +3373,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798481656,
+   "lastUpdated": 1798485644,
    "signUps": [
     {
      "name": "Peek",
@@ -3622,7 +3622,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798481656306,
+    "at": 1798485644054,
     "slots": [
      {
       "name": "Peek",
@@ -3774,7 +3774,7 @@
       "s": 4,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DORGAIN",
@@ -3939,5 +3939,5 @@
    ]
   }
  ],
- "updated": 1798485016
+ "updated": 1798485916
 }
