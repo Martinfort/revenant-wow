@@ -3400,7 +3400,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798495284,
+   "lastUpdated": 1798496614,
    "signUps": [
     {
      "name": "Peek",
@@ -3649,7 +3649,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798495284574,
+    "at": 1798496614941,
     "slots": [
      {
       "name": "Peek",
@@ -3729,7 +3729,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "LadyEight",
@@ -3966,5 +3966,5 @@
    ]
   }
  ],
- "updated": 1798496116
+ "updated": 1798496716
 }
