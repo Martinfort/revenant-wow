@@ -3469,7 +3469,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798430188,
+   "lastUpdated": 1798433556,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3654,12 +3654,21 @@
      "status": "primary",
      "position": 21,
      "entryTime": 1798430188
+    },
+    {
+     "name": "Emerge",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 22,
+     "entryTime": 1798433556
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798430188981,
+    "at": 1798433556953,
     "slots": [
      {
       "name": "Hydred",
@@ -3912,5 +3921,5 @@
    ]
   }
  ],
- "updated": 1798433116
+ "updated": 1798433716
 }
