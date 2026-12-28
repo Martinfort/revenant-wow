@@ -2,552 +2,6 @@
  "source": "Raid-Helper",
  "events": [
   {
-   "id": "1584440943774535733",
-   "title": "Peek Hyjal Sunday 10pm EST",
-   "startTime": 1798426800,
-   "endTime": 1798426800,
-   "leaderName": "Peek",
-   "channelName": "peek-hyjal-sun-10pm-est",
-   "templateId": "wowforever",
-   "color": "255,0,0",
-   "lastUpdated": 1798426803,
-   "signUps": [
-    {
-     "name": "Peek",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1797830595
-    },
-    {
-     "name": "DORGAIN",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1797830638
-    },
-    {
-     "name": "Gladstone -  'Buttons'",
-     "className": "Ranged",
-     "specName": "Balance",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 3,
-     "entryTime": 1797830652
-    },
-    {
-     "name": "Duffman",
-     "className": "Tank",
-     "specName": "Protection1",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1797830668
-    },
-    {
-     "name": "Birubiru",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1797830695
-    },
-    {
-     "name": "Madazz",
-     "className": "Ranged",
-     "specName": "Beastmastery",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1797830705
-    },
-    {
-     "name": "Mace",
-     "className": "Healer",
-     "specName": "Holy1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1797831233
-    },
-    {
-     "name": "Toasty Tofu",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1797831683
-    },
-    {
-     "name": "Zlappinz Xeekz",
-     "className": "Ranged",
-     "specName": "Beastmastery",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1797831895
-    },
-    {
-     "name": "Synex",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1797831924
-    },
-    {
-     "name": "Trollanda (Savage)",
-     "className": "Healer",
-     "specName": "Holy",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1797867805
-    },
-    {
-     "name": "Katsu",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1797869046
-    },
-    {
-     "name": "Zuriel",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 13,
-     "entryTime": 1797870093
-    },
-    {
-     "name": "Beeru",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 14,
-     "entryTime": 1797878942
-    },
-    {
-     "name": "ShamaMaamu",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 15,
-     "entryTime": 1797882794
-    },
-    {
-     "name": "Bleedspell",
-     "className": "Tentative",
-     "specName": "Marksmanship",
-     "status": "primary",
-     "position": 16,
-     "entryTime": 1797889451
-    },
-    {
-     "name": "Daddy Moo",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 17,
-     "entryTime": 1797899023
-    },
-    {
-     "name": "Ronny Ruckboots",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 18,
-     "entryTime": 1797902595
-    },
-    {
-     "name": "Demon/Mooanu",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 19,
-     "entryTime": 1797904128
-    },
-    {
-     "name": "Semi",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 20,
-     "entryTime": 1797924709
-    },
-    {
-     "name": "Tank Zynatra",
-     "className": "Melee",
-     "specName": "Subtlety",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 21,
-     "entryTime": 1797926643
-    },
-    {
-     "name": "Junginator",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 22,
-     "entryTime": 1797951178
-    },
-    {
-     "name": "Moshcraft (Shooty)",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 23,
-     "entryTime": 1797951996
-    },
-    {
-     "name": "Kiumo",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 24,
-     "entryTime": 1797966032
-    },
-    {
-     "name": "LadyEight",
-     "className": "Ranged",
-     "specName": "Fire",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 25,
-     "entryTime": 1797966300
-    },
-    {
-     "name": "Varcoo",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 26,
-     "entryTime": 1797983780
-    },
-    {
-     "name": "Froggy",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 27,
-     "entryTime": 1797989746
-    },
-    {
-     "name": "Deanzo",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 28,
-     "entryTime": 1797991256
-    },
-    {
-     "name": "Corrupt Forsaken",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 29,
-     "entryTime": 1798271171
-    },
-    {
-     "name": "neno",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 30,
-     "entryTime": 1798297991
-    },
-    {
-     "name": "Name Pending",
-     "className": "Melee",
-     "specName": "Assassination",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 31,
-     "entryTime": 1798301860
-    }
-   ],
-   "comp": {
-    "bench": 0,
-    "groups": 7,
-    "at": 1798426803195,
-    "slots": [
-     {
-      "name": "Peek",
-      "g": 1,
-      "s": 1,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Duffman",
-      "g": 1,
-      "s": 2,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Synex",
-      "g": 1,
-      "s": 3,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Katsu",
-      "g": 1,
-      "s": 4,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "ShamaMaamu",
-      "g": 1,
-      "s": 5,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Ronny Ruckboots",
-      "g": 2,
-      "s": 1,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Birubiru",
-      "g": 2,
-      "s": 2,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "neno",
-      "g": 2,
-      "s": 3,
-      "spec": "Feral",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Toasty Tofu",
-      "g": 2,
-      "s": 4,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Demon/Mooanu",
-      "g": 2,
-      "s": 5,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "LadyEight",
-      "g": 3,
-      "s": 1,
-      "spec": "Fire",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Madazz",
-      "g": 3,
-      "s": 2,
-      "spec": "Beastmastery",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Zlappinz Xeekz",
-      "g": 3,
-      "s": 3,
-      "spec": "Beastmastery",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Moshcraft (Shooty)",
-      "g": 3,
-      "s": 4,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Gladstone -  'Buttons'",
-      "g": 3,
-      "s": 5,
-      "spec": "Balance",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Trollanda (Savage)",
-      "g": 4,
-      "s": 1,
-      "spec": "Holy",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Mace",
-      "g": 4,
-      "s": 2,
-      "spec": "Holy1",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Daddy Moo",
-      "g": 4,
-      "s": 3,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Semi",
-      "g": 4,
-      "s": 4,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "DORGAIN",
-      "g": 4,
-      "s": 5,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Zuriel",
-      "g": 5,
-      "s": 1,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Beeru",
-      "g": 5,
-      "s": 2,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Bleedspell",
-      "g": 5,
-      "s": 3,
-      "spec": "Marksmanship",
-      "role": "Tentative",
-      "cf": ""
-     },
-     {
-      "name": "Junginator",
-      "g": 5,
-      "s": 4,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Kiumo",
-      "g": 5,
-      "s": 5,
-      "spec": "Combat",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Froggy",
-      "g": 6,
-      "s": 1,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "x"
-     },
-     {
-      "name": "Deanzo",
-      "g": 6,
-      "s": 2,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Tank Zynatra",
-      "g": 6,
-      "s": 3,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Varcoo",
-      "g": 6,
-      "s": 4,
-      "spec": "Combat",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "Name Pending",
-      "g": 6,
-      "s": 5,
-      "spec": "Assassination",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Corrupt Forsaken",
-      "g": 7,
-      "s": 1,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": ""
-     }
-    ]
-   }
-  },
-  {
    "id": "1582594162220339231",
    "title": "Dalian - 10 Man Barrow Deeps Progression",
    "description": "Calling this progression because we're going to focus on progging together, learning, and getting better week over week. Consumes are not mandatory. Please have prebis and your gear enchanted. If you can't afford the big boy enchants, get the second best.",
@@ -3825,6 +3279,499 @@
    ]
   },
   {
+   "id": "1584440943774535733",
+   "title": "Peek Hyjal Sunday 10pm EST",
+   "startTime": 1799031600,
+   "endTime": 1799031600,
+   "leaderName": "Peek",
+   "channelName": "peek-hyjal-sun-10pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798448698,
+   "signUps": [
+    {
+     "name": "Peek",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797830595
+    },
+    {
+     "name": "DORGAIN",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797830638
+    },
+    {
+     "name": "Gladstone -  'Buttons'",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797830652
+    },
+    {
+     "name": "Duffman",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1797830668
+    },
+    {
+     "name": "Birubiru",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1797830695
+    },
+    {
+     "name": "Madazz",
+     "className": "Ranged",
+     "specName": "Beastmastery",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1797830705
+    },
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1797831233
+    },
+    {
+     "name": "Toasty Tofu",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1797831683
+    },
+    {
+     "name": "Zlappinz Xeekz",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1797831895
+    },
+    {
+     "name": "Synex",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1797831924
+    },
+    {
+     "name": "Trollanda (Savage)",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1797867805
+    },
+    {
+     "name": "Katsu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1797869046
+    },
+    {
+     "name": "Beeru",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1797878942
+    },
+    {
+     "name": "ShamaMaamu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1797882794
+    },
+    {
+     "name": "Daddy Moo",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1797899023
+    },
+    {
+     "name": "Ronny Ruckboots",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1797902595
+    },
+    {
+     "name": "Demon/Mooanu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1797904128
+    },
+    {
+     "name": "Semi",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1797924709
+    },
+    {
+     "name": "Tank Zynatra",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1797926643
+    },
+    {
+     "name": "Moshcraft (Shooty)",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1797951996
+    },
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1797966032
+    },
+    {
+     "name": "LadyEight",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 22,
+     "entryTime": 1797966300
+    },
+    {
+     "name": "Varcoo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 23,
+     "entryTime": 1797983780
+    },
+    {
+     "name": "neno",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 24,
+     "entryTime": 1798297991
+    },
+    {
+     "name": "Name Pending",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 25,
+     "entryTime": 1798301860
+    }
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 7,
+    "at": 1798448698224,
+    "slots": [
+     {
+      "name": "Peek",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Duffman",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Synex",
+      "g": 1,
+      "s": 3,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Katsu",
+      "g": 1,
+      "s": 4,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "ShamaMaamu",
+      "g": 1,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Ronny Ruckboots",
+      "g": 2,
+      "s": 1,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Birubiru",
+      "g": 2,
+      "s": 2,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "neno",
+      "g": 2,
+      "s": 3,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Toasty Tofu",
+      "g": 2,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Demon/Mooanu",
+      "g": 2,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "LadyEight",
+      "g": 3,
+      "s": 1,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Madazz",
+      "g": 3,
+      "s": 2,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Zlappinz Xeekz",
+      "g": 3,
+      "s": 3,
+      "spec": "Beastmastery",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Moshcraft (Shooty)",
+      "g": 3,
+      "s": 4,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Gladstone -  'Buttons'",
+      "g": 3,
+      "s": 5,
+      "spec": "Balance",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Trollanda (Savage)",
+      "g": 4,
+      "s": 1,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": "c"
+     },
+     {
+      "name": "Mace",
+      "g": 4,
+      "s": 2,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": "c"
+     },
+     {
+      "name": "Daddy Moo",
+      "g": 4,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": "c"
+     },
+     {
+      "name": "Semi",
+      "g": 4,
+      "s": 4,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": "c"
+     },
+     {
+      "name": "DORGAIN",
+      "g": 4,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Zuriel",
+      "g": 5,
+      "s": 1,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Beeru",
+      "g": 5,
+      "s": 2,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Bleedspell",
+      "g": 5,
+      "s": 3,
+      "spec": "Marksmanship",
+      "role": "Tentative",
+      "cf": ""
+     },
+     {
+      "name": "Junginator",
+      "g": 5,
+      "s": 4,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Kiumo",
+      "g": 5,
+      "s": 5,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Froggy",
+      "g": 6,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": "x"
+     },
+     {
+      "name": "Deanzo",
+      "g": 6,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Tank Zynatra",
+      "g": 6,
+      "s": 3,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Varcoo",
+      "g": 6,
+      "s": 4,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Name Pending",
+      "g": 6,
+      "s": 5,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Corrupt Forsaken",
+      "g": 7,
+      "s": 1,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "1573864113795371070",
    "title": "The Iron Bridge - PvP Event 20v20",
    "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
@@ -3928,5 +3875,5 @@
    ]
   }
  ],
- "updated": 1798444818
+ "updated": 1798448718
 }
