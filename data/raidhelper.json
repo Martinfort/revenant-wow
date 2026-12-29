@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798562299,
+   "lastUpdated": 1798563709,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1153,7 +1153,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798562299355,
+    "at": 1798563709588,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1385,7 +1385,7 @@
       "s": 4,
       "spec": "Elemental",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Daromard",
@@ -3574,5 +3574,5 @@
    ]
   }
  ],
- "updated": 1798563632
+ "updated": 1798563917
 }
