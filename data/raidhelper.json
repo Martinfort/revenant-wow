@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798555322,
+   "lastUpdated": 1798555556,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1144,7 +1144,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798555322147,
+    "at": 1798555556214,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1176,7 +1176,7 @@
       "s": 4,
       "spec": "Guardian",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Emerge",
@@ -1384,7 +1384,7 @@
       "s": 5,
       "spec": "Beastmastery",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Dammit Jimmy",
@@ -3446,5 +3446,5 @@
    ]
   }
  ],
- "updated": 1798555516
+ "updated": 1798555816
 }
