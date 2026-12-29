@@ -1644,7 +1644,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798501417,
+   "lastUpdated": 1798515172,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -1717,21 +1717,12 @@
      "entryTime": 1798028693
     },
     {
-     "name": "Jersey Jerry",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1798057098
-    },
-    {
      "name": "Moshcraft (Shooty)",
      "className": "Ranged",
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1798071730
     },
     {
@@ -1740,7 +1731,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1798075499
     },
     {
@@ -1749,7 +1740,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1798410026
     },
     {
@@ -1758,7 +1749,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1798411410
     },
     {
@@ -1767,7 +1758,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1798418926
     },
     {
@@ -1776,7 +1767,7 @@
      "specName": "Elemental",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1798498284
     },
     {
@@ -1785,14 +1776,23 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1798501241
+    },
+    {
+     "name": "Jersey Jerry",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798515172
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798501417729,
+    "at": 1798515172312,
     "slots": [
      {
       "name": "Tank Zynatra",
@@ -3641,7 +3641,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798511922,
+   "lastUpdated": 1798515248,
    "signUps": [
     {
      "name": "Froggy",
@@ -3660,6 +3660,15 @@
      "status": "primary",
      "position": 2,
      "entryTime": 1798511922
+    },
+    {
+     "name": "Kal",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798515248
     }
    ]
   },
@@ -4238,5 +4247,5 @@
    ]
   }
  ],
- "updated": 1798515018
+ "updated": 1798515318
 }
