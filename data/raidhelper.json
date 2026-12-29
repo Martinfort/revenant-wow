@@ -2317,7 +2317,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798506432,
+   "lastUpdated": 1798509004,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2753,7 +2753,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798506432544,
+    "at": 1798509004850,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2772,10 +2772,10 @@
       "cf": ""
      },
      {
-      "name": "Uncle Gloom",
+      "name": "Moopain",
       "g": 1,
       "s": 3,
-      "spec": "Protection1",
+      "spec": "Protection",
       "role": "Tank",
       "cf": ""
      },
@@ -2796,19 +2796,19 @@
       "cf": ""
      },
      {
-      "name": "Moopain",
+      "name": "Hydred",
       "g": 2,
       "s": 1,
-      "spec": "Protection",
-      "role": "Tank",
+      "spec": "Assassination",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Søsørry",
+      "name": "Silho (aka Skusting)",
       "g": 2,
       "s": 2,
-      "spec": "Guardian",
-      "role": "Tank",
+      "spec": "Combat",
+      "role": "Melee",
       "cf": ""
      },
      {
@@ -2828,10 +2828,10 @@
       "cf": ""
      },
      {
-      "name": "Hellproof Xx",
+      "name": "Diesal",
       "g": 2,
       "s": 5,
-      "spec": "Retribution",
+      "spec": "Subtlety",
       "role": "Melee",
       "cf": ""
      },
@@ -2876,43 +2876,43 @@
       "cf": ""
      },
      {
-      "name": "Udder Bastardo",
+      "name": "Dammit Jimmy",
       "g": 4,
       "s": 1,
-      "spec": "Fury",
-      "role": "Melee",
+      "spec": "Marksmanship",
+      "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Skyborne Identity",
+      "name": "DejaVudu",
       "g": 4,
       "s": 2,
-      "spec": "Fury",
-      "role": "Melee",
+      "spec": "Marksmanship",
+      "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Wade Turtle",
+      "name": "Myrdinn",
       "g": 4,
       "s": 3,
-      "spec": "Fury",
-      "role": "Melee",
+      "spec": "Restoration",
+      "role": "Healer",
       "cf": ""
      },
      {
-      "name": "Mcmoon",
+      "name": "Dillinger Escapeplan",
       "g": 4,
       "s": 4,
-      "spec": "Feral",
-      "role": "Melee",
+      "spec": "Holy",
+      "role": "Healer",
       "cf": ""
      },
      {
-      "name": "Noxygen",
+      "name": "Bem Forever",
       "g": 4,
       "s": 5,
-      "spec": "Feral",
-      "role": "Melee",
+      "spec": "Discipline",
+      "role": "Healer",
       "cf": ""
      },
      {
@@ -2932,42 +2932,42 @@
       "cf": ""
      },
      {
-      "name": "Meltore",
+      "name": "Jeffy Sprinkles",
       "g": 5,
       "s": 3,
-      "spec": "Combat",
-      "role": "Melee",
+      "spec": "Affliction",
+      "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Varcoo",
+      "name": "Bison",
       "g": 5,
       "s": 4,
-      "spec": "Combat",
+      "spec": "Feral",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Kiumo",
+      "name": "Aragorn Isildur",
       "g": 5,
       "s": 5,
-      "spec": "Combat",
+      "spec": "Shockadin",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Silho (aka Skusting)",
+      "name": "Søsørry",
       "g": 6,
       "s": 1,
-      "spec": "Combat",
-      "role": "Melee",
+      "spec": "Guardian",
+      "role": "Tank",
       "cf": ""
      },
      {
-      "name": "juug alot",
+      "name": "Hellproof Xx",
       "g": 6,
       "s": 2,
-      "spec": "Assassination",
+      "spec": "Retribution",
       "role": "Melee",
       "cf": ""
      },
@@ -2996,47 +2996,47 @@
       "cf": ""
      },
      {
-      "name": "DejaVudu",
+      "name": "Ragemachinee/JuJuJunkie",
       "g": 7,
       "s": 1,
-      "spec": "Marksmanship",
-      "role": "Ranged",
+      "spec": "Fury",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Sovamere - Pulls Ass",
+      "name": "Noxygen",
       "g": 7,
       "s": 2,
-      "spec": "Marksmanship",
-      "role": "Ranged",
+      "spec": "Feral",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Moshcraft (Shooty)",
+      "name": "Dairyus",
       "g": 7,
       "s": 3,
-      "spec": "Marksmanship",
-      "role": "Ranged",
+      "spec": "Fury",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Dammit Jimmy",
+      "name": "WhoAteMyPoptarts",
       "g": 7,
       "s": 4,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Mike Kielbasa",
+      "g": 7,
+      "s": 5,
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Tharo",
-      "g": 7,
-      "s": 5,
-      "spec": "Frost",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "SquishDG",
+      "name": "Matchsticks",
       "g": 8,
       "s": 1,
       "spec": "Fire",
@@ -3044,15 +3044,15 @@
       "cf": ""
      },
      {
-      "name": "Daromard",
+      "name": "GunJammer",
       "g": 8,
       "s": 2,
-      "spec": "Beastmastery",
+      "spec": "Elemental",
       "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Blink Lesnar",
+      "name": "SquishDG",
       "g": 8,
       "s": 3,
       "spec": "Arcane",
@@ -3060,18 +3060,18 @@
       "cf": ""
      },
      {
-      "name": "GunJammer",
+      "name": "Trazyn Infinitus (Halorain)",
       "g": 8,
       "s": 4,
-      "spec": "Elemental",
+      "spec": "Arcane",
       "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Trazyn Infinitus (Halorain)",
+      "name": "Daromard",
       "g": 8,
       "s": 5,
-      "spec": "Arcane",
+      "spec": "Beastmastery",
       "role": "Ranged",
       "cf": ""
      }
@@ -3088,7 +3088,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798508619,
+   "lastUpdated": 1798508818,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3321,7 +3321,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798508619238,
+    "at": 1798508818860,
     "slots": [
      {
       "name": "Drak",
@@ -3345,7 +3345,7 @@
       "s": 3,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Emerge",
@@ -4195,5 +4195,5 @@
    ]
   }
  ],
- "updated": 1798508718
+ "updated": 1798509018
 }
