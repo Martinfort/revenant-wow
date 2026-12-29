@@ -3231,7 +3231,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798546024,
+   "lastUpdated": 1798571348,
    "signUps": [
     {
      "name": "Semi",
@@ -3390,7 +3390,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798546024546,
+    "at": 1798571348173,
     "slots": [
      {
       "name": "Jibbling",
@@ -3407,14 +3407,6 @@
       "spec": "Protection",
       "role": "Tank",
       "cf": ""
-     },
-     {
-      "name": "Hydred",
-      "g": 1,
-      "s": 3,
-      "spec": "Assassination",
-      "role": "Melee",
-      "cf": "x"
      },
      {
       "name": "Demon/Mooanu",
@@ -3527,6 +3519,14 @@
       "spec": "Protection1",
       "role": "Tank",
       "cf": ""
+     },
+     {
+      "name": "Hydred",
+      "g": 4,
+      "s": 4,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": "x"
      }
     ]
    }
@@ -3635,5 +3635,5 @@
    ]
   }
  ],
- "updated": 1798570517
+ "updated": 1798571417
 }
