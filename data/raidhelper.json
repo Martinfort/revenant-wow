@@ -253,7 +253,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798539143,
+   "lastUpdated": 1798577215,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -503,28 +503,35 @@
      "entryTime": 1798412651
     },
     {
-     "name": "Noxygen",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 29,
-     "entryTime": 1798423113
-    },
-    {
      "name": "Beeru",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1798469054
+    },
+    {
+     "name": "Noxygen",
+     "className": "Absence",
+     "status": "primary",
+     "position": 30,
+     "entryTime": 1798577214
+    },
+    {
+     "name": "Jersey Jerry",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1798577215
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798539143241,
+    "at": 1798577215536,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -699,7 +706,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798573998,
+   "lastUpdated": 1798577210,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1162,7 +1169,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798573998953,
+    "at": 1798577210480,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1497,7 +1504,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798566222,
+   "lastUpdated": 1798577258,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1771,9 +1778,7 @@
     },
     {
      "name": "Noxygen",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
+     "className": "Absence",
      "status": "primary",
      "position": 32,
      "entryTime": 1798566222
@@ -1782,7 +1787,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798566222039,
+    "at": 1798577258754,
     "slots": [
      {
       "name": "Drak",
@@ -1957,7 +1962,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798565998,
+   "lastUpdated": 1798577376,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2063,6 +2068,15 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1798565998
+    },
+    {
+     "name": "Jersey Jerry",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1798577376
     }
    ]
   },
@@ -3642,5 +3656,5 @@
    ]
   }
  ],
- "updated": 1798575017
+ "updated": 1798577417
 }
