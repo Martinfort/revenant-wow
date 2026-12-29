@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798508594,
+   "lastUpdated": 1798511015,
    "signUps": [
     {
      "name": "Peek",
@@ -471,19 +471,10 @@
      "entryTime": 1798042957
     },
     {
-     "name": "WhoAteMyPoptarts",
-     "className": "Healer",
-     "specName": "Discipline",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 25,
-     "entryTime": 1798045563
-    },
-    {
      "name": "Beeru",
      "className": "Absence",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1798052103
     },
     {
@@ -492,14 +483,14 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 27,
+     "position": 26,
      "entryTime": 1798055950
     },
     {
      "name": "Synex",
      "className": "Absence",
      "status": "primary",
-     "position": 28,
+     "position": 27,
      "entryTime": 1798056797
     },
     {
@@ -508,7 +499,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 29,
+     "position": 28,
      "entryTime": 1798061320
     },
     {
@@ -517,7 +508,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 30,
+     "position": 29,
      "entryTime": 1798077090
     },
     {
@@ -526,7 +517,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 31,
+     "position": 30,
      "entryTime": 1798077819
     },
     {
@@ -535,14 +526,14 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 32,
+     "position": 31,
      "entryTime": 1798088528
     },
     {
      "name": "Blink Lesnar",
      "className": "Absence",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1798091209
     },
     {
@@ -551,7 +542,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1798144931
     },
     {
@@ -560,7 +551,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1798217643
     },
     {
@@ -569,7 +560,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1798223290
     },
     {
@@ -578,7 +569,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1798294702
     },
     {
@@ -587,7 +578,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 38,
+     "position": 37,
      "entryTime": 1798301193
     },
     {
@@ -596,14 +587,14 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 39,
+     "position": 38,
      "entryTime": 1798307157
     },
     {
      "name": "Zuriel",
      "className": "Absence",
      "status": "primary",
-     "position": 40,
+     "position": 39,
      "entryTime": 1798307616
     },
     {
@@ -612,7 +603,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 41,
+     "position": 40,
      "entryTime": 1798324184
     },
     {
@@ -621,7 +612,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 42,
+     "position": 41,
      "entryTime": 1798325781
     },
     {
@@ -630,14 +621,14 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 43,
+     "position": 42,
      "entryTime": 1798327796
     },
     {
      "name": "Bison",
      "className": "Absence",
      "status": "primary",
-     "position": 44,
+     "position": 43,
      "entryTime": 1798343768
     },
     {
@@ -646,7 +637,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 45,
+     "position": 44,
      "entryTime": 1798414000
     },
     {
@@ -655,7 +646,7 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 46,
+     "position": 45,
      "entryTime": 1798429973
     },
     {
@@ -664,14 +655,23 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 47,
+     "position": 46,
      "entryTime": 1798460738
+    },
+    {
+     "name": "WhoAteMyPoptarts",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 47,
+     "entryTime": 1798511015
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798508594229,
+    "at": 1798511015769,
     "slots": [
      {
       "name": "Peek",
@@ -4212,5 +4212,5 @@
    ]
   }
  ],
- "updated": 1798510818
+ "updated": 1798511118
 }
