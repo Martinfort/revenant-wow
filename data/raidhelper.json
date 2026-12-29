@@ -10,7 +10,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798520015,
+   "lastUpdated": 1798562877,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -158,7 +158,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798520015070,
+    "at": 1798562877170,
     "slots": [
      {
       "name": "Tank Zynatra",
@@ -238,7 +238,7 @@
       "s": 5,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3565,5 +3565,5 @@
    ]
   }
  ],
- "updated": 1798562417
+ "updated": 1798563017
 }
