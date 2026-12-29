@@ -3599,6 +3599,28 @@
    ]
   },
   {
+   "id": "1587281961867677780",
+   "title": "Froggy's Barrows Deep 10 Man",
+   "startTime": 1798938000,
+   "endTime": 1798938000,
+   "leaderName": "Froggy",
+   "channelName": "froggy-10man-bd-8pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798507922,
+   "signUps": [
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1798507922
+    }
+   ]
+  },
+  {
    "id": "1584440943774535733",
    "title": "Peek Hyjal Sunday 10pm EST",
    "startTime": 1799031600,
@@ -4173,5 +4195,5 @@
    ]
   }
  ],
- "updated": 1798507517
+ "updated": 1798508118
 }
