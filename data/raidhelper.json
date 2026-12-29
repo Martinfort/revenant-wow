@@ -2663,7 +2663,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798536203,
+   "lastUpdated": 1798549891,
    "signUps": [
     {
      "name": "Peek",
@@ -2826,12 +2826,21 @@
      "status": "primary",
      "position": 18,
      "entryTime": 1798532926
+    },
+    {
+     "name": "Synex",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1798549891
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798536204000,
+    "at": 1798549891421,
     "slots": [
      {
       "name": "Peek",
@@ -3393,5 +3402,5 @@
    ]
   }
  ],
- "updated": 1798546216
+ "updated": 1798550116
 }
