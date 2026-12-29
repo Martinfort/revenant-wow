@@ -2255,7 +2255,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798531218,
+   "lastUpdated": 1798531599,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2499,12 +2499,21 @@
      "status": "primary",
      "position": 28,
      "entryTime": 1798528644
+    },
+    {
+     "name": "Wade Turtle",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 29,
+     "entryTime": 1798531599
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798531218900,
+    "at": 1798531599321,
     "slots": [
      {
       "name": "Drak",
@@ -3329,7 +3338,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798523145,
+   "lastUpdated": 1798531748,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3384,12 +3393,30 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1798523145
+    },
+    {
+     "name": "Zenith Passage",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798531663
+    },
+    {
+     "name": "moby extra",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798531748
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798523145200,
+    "at": 1798531748114,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3720,7 +3747,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798531269,
+   "lastUpdated": 1798531631,
    "signUps": [
     {
      "name": "Semi",
@@ -3879,7 +3906,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798531269961,
+    "at": 1798531631296,
     "slots": [
      {
       "name": "Jibbling",
@@ -3906,14 +3933,6 @@
       "cf": ""
      },
      {
-      "name": "Duffman",
-      "g": 1,
-      "s": 4,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": ""
-     },
-     {
       "name": "Demon/Mooanu",
       "g": 1,
       "s": 5,
@@ -3927,7 +3946,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Froggy",
@@ -4015,6 +4034,14 @@
       "s": 2,
       "spec": "Affliction",
       "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Duffman",
+      "g": 4,
+      "s": 3,
+      "spec": "Protection1",
+      "role": "Tank",
       "cf": ""
      }
     ]
@@ -4124,5 +4151,5 @@
    ]
   }
  ],
- "updated": 1798531517
+ "updated": 1798531817
 }
