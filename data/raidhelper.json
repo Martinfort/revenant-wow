@@ -3105,7 +3105,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798516947,
+   "lastUpdated": 1798519049,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3347,7 +3347,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798516947296,
+    "at": 1798519049490,
     "slots": [
      {
       "name": "Drak",
@@ -3451,7 +3451,7 @@
       "s": 3,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Bleedspell ( Vexx Zy )",
@@ -4247,5 +4247,5 @@
    ]
   }
  ],
- "updated": 1798517118
+ "updated": 1798519218
 }
