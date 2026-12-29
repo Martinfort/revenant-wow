@@ -3240,7 +3240,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798571348,
+   "lastUpdated": 1798574847,
    "signUps": [
     {
      "name": "Semi",
@@ -3306,21 +3306,12 @@
      "entryTime": 1798081288
     },
     {
-     "name": "DejaVudu",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1798081767
-    },
-    {
      "name": "Drak",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1798087274
     },
     {
@@ -3329,7 +3320,7 @@
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1798119540
     },
     {
@@ -3338,7 +3329,7 @@
      "specName": "Elemental",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1798125681
     },
     {
@@ -3347,7 +3338,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1798142567
     },
     {
@@ -3356,7 +3347,7 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1798226420
     },
     {
@@ -3365,7 +3356,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1798265059
     },
     {
@@ -3374,7 +3365,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1798393018
     },
     {
@@ -3383,7 +3374,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1798500258
     },
     {
@@ -3392,14 +3383,21 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1798510357
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Absence",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1798574847
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798571348173,
+    "at": 1798574847411,
     "slots": [
      {
       "name": "Jibbling",
@@ -3644,5 +3642,5 @@
    ]
   }
  ],
- "updated": 1798574120
+ "updated": 1798575017
 }
