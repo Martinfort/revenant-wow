@@ -2563,7 +2563,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798542881,
+   "lastUpdated": 1798552997,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2645,12 +2645,21 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798542881
+    },
+    {
+     "name": "WhoAteMyPoptarts",
+     "className": "Healer",
+     "specName": "Discipline",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798552997
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798542881932,
+    "at": 1798552997367,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3411,5 +3420,5 @@
    ]
   }
  ],
- "updated": 1798552816
+ "updated": 1798553116
 }
