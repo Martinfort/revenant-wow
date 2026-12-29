@@ -2654,7 +2654,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798532941,
+   "lastUpdated": 1798536203,
    "signUps": [
     {
      "name": "Peek",
@@ -2822,7 +2822,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798532941830,
+    "at": 1798536204000,
     "slots": [
      {
       "name": "Peek",
@@ -2966,7 +2966,7 @@
       "s": 3,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -3384,5 +3384,5 @@
    ]
   }
  ],
- "updated": 1798533016
+ "updated": 1798536316
 }
