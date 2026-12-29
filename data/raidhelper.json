@@ -2989,7 +2989,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798532820,
+   "lastUpdated": 1798546024,
    "signUps": [
     {
      "name": "Semi",
@@ -3148,7 +3148,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798532820808,
+    "at": 1798546024546,
     "slots": [
      {
       "name": "Jibbling",
@@ -3172,7 +3172,7 @@
       "s": 3,
       "spec": "Assassination",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Demon/Mooanu",
@@ -3393,5 +3393,5 @@
    ]
   }
  ],
- "updated": 1798542916
+ "updated": 1798546216
 }
