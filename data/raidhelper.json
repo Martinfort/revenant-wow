@@ -706,7 +706,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798577210,
+   "lastUpdated": 1798577456,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1169,7 +1169,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798577210480,
+    "at": 1798577456287,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1233,7 +1233,7 @@
       "s": 3,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "juug alot",
@@ -1504,7 +1504,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798577258,
+   "lastUpdated": 1798577465,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1787,7 +1787,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798577258754,
+    "at": 1798577465931,
     "slots": [
      {
       "name": "Drak",
@@ -1851,7 +1851,7 @@
       "s": 3,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Udder Bastardo",
@@ -3656,5 +3656,5 @@
    ]
   }
  ],
- "updated": 1798577417
+ "updated": 1798577717
 }
