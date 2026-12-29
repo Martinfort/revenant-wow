@@ -3107,7 +3107,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798524723,
+   "lastUpdated": 1798529552,
    "signUps": [
     {
      "name": "Froggy",
@@ -3144,6 +3144,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1798524723
+    },
+    {
+     "name": "Ronny Ruckboots",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798529552
     }
    ]
   },
@@ -4114,5 +4123,5 @@
    ]
   }
  ],
- "updated": 1798529117
+ "updated": 1798529717
 }
