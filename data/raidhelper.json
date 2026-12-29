@@ -786,314 +786,6 @@
    }
   },
   {
-   "id": "1585124568593338419",
-   "title": "Demon Barrows Deep Mon 11PM EST",
-   "startTime": 1798516800,
-   "endTime": 1798516800,
-   "leaderName": "Peek",
-   "channelName": "demon-barrows-mon-11pm-est",
-   "templateId": "wowforever",
-   "color": "255,0,0",
-   "lastUpdated": 1798516802,
-   "signUps": [
-    {
-     "name": "Semi",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1797993990
-    },
-    {
-     "name": "Demon/Mooanu",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1797994080
-    },
-    {
-     "name": "Zuriel",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 3,
-     "entryTime": 1797994861
-    },
-    {
-     "name": "Hydred",
-     "className": "Melee",
-     "specName": "Assassination",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1798003784
-    },
-    {
-     "name": "Anti/Furinex/Mageulook",
-     "className": "Melee",
-     "specName": "Subtlety",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1798024161
-    },
-    {
-     "name": "Shaedow",
-     "className": "Absence",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1798045442
-    },
-    {
-     "name": "Daddy Moo",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1798060545
-    },
-    {
-     "name": "Moshcraft (Shooty)",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1798081288
-    },
-    {
-     "name": "DejaVudu",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1798081767
-    },
-    {
-     "name": "Drak",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1798087274
-    },
-    {
-     "name": "Mace",
-     "className": "Healer",
-     "specName": "Holy1",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1798119540
-    },
-    {
-     "name": "GunJammer",
-     "className": "Ranged",
-     "specName": "Elemental",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1798125681
-    },
-    {
-     "name": "Jibbling",
-     "className": "Tank",
-     "specName": "Protection1",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 13,
-     "entryTime": 1798142567
-    },
-    {
-     "name": "Matchsticks",
-     "className": "Ranged",
-     "specName": "Fire",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 14,
-     "entryTime": 1798226420
-    },
-    {
-     "name": "Ronny Ruckboots",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 15,
-     "entryTime": 1798265059
-    },
-    {
-     "name": "Froggy",
-     "className": "Ranged",
-     "specName": "Demonology",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 16,
-     "entryTime": 1798393018
-    },
-    {
-     "name": "Kal",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 17,
-     "entryTime": 1798500258
-    },
-    {
-     "name": "Duffman",
-     "className": "Tank",
-     "specName": "Protection1",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 18,
-     "entryTime": 1798510357
-    }
-   ],
-   "comp": {
-    "bench": 0,
-    "groups": 4,
-    "at": 1798516802297,
-    "slots": [
-     {
-      "name": "Jibbling",
-      "g": 1,
-      "s": 1,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Ronny Ruckboots",
-      "g": 1,
-      "s": 2,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Hydred",
-      "g": 1,
-      "s": 3,
-      "spec": "Assassination",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Duffman",
-      "g": 1,
-      "s": 4,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": ""
-     },
-     {
-      "name": "Demon/Mooanu",
-      "g": 1,
-      "s": 5,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Moshcraft (Shooty)",
-      "g": 2,
-      "s": 1,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Froggy",
-      "g": 2,
-      "s": 2,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Daddy Moo",
-      "g": 2,
-      "s": 3,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Mace",
-      "g": 2,
-      "s": 4,
-      "spec": "Holy1",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "GunJammer",
-      "g": 2,
-      "s": 5,
-      "spec": "Elemental",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Semi",
-      "g": 3,
-      "s": 2,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Drak",
-      "g": 3,
-      "s": 3,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Matchsticks",
-      "g": 3,
-      "s": 4,
-      "spec": "Fire",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Zuriel",
-      "g": 3,
-      "s": 5,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "x"
-     },
-     {
-      "name": "DejaVudu",
-      "g": 4,
-      "s": 1,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": "x"
-     },
-     {
-      "name": "Anti/Furinex/Mageulook",
-      "g": 4,
-      "s": 2,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": "x"
-     }
-    ]
-   }
-  },
-  {
    "id": "1584425232943423499",
    "title": "Zynatra's Static",
    "startTime": 1798596000,
@@ -4020,6 +3712,307 @@
    }
   },
   {
+   "id": "1585124568593338419",
+   "title": "Demon Barrows Deep Mon 11PM EST",
+   "startTime": 1799121600,
+   "endTime": 1799121600,
+   "leaderName": "Peek",
+   "channelName": "demon-barrows-mon-11pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798531209,
+   "signUps": [
+    {
+     "name": "Semi",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797993990
+    },
+    {
+     "name": "Demon/Mooanu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1797994080
+    },
+    {
+     "name": "Zuriel",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1797994861
+    },
+    {
+     "name": "Hydred",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1798003784
+    },
+    {
+     "name": "Anti/Furinex/Mageulook",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798024161
+    },
+    {
+     "name": "Daddy Moo",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798060545
+    },
+    {
+     "name": "Moshcraft (Shooty)",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798081288
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798081767
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798087274
+    },
+    {
+     "name": "Mace",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798119540
+    },
+    {
+     "name": "GunJammer",
+     "className": "Ranged",
+     "specName": "Elemental",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798125681
+    },
+    {
+     "name": "Jibbling",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1798142567
+    },
+    {
+     "name": "Matchsticks",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1798226420
+    },
+    {
+     "name": "Ronny Ruckboots",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1798265059
+    },
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1798393018
+    },
+    {
+     "name": "Kal",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798500258
+    },
+    {
+     "name": "Duffman",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1798510357
+    }
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 4,
+    "at": 1798531209855,
+    "slots": [
+     {
+      "name": "Jibbling",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Ronny Ruckboots",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": "c"
+     },
+     {
+      "name": "Hydred",
+      "g": 1,
+      "s": 3,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Duffman",
+      "g": 1,
+      "s": 4,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Demon/Mooanu",
+      "g": 1,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Moshcraft (Shooty)",
+      "g": 2,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Froggy",
+      "g": 2,
+      "s": 2,
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Daddy Moo",
+      "g": 2,
+      "s": 3,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": "c"
+     },
+     {
+      "name": "Mace",
+      "g": 2,
+      "s": 4,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": "c"
+     },
+     {
+      "name": "GunJammer",
+      "g": 2,
+      "s": 5,
+      "spec": "Elemental",
+      "role": "Ranged",
+      "cf": "c"
+     },
+     {
+      "name": "Semi",
+      "g": 3,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Drak",
+      "g": 3,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": "c"
+     },
+     {
+      "name": "Matchsticks",
+      "g": 3,
+      "s": 4,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Zuriel",
+      "g": 3,
+      "s": 5,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "DejaVudu",
+      "g": 4,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": "x"
+     },
+     {
+      "name": "Anti/Furinex/Mageulook",
+      "g": 4,
+      "s": 2,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": "x"
+     }
+    ]
+   }
+  },
+  {
    "id": "1573864113795371070",
    "title": "The Iron Bridge - PvP Event 20v20",
    "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
@@ -4123,5 +4116,5 @@
    ]
   }
  ],
- "updated": 1798530317
+ "updated": 1798531217
 }
