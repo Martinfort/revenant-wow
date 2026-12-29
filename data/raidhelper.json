@@ -706,7 +706,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798577456,
+   "lastUpdated": 1798578967,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1169,7 +1169,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798577456287,
+    "at": 1798578967501,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1313,7 +1313,7 @@
       "s": 3,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Hans Moleman",
@@ -3752,5 +3752,5 @@
    ]
   }
  ],
- "updated": 1798578917
+ "updated": 1798579217
 }
