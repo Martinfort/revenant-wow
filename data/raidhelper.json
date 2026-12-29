@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798507418,
+   "lastUpdated": 1798508594,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798507418815,
+    "at": 1798508594229,
     "slots": [
      {
       "name": "Peek",
@@ -991,7 +991,7 @@
       "s": 5,
       "spec": "Fire",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Drak",
@@ -3088,7 +3088,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798505937,
+   "lastUpdated": 1798508619,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3321,7 +3321,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798505937219,
+    "at": 1798508619238,
     "slots": [
      {
       "name": "Drak",
@@ -3329,7 +3329,7 @@
       "s": 1,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tank Zynatra",
@@ -3465,7 +3465,7 @@
       "s": 3,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "WhoAteMyPoptarts",
@@ -4195,5 +4195,5 @@
    ]
   }
  ],
- "updated": 1798508118
+ "updated": 1798508718
 }
