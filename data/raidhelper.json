@@ -2894,7 +2894,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798580010,
+   "lastUpdated": 1798582430,
    "signUps": [
     {
      "name": "Gladstone -  'Buttons'",
@@ -3030,6 +3030,15 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1798580010
+    },
+    {
+     "name": "Semi",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798582429
     }
    ]
   },
@@ -3779,5 +3788,5 @@
    ]
   }
  ],
- "updated": 1798580117
+ "updated": 1798582517
 }
