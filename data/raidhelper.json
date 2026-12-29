@@ -2024,7 +2024,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798529552,
+   "lastUpdated": 1798552614,
    "signUps": [
     {
      "name": "Froggy",
@@ -2070,6 +2070,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798529552
+    },
+    {
+     "name": "Diesal",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798552614
     }
    ]
   },
@@ -3402,5 +3411,5 @@
    ]
   }
  ],
- "updated": 1798551916
+ "updated": 1798552816
 }
