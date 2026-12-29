@@ -3105,7 +3105,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798514267,
+   "lastUpdated": 1798514939,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3333,12 +3333,21 @@
      "status": "primary",
      "position": 26,
      "entryTime": 1798502683
+    },
+    {
+     "name": "Jersey Jerry",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 27,
+     "entryTime": 1798514842
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798514267769,
+    "at": 1798514939298,
     "slots": [
      {
       "name": "Drak",
@@ -4229,5 +4238,5 @@
    ]
   }
  ],
- "updated": 1798514418
+ "updated": 1798515018
 }
