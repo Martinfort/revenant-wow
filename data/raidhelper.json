@@ -1035,8 +1035,8 @@
    "leaderName": "Peek",
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798452662,
+   "color": "255,0,0",
+   "lastUpdated": 1798516802,
    "signUps": [
     {
      "name": "Peek",
@@ -1202,7 +1202,7 @@
    "comp": {
     "bench": 0,
     "groups": 3,
-    "at": 1798452662103,
+    "at": 1798516802896,
     "slots": [
      {
       "name": "Peek",
@@ -1335,8 +1335,8 @@
    "leaderName": "Peek",
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798510644,
+   "color": "255,0,0",
+   "lastUpdated": 1798516802,
    "signUps": [
     {
      "name": "Semi",
@@ -1502,7 +1502,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798510644899,
+    "at": 1798516802297,
     "slots": [
      {
       "name": "Jibbling",
@@ -4247,5 +4247,5 @@
    ]
   }
  ],
- "updated": 1798515618
+ "updated": 1798516818
 }
