@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798506547,
+   "lastUpdated": 1798506887,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798506547722,
+    "at": 1798506887218,
     "slots": [
      {
       "name": "Peek",
@@ -823,7 +823,7 @@
       "s": 4,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Zenith Passage",
@@ -959,7 +959,7 @@
       "s": 1,
       "spec": "Discipline",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Semi",
@@ -4173,5 +4173,5 @@
    ]
   }
  ],
- "updated": 1798506617
+ "updated": 1798506917
 }
