@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798555855,
+   "lastUpdated": 1798556477,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1144,7 +1144,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798555855624,
+    "at": 1798556477906,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1232,7 +1232,7 @@
       "s": 1,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Udder Bastardo",
@@ -3446,5 +3446,5 @@
    ]
   }
  ],
- "updated": 1798556117
+ "updated": 1798556716
 }
