@@ -3105,7 +3105,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798510620,
+   "lastUpdated": 1798514267,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3338,7 +3338,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798510620361,
+    "at": 1798514267769,
     "slots": [
      {
       "name": "Drak",
@@ -3434,7 +3434,7 @@
       "s": 2,
       "spec": "Elemental",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Slim Sizzle",
@@ -4229,5 +4229,5 @@
    ]
   }
  ],
- "updated": 1798514118
+ "updated": 1798514418
 }
