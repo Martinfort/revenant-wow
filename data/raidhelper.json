@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798513913,
+   "lastUpdated": 1798554913,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1144,7 +1144,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798513913092,
+    "at": 1798554913389,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1155,113 +1155,129 @@
       "cf": "c"
      },
      {
-      "name": "Zerxy (Lawd)",
+      "name": "Bem Forever",
       "g": 1,
       "s": 2,
-      "spec": "Protection1",
-      "role": "Tank",
+      "spec": "Discipline",
+      "role": "Healer",
       "cf": ""
      },
      {
-      "name": "Søsørry",
+      "name": "Dillinger Escapeplan",
       "g": 1,
       "s": 3,
-      "spec": "Guardian",
-      "role": "Tank",
+      "spec": "Holy",
+      "role": "Healer",
       "cf": ""
      },
      {
-      "name": "Emerge",
+      "name": "Droobie Forever",
       "g": 1,
       "s": 4,
-      "spec": "Protection1",
-      "role": "Tank",
+      "spec": "Restoration1",
+      "role": "Healer",
       "cf": ""
      },
      {
-      "name": "Absaloom",
+      "name": "Aragorn Isildur",
       "g": 1,
       "s": 5,
-      "spec": "Protection1",
-      "role": "Tank",
+      "spec": "Shockadin",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "HahaCat",
+      "g": 2,
+      "s": 1,
+      "spec": "Restoration1",
+      "role": "Healer",
       "cf": ""
      },
      {
       "name": "Hydred",
       "g": 2,
-      "s": 1,
+      "s": 2,
       "spec": "Assassination",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Silho (aka Skusting)",
-      "g": 2,
-      "s": 2,
-      "spec": "Combat",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Sankura Elite",
+      "name": "Dairyus",
       "g": 2,
       "s": 3,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Anti/Furinex/Mageulook",
-      "g": 2,
-      "s": 4,
-      "spec": "Subtlety",
+      "spec": "Fury",
       "role": "Melee",
       "cf": ""
      },
      {
       "name": "Diesal",
       "g": 2,
-      "s": 5,
+      "s": 4,
       "spec": "Subtlety",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Drak",
-      "g": 3,
-      "s": 1,
-      "spec": "Retribution",
-      "role": "Melee",
+      "name": "Søsørry",
+      "g": 2,
+      "s": 5,
+      "spec": "Guardian",
+      "role": "Tank",
       "cf": ""
      },
      {
-      "name": "Zenith Passage",
+      "name": "Zerxy (Lawd)",
+      "g": 3,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Absaloom",
       "g": 3,
       "s": 2,
-      "spec": "Retribution",
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Anti/Furinex/Mageulook",
+      "g": 3,
+      "s": 3,
+      "spec": "Subtlety",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Voy Danlite",
+      "name": "Udder Bastardo",
       "g": 3,
-      "s": 3,
-      "spec": "Shadow",
-      "role": "Ranged",
+      "s": 4,
+      "spec": "Fury",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Bleedspell",
+      "name": "Noxygen",
       "g": 3,
       "s": 5,
-      "spec": "Marksmanship",
-      "role": "Ranged",
+      "spec": "Feral",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Dammit Jimmy",
+      "name": "Bison",
       "g": 4,
       "s": 1,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Bleedspell ( Vexx Zy )",
+      "g": 4,
+      "s": 2,
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": ""
@@ -1269,192 +1285,40 @@
      {
       "name": "DejaVudu",
       "g": 4,
-      "s": 2,
+      "s": 3,
       "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Bison",
-      "g": 4,
-      "s": 3,
-      "spec": "Feral",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Apothekary Maomao",
-      "g": 4,
-      "s": 4,
-      "spec": "Shadow",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Moopain",
-      "g": 4,
-      "s": 5,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": ""
-     },
-     {
-      "name": "moby extra",
-      "g": 5,
-      "s": 1,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "ggnoh",
-      "g": 5,
-      "s": 2,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Jeffy Sprinkles",
-      "g": 5,
-      "s": 3,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Hellproof Xx",
-      "g": 5,
-      "s": 4,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Droobie Forever",
-      "g": 5,
-      "s": 5,
-      "spec": "Restoration1",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Bem Forever",
-      "g": 6,
-      "s": 1,
-      "spec": "Discipline",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Myrdinn",
-      "g": 6,
-      "s": 2,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Dillinger Escapeplan",
-      "g": 6,
-      "s": 3,
-      "spec": "Holy",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Aragorn Isildur",
-      "g": 6,
-      "s": 4,
-      "spec": "Shockadin",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "HahaCat",
-      "g": 6,
-      "s": 5,
-      "spec": "Restoration1",
-      "role": "Healer",
-      "cf": ""
-     },
-     {
-      "name": "Ragemachinee/JuJuJunkie",
-      "g": 7,
-      "s": 1,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Noxygen",
-      "g": 7,
-      "s": 2,
-      "spec": "Feral",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Dairyus",
-      "g": 7,
-      "s": 3,
-      "spec": "Fury",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "WhoAteMyPoptarts",
-      "g": 7,
-      "s": 4,
-      "spec": "Shadow",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Mike Kielbasa",
-      "g": 7,
-      "s": 5,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Matchsticks",
-      "g": 8,
-      "s": 1,
-      "spec": "Fire",
       "role": "Ranged",
       "cf": ""
      },
      {
       "name": "GunJammer",
-      "g": 8,
-      "s": 2,
+      "g": 4,
+      "s": 4,
       "spec": "Elemental",
       "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "SquishDG",
-      "g": 8,
-      "s": 3,
-      "spec": "Arcane",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Trazyn Infinitus (Halorain)",
-      "g": 8,
-      "s": 4,
-      "spec": "Arcane",
-      "role": "Ranged",
-      "cf": ""
-     },
-     {
-      "name": "Daromard",
-      "g": 8,
+      "name": "Matchsticks",
+      "g": 4,
       "s": 5,
-      "spec": "Beastmastery",
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Dammit Jimmy",
+      "g": 5,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 5,
+      "s": 2,
+      "spec": "Shadow",
       "role": "Ranged",
       "cf": ""
      }
@@ -3438,5 +3302,5 @@
    ]
   }
  ],
- "updated": 1798554016
+ "updated": 1798554916
 }
