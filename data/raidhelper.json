@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798556477,
+   "lastUpdated": 1798556896,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1139,12 +1139,21 @@
      "status": "primary",
      "position": 49,
      "entryTime": 1798513913
+    },
+    {
+     "name": "Rokthar",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 50,
+     "entryTime": 1798556848
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798556477906,
+    "at": 1798556896389,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1200,7 +1209,7 @@
       "s": 2,
       "spec": "Assassination",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Anti/Furinex/Mageulook",
@@ -1280,7 +1289,7 @@
       "s": 2,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Ragemachinee/JuJuJunkie",
@@ -1479,7 +1488,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798553926,
+   "lastUpdated": 1798556837,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1741,12 +1750,21 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1798553926
+    },
+    {
+     "name": "Rokthar",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1798556837
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798553926054,
+    "at": 1798556837415,
     "slots": [
      {
       "name": "Drak",
@@ -3446,5 +3464,5 @@
    ]
   }
  ],
- "updated": 1798556716
+ "updated": 1798557016
 }
