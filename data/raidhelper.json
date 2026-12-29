@@ -1337,7 +1337,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798510357,
+   "lastUpdated": 1798510644,
    "signUps": [
     {
      "name": "Semi",
@@ -1503,7 +1503,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798510357436,
+    "at": 1798510644899,
     "slots": [
      {
       "name": "Jibbling",
@@ -1528,6 +1528,14 @@
       "spec": "Assassination",
       "role": "Melee",
       "cf": "c"
+     },
+     {
+      "name": "Duffman",
+      "g": 1,
+      "s": 4,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
      },
      {
       "name": "Demon/Mooanu",
@@ -3089,7 +3097,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798509882,
+   "lastUpdated": 1798510620,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3322,7 +3330,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798509882882,
+    "at": 1798510620361,
     "slots": [
      {
       "name": "Drak",
@@ -3394,7 +3402,7 @@
       "s": 4,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Hydred",
@@ -4204,5 +4212,5 @@
    ]
   }
  ],
- "updated": 1798510518
+ "updated": 1798510818
 }
