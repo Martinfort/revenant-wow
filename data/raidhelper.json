@@ -3105,7 +3105,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798514939,
+   "lastUpdated": 1798515607,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3347,7 +3347,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798514939298,
+    "at": 1798515607280,
     "slots": [
      {
       "name": "Drak",
@@ -3507,7 +3507,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      }
     ]
    }
@@ -4247,5 +4247,5 @@
    ]
   }
  ],
- "updated": 1798515318
+ "updated": 1798515618
 }
