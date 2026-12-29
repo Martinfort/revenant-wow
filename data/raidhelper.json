@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798511015,
+   "lastUpdated": 1798511678,
    "signUps": [
     {
      "name": "Peek",
@@ -546,21 +546,12 @@
      "entryTime": 1798144931
     },
     {
-     "name": "Udder Bastardo",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 34,
-     "entryTime": 1798217643
-    },
-    {
      "name": "Diesal",
      "className": "Melee",
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1798223290
     },
     {
@@ -569,7 +560,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1798294702
     },
     {
@@ -578,7 +569,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1798301193
     },
     {
@@ -587,14 +578,14 @@
      "specName": "Fire",
      "roleName": "Dps",
      "status": "primary",
-     "position": 38,
+     "position": 37,
      "entryTime": 1798307157
     },
     {
      "name": "Zuriel",
      "className": "Absence",
      "status": "primary",
-     "position": 39,
+     "position": 38,
      "entryTime": 1798307616
     },
     {
@@ -603,7 +594,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 40,
+     "position": 39,
      "entryTime": 1798324184
     },
     {
@@ -612,7 +603,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 41,
+     "position": 40,
      "entryTime": 1798325781
     },
     {
@@ -621,14 +612,14 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 42,
+     "position": 41,
      "entryTime": 1798327796
     },
     {
      "name": "Bison",
      "className": "Absence",
      "status": "primary",
-     "position": 43,
+     "position": 42,
      "entryTime": 1798343768
     },
     {
@@ -637,7 +628,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 44,
+     "position": 43,
      "entryTime": 1798414000
     },
     {
@@ -646,7 +637,7 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 45,
+     "position": 44,
      "entryTime": 1798429973
     },
     {
@@ -655,7 +646,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 46,
+     "position": 45,
      "entryTime": 1798460738
     },
     {
@@ -664,14 +655,22 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 47,
+     "position": 46,
      "entryTime": 1798511015
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Bench",
+     "specName": "Fury",
+     "status": "primary",
+     "position": 47,
+     "entryTime": 1798511678
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798511015769,
+    "at": 1798511678222,
     "slots": [
      {
       "name": "Peek",
@@ -4212,5 +4211,5 @@
    ]
   }
  ],
- "updated": 1798511418
+ "updated": 1798511718
 }
