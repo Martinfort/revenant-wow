@@ -2255,7 +2255,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798528834,
+   "lastUpdated": 1798531218,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2504,7 +2504,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798528834613,
+    "at": 1798531218900,
     "slots": [
      {
       "name": "Drak",
@@ -2536,7 +2536,7 @@
       "s": 4,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Hellproof Xx",
@@ -3720,7 +3720,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798531209,
+   "lastUpdated": 1798531269,
    "signUps": [
     {
      "name": "Semi",
@@ -3879,7 +3879,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798531209855,
+    "at": 1798531269961,
     "slots": [
      {
       "name": "Jibbling",
@@ -3887,7 +3887,7 @@
       "s": 1,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Ronny Ruckboots",
@@ -3895,7 +3895,7 @@
       "s": 2,
       "spec": "Protection",
       "role": "Tank",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Hydred",
@@ -3903,7 +3903,7 @@
       "s": 3,
       "spec": "Assassination",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Duffman",
@@ -3919,7 +3919,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Moshcraft (Shooty)",
@@ -3927,7 +3927,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Froggy",
@@ -3935,7 +3935,7 @@
       "s": 2,
       "spec": "Demonology",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Daddy Moo",
@@ -3943,7 +3943,7 @@
       "s": 3,
       "spec": "Restoration",
       "role": "Healer",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Mace",
@@ -3951,7 +3951,7 @@
       "s": 4,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "GunJammer",
@@ -3959,7 +3959,15 @@
       "s": 5,
       "spec": "Elemental",
       "role": "Ranged",
-      "cf": "c"
+      "cf": ""
+     },
+     {
+      "name": "Anti/Furinex/Mageulook",
+      "g": 3,
+      "s": 1,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
      },
      {
       "name": "Semi",
@@ -3975,7 +3983,7 @@
       "s": 3,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": "c"
+      "cf": ""
      },
      {
       "name": "Matchsticks",
@@ -3991,7 +3999,7 @@
       "s": 5,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": "x"
+      "cf": ""
      },
      {
       "name": "DejaVudu",
@@ -3999,15 +4007,15 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": "x"
+      "cf": ""
      },
      {
-      "name": "Anti/Furinex/Mageulook",
+      "name": "Kal",
       "g": 4,
       "s": 2,
-      "spec": "Subtlety",
-      "role": "Melee",
-      "cf": "x"
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
      }
     ]
    }
@@ -4116,5 +4124,5 @@
    ]
   }
  ],
- "updated": 1798531217
+ "updated": 1798531517
 }
