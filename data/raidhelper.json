@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798558111,
+   "lastUpdated": 1798558305,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1153,7 +1153,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798558111909,
+    "at": 1798558305072,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1321,7 +1321,7 @@
       "s": 1,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Voy Danlite",
@@ -1417,7 +1417,7 @@
       "s": 3,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Kal",
@@ -3520,5 +3520,5 @@
    ]
   }
  ],
- "updated": 1798558217
+ "updated": 1798558517
 }
