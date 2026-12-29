@@ -2317,7 +2317,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798509004,
+   "lastUpdated": 1798509127,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -2753,7 +2753,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798509004850,
+    "at": 1798509127733,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -2772,10 +2772,10 @@
       "cf": ""
      },
      {
-      "name": "Moopain",
+      "name": "Søsørry",
       "g": 1,
       "s": 3,
-      "spec": "Protection",
+      "spec": "Guardian",
       "role": "Tank",
       "cf": ""
      },
@@ -2836,7 +2836,7 @@
       "cf": ""
      },
      {
-      "name": "Zenith Passage",
+      "name": "Drak",
       "g": 3,
       "s": 1,
       "spec": "Retribution",
@@ -2844,7 +2844,7 @@
       "cf": ""
      },
      {
-      "name": "Drak",
+      "name": "Zenith Passage",
       "g": 3,
       "s": 2,
       "spec": "Retribution",
@@ -2852,27 +2852,19 @@
       "cf": ""
      },
      {
-      "name": "Jersey Jerry",
+      "name": "Voy Danlite",
       "g": 3,
       "s": 3,
-      "spec": "Retribution",
-      "role": "Melee",
+      "spec": "Shadow",
+      "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Beeru",
-      "g": 3,
-      "s": 4,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Bumbummilk",
+      "name": "Bleedspell",
       "g": 3,
       "s": 5,
-      "spec": "Retribution",
-      "role": "Melee",
+      "spec": "Marksmanship",
+      "role": "Ranged",
       "cf": ""
      },
      {
@@ -2892,27 +2884,27 @@
       "cf": ""
      },
      {
-      "name": "Myrdinn",
+      "name": "Bison",
       "g": 4,
       "s": 3,
-      "spec": "Restoration",
-      "role": "Healer",
+      "spec": "Feral",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Dillinger Escapeplan",
+      "name": "Apothekary Maomao",
       "g": 4,
       "s": 4,
-      "spec": "Holy",
-      "role": "Healer",
+      "spec": "Shadow",
+      "role": "Ranged",
       "cf": ""
      },
      {
-      "name": "Bem Forever",
+      "name": "Moopain",
       "g": 4,
       "s": 5,
-      "spec": "Discipline",
-      "role": "Healer",
+      "spec": "Protection",
+      "role": "Tank",
       "cf": ""
      },
      {
@@ -2940,59 +2932,59 @@
       "cf": ""
      },
      {
-      "name": "Bison",
+      "name": "Hellproof Xx",
       "g": 5,
       "s": 4,
-      "spec": "Feral",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Aragorn Isildur",
-      "g": 5,
-      "s": 5,
-      "spec": "Shockadin",
-      "role": "Melee",
-      "cf": ""
-     },
-     {
-      "name": "Søsørry",
-      "g": 6,
-      "s": 1,
-      "spec": "Guardian",
-      "role": "Tank",
-      "cf": ""
-     },
-     {
-      "name": "Hellproof Xx",
-      "g": 6,
-      "s": 2,
       "spec": "Retribution",
       "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Apothekary Maomao",
+      "name": "Droobie Forever",
+      "g": 5,
+      "s": 5,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Bem Forever",
+      "g": 6,
+      "s": 1,
+      "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Myrdinn",
+      "g": 6,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Dillinger Escapeplan",
       "g": 6,
       "s": 3,
-      "spec": "Shadow",
-      "role": "Ranged",
+      "spec": "Holy",
+      "role": "Healer",
       "cf": ""
      },
      {
-      "name": "Voy Danlite",
+      "name": "Aragorn Isildur",
       "g": 6,
       "s": 4,
-      "spec": "Shadow",
-      "role": "Ranged",
+      "spec": "Shockadin",
+      "role": "Melee",
       "cf": ""
      },
      {
-      "name": "Bleedspell",
+      "name": "HahaCat",
       "g": 6,
       "s": 5,
-      "spec": "Marksmanship",
-      "role": "Ranged",
+      "spec": "Restoration1",
+      "role": "Healer",
       "cf": ""
      },
      {
@@ -3088,7 +3080,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798508818,
+   "lastUpdated": 1798509031,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -3321,7 +3313,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798508818860,
+    "at": 1798509031870,
     "slots": [
      {
       "name": "Drak",
@@ -3473,6 +3465,14 @@
       "s": 4,
       "spec": "Discipline",
       "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Larry",
+      "g": 4,
+      "s": 5,
+      "spec": "Enhancement",
+      "role": "Melee",
       "cf": ""
      }
     ]
@@ -4195,5 +4195,5 @@
    ]
   }
  ],
- "updated": 1798509018
+ "updated": 1798509318
 }
