@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798564558,
+   "lastUpdated": 1798565723,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1153,7 +1153,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798564558357,
+    "at": 1798565723230,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1257,7 +1257,7 @@
       "s": 3,
       "spec": "Feral",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Hellproof Xx",
@@ -1939,7 +1939,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798520382,
+   "lastUpdated": 1798565998,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2041,12 +2041,10 @@
     },
     {
      "name": "Noxygen",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
+     "className": "Absence",
      "status": "primary",
      "position": 12,
-     "entryTime": 1798422973
+     "entryTime": 1798565998
     }
    ]
   },
@@ -3574,5 +3572,5 @@
    ]
   }
  ],
- "updated": 1798564818
+ "updated": 1798566017
 }
