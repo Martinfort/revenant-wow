@@ -1488,7 +1488,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798556837,
+   "lastUpdated": 1798559295,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1764,7 +1764,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798556837415,
+    "at": 1798559295956,
     "slots": [
      {
       "name": "Drak",
@@ -1852,7 +1852,7 @@
       "s": 1,
       "spec": "Arcane",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "GunJammer",
@@ -2732,7 +2732,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798558024,
+   "lastUpdated": 1798559211,
    "signUps": [
     {
      "name": "Gladstone -  'Buttons'",
@@ -2769,6 +2769,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1798558024
+    },
+    {
+     "name": "Katsu",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798559211
     }
    ]
   },
@@ -2781,7 +2790,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798553930,
+   "lastUpdated": 1798559227,
    "signUps": [
     {
      "name": "Peek",
@@ -2958,7 +2967,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798553930031,
+    "at": 1798559227001,
     "slots": [
      {
       "name": "Peek",
@@ -3038,7 +3047,7 @@
       "s": 5,
       "spec": "Enhancement",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Daddy Moo",
@@ -3520,5 +3529,5 @@
    ]
   }
  ],
- "updated": 1798558517
+ "updated": 1798559417
 }
