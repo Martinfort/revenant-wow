@@ -1962,7 +1962,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798578433,
+   "lastUpdated": 1798578824,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2091,7 +2091,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798578433443,
+    "at": 1798578824104,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2131,7 +2131,7 @@
       "s": 5,
       "spec": "Holy",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Mighty Boosh",
@@ -3752,5 +3752,5 @@
    ]
   }
  ],
- "updated": 1798578617
+ "updated": 1798578917
 }
