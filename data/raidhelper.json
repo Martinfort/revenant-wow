@@ -3522,7 +3522,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798422973,
+   "lastUpdated": 1798520382,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -3615,8 +3615,9 @@
     },
     {
      "name": "SPEED",
-     "className": "Tentative",
-     "specName": "Retribution",
+     "className": "Melee",
+     "specName": "Shockadin",
+     "roleName": "Dps",
      "status": "primary",
      "position": 11,
      "entryTime": 1798412483
@@ -4247,5 +4248,5 @@
    ]
   }
  ],
- "updated": 1798520118
+ "updated": 1798520434
 }
