@@ -2279,7 +2279,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798521971,
+   "lastUpdated": 1798584693,
    "signUps": [
     {
      "name": "Peek",
@@ -2528,7 +2528,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798521971265,
+    "at": 1798584693896,
     "slots": [
      {
       "name": "Peek",
@@ -2616,7 +2616,7 @@
       "s": 1,
       "spec": "Fire",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Madazz",
@@ -3788,5 +3788,5 @@
    ]
   }
  ],
- "updated": 1798584317
+ "updated": 1798584917
 }
