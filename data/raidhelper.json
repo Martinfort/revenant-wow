@@ -11,7 +11,7 @@
    "channelName": "dalian-barrowdeeps-930pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798429467,
+   "lastUpdated": 1798503404,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -158,7 +158,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798429467327,
+    "at": 1798503404497,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -4027,5 +4027,5 @@
    ]
   }
  ],
- "updated": 1798502717
+ "updated": 1798503617
 }
