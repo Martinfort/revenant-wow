@@ -699,7 +699,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798561905,
+   "lastUpdated": 1798562299,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1153,7 +1153,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798561905540,
+    "at": 1798562299355,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1329,7 +1329,7 @@
       "s": 2,
       "spec": "Shadow",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "WhoAteMyPoptarts",
@@ -3565,5 +3565,5 @@
    ]
   }
  ],
- "updated": 1798562117
+ "updated": 1798562417
 }
