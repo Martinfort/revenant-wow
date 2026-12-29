@@ -252,7 +252,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798506887,
+   "lastUpdated": 1798507418,
    "signUps": [
     {
      "name": "Peek",
@@ -671,7 +671,7 @@
    "comp": {
     "bench": 0,
     "groups": 10,
-    "at": 1798506887218,
+    "at": 1798507418815,
     "slots": [
      {
       "name": "Peek",
@@ -818,12 +818,12 @@
       "cf": "c"
      },
      {
-      "name": "ggnoh",
+      "name": "Pooter McSnooter",
       "g": 4,
       "s": 4,
-      "spec": "Enhancement",
+      "spec": "Combat",
       "role": "Melee",
-      "cf": "x"
+      "cf": "c"
      },
      {
       "name": "Zenith Passage",
@@ -834,12 +834,12 @@
       "cf": ""
      },
      {
-      "name": "Drak",
+      "name": "Froggy",
       "g": 5,
       "s": 1,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "x"
+      "spec": "Demonology",
+      "role": "Ranged",
+      "cf": "c"
      },
      {
       "name": "Udder Bastardo",
@@ -898,10 +898,10 @@
       "cf": "c"
      },
      {
-      "name": "Froggy",
+      "name": "Zlappinz Xeekz",
       "g": 6,
       "s": 4,
-      "spec": "Demonology",
+      "spec": "Beastmastery",
       "role": "Ranged",
       "cf": "c"
      },
@@ -946,11 +946,11 @@
       "cf": "c"
      },
      {
-      "name": "Zlappinz Xeekz",
+      "name": "Family Tree",
       "g": 7,
       "s": 5,
-      "spec": "Beastmastery",
-      "role": "Ranged",
+      "spec": "Restoration",
+      "role": "Healer",
       "cf": "c"
      },
      {
@@ -994,20 +994,20 @@
       "cf": ""
      },
      {
-      "name": "Pooter McSnooter",
-      "g": 9,
+      "name": "Drak",
+      "g": 10,
       "s": 2,
-      "spec": "Combat",
+      "spec": "Retribution",
       "role": "Melee",
-      "cf": "c"
+      "cf": "x"
      },
      {
-      "name": "Family Tree",
-      "g": 9,
-      "s": 4,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": "c"
+      "name": "ggnoh",
+      "g": 10,
+      "s": 3,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": "x"
      },
      {
       "name": "Zuriel",
@@ -4173,5 +4173,5 @@
    ]
   }
  ],
- "updated": 1798506917
+ "updated": 1798507517
 }
