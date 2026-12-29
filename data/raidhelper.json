@@ -3623,7 +3623,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798507922,
+   "lastUpdated": 1798511922,
    "signUps": [
     {
      "name": "Froggy",
@@ -3633,6 +3633,15 @@
      "status": "primary",
      "position": 1,
      "entryTime": 1798507922
+    },
+    {
+     "name": "Beeru",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1798511922
     }
    ]
   },
@@ -4211,5 +4220,5 @@
    ]
   }
  ],
- "updated": 1798511718
+ "updated": 1798512018
 }
