@@ -2,248 +2,6 @@
  "source": "Raid-Helper",
  "events": [
   {
-   "id": "1582594162220339231",
-   "title": "Dalian - 10 Man Barrow Deeps Progression",
-   "description": "Calling this progression because we're going to focus on progging together, learning, and getting better week over week. Consumes are not mandatory. Please have prebis and your gear enchanted. If you can't afford the big boy enchants, get the second best.",
-   "startTime": 1798511400,
-   "endTime": 1798511400,
-   "leaderName": "Daddy \"Little Spoon\" Dalian",
-   "channelName": "dalian-barrowdeeps-930pm-est",
-   "templateId": "wowforever",
-   "color": "255,0,0",
-   "lastUpdated": 1798511403,
-   "signUps": [
-    {
-     "name": "Daddy \"Little Spoon\" Dalian",
-     "className": "Tank",
-     "specName": "Protection",
-     "roleName": "Tanks",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1797390264
-    },
-    {
-     "name": "SquishDG",
-     "className": "Ranged",
-     "specName": "Fire",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 2,
-     "entryTime": 1797979014
-    },
-    {
-     "name": "DejaVudu",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 3,
-     "entryTime": 1797979824
-    },
-    {
-     "name": "Jeffy Sprinkles",
-     "className": "Ranged",
-     "specName": "Affliction",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 4,
-     "entryTime": 1797980173
-    },
-    {
-     "name": "Kiumo",
-     "className": "Melee",
-     "specName": "Combat",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 5,
-     "entryTime": 1797981779
-    },
-    {
-     "name": "Zenith Passage",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 6,
-     "entryTime": 1797982292
-    },
-    {
-     "name": "Moshcraft (Shooty)",
-     "className": "Ranged",
-     "specName": "Marksmanship",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1798054455
-    },
-    {
-     "name": "Deanzo",
-     "className": "Absence",
-     "status": "primary",
-     "position": 8,
-     "entryTime": 1798073428
-    },
-    {
-     "name": "Bison",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1798074101
-    },
-    {
-     "name": "moby extra",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1798077048
-    },
-    {
-     "name": "Bem Forever",
-     "className": "Healer",
-     "specName": "Discipline",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1798248114
-    },
-    {
-     "name": "Haliax Stormblessed",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 12,
-     "entryTime": 1798253526
-    },
-    {
-     "name": "Anti/Furinex/Mageulook",
-     "className": "Tentative",
-     "specName": "Subtlety",
-     "status": "primary",
-     "position": 13,
-     "entryTime": 1798256409
-    },
-    {
-     "name": "Diesal",
-     "className": "Melee",
-     "specName": "Subtlety",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 14,
-     "entryTime": 1798308566
-    },
-    {
-     "name": "Drak",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 15,
-     "entryTime": 1798314039
-    },
-    {
-     "name": "Jaz",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 16,
-     "entryTime": 1798396846
-    }
-   ],
-   "comp": {
-    "bench": 0,
-    "groups": 5,
-    "at": 1798511403250,
-    "slots": [
-     {
-      "name": "Daddy \"Little Spoon\" Dalian",
-      "g": 1,
-      "s": 1,
-      "spec": "Protection",
-      "role": "Tank",
-      "cf": "c"
-     },
-     {
-      "name": "Zenith Passage",
-      "g": 1,
-      "s": 2,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Drak",
-      "g": 1,
-      "s": 3,
-      "spec": "Retribution",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "moby extra",
-      "g": 1,
-      "s": 4,
-      "spec": "Enhancement",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "Bison",
-      "g": 1,
-      "s": 5,
-      "spec": "Feral",
-      "role": "Melee",
-      "cf": "c"
-     },
-     {
-      "name": "DejaVudu",
-      "g": 2,
-      "s": 1,
-      "spec": "Marksmanship",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "SquishDG",
-      "g": 2,
-      "s": 2,
-      "spec": "Fire",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Jeffy Sprinkles",
-      "g": 2,
-      "s": 3,
-      "spec": "Affliction",
-      "role": "Ranged",
-      "cf": "c"
-     },
-     {
-      "name": "Bem Forever",
-      "g": 2,
-      "s": 4,
-      "spec": "Discipline",
-      "role": "Healer",
-      "cf": "c"
-     },
-     {
-      "name": "Jaz",
-      "g": 2,
-      "s": 5,
-      "spec": "Restoration",
-      "role": "Healer",
-      "cf": "c"
-     }
-    ]
-   }
-  },
-  {
    "id": "1585071834095812639",
    "title": "Peek Ony Mon 10pm EST",
    "startTime": 1798513200,
@@ -3682,7 +3440,7 @@
    "channelName": "peek-hyjal-sun-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798496614,
+   "lastUpdated": 1798521971,
    "signUps": [
     {
      "name": "Peek",
@@ -3931,7 +3689,7 @@
    "comp": {
     "bench": 0,
     "groups": 6,
-    "at": 1798496614941,
+    "at": 1798521971265,
     "slots": [
      {
       "name": "Peek",
@@ -4145,6 +3903,44 @@
    }
   },
   {
+   "id": "1582594162220339231",
+   "title": "Dalian - 10 Man Barrow Deeps Progression",
+   "description": "Calling this progression because we're going to focus on progging together, learning, and getting better week over week. Consumes are not mandatory. Please have prebis and your gear enchanted. If you can't afford the big boy enchants, get the second best.",
+   "startTime": 1799116200,
+   "endTime": 1799116200,
+   "leaderName": "Daddy \"Little Spoon\" Dalian",
+   "channelName": "dalian-barrowdeeps-930pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798522063,
+   "signUps": [
+    {
+     "name": "Daddy \"Little Spoon\" Dalian",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1797390264
+    }
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1798522063180,
+    "slots": [
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": "c"
+     }
+    ]
+   }
+  },
+  {
    "id": "1573864113795371070",
    "title": "The Iron Bridge - PvP Event 20v20",
    "description": "This is a 20v20 wargame against the Alliance guild **Anarchy**. The rules are simple. Whichever team successfully gets 10 people across the other team's side of the bridge gets a point.\n\nEach point will be called and the sides will be reset.\n\n*The person who scored the point will become inactive for the remainder of the game!*\n\nSo the game will quickly become 19v20 and so on and so forth.\n\nThe first team to get 10 points, wins!",
@@ -4248,5 +4044,5 @@
    ]
   }
  ],
- "updated": 1798520434
+ "updated": 1798522217
 }
