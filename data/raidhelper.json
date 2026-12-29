@@ -3051,7 +3051,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798559227,
+   "lastUpdated": 1798584133,
    "signUps": [
     {
      "name": "Peek",
@@ -3228,7 +3228,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798559227001,
+    "at": 1798584133252,
     "slots": [
      {
       "name": "Peek",
@@ -3324,7 +3324,7 @@
       "s": 2,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moshcraft (Shooty)",
@@ -3386,7 +3386,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798574847,
+   "lastUpdated": 1798584114,
    "signUps": [
     {
      "name": "Semi",
@@ -3543,7 +3543,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798574847411,
+    "at": 1798584114629,
     "slots": [
      {
       "name": "Jibbling",
@@ -3599,7 +3599,7 @@
       "s": 4,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "GunJammer",
@@ -3788,5 +3788,5 @@
    ]
   }
  ],
- "updated": 1798582517
+ "updated": 1798584317
 }
