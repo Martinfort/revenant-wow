@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798666218,
+   "lastUpdated": 1798667124,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -492,7 +492,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798666218481,
+    "at": 1798667124080,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -532,7 +532,7 @@
       "s": 5,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Diesal",
@@ -2244,14 +2244,14 @@
   {
    "id": "1587935712139940022",
    "title": "Bem - 10 Man Barrow Deeps Progression",
-   "description": "\"Progression\" for the time being until we're confident in our team comp and ability to consistently full clear within our raid window. Please have pre-BiS or comparable gear and your gear enchanted (if you can't afford the big boy enchants, get the second best). Loot is 1SR > MS > OS, with an additional SR next run for voluntarily passing in favor of tier set bonuses, progression-critical tank upgrades, or mains over alts. DE mats will be prioritized to tier winners in the order obtained, with excess mats and unwanted loot sold to fund tank repairs and raid consumables. We're a casual group of friends welcoming anyone looking for good vibes and willing to improve together; raid comp takes priority over signup order, and we ask that you communicate any conflicts within our 3-hour soft / 4-hour hard raid window.",
+   "description": "\"Progression\" for the time being until we're confident in our team comp and ability to consistently full clear within our raid window. Please have pre-BiS or comparable gear and your gear enchanted (if you can't afford the big boy enchants, get the second best).\n\nLoot is 1SR > MS > OS, with an additional SR next run for voluntarily passing in favor of tier set bonuses, progression-critical tank upgrades, or mains over alts. We will restrict SRs on any items that are obvious bis to their respective classes and any others are welcome to roll MS > OS instead to preserve loot integrity. DE mats will be prioritized to tier winners in the order obtained, with excess mats and unwanted loot sold to fund tank repairs and raid consumables. \n\nWe're a casual group of friends welcoming anyone looking for good vibes and willing to improve together. Raid comp takes priority over signup order, and we ask that you communicate any conflicts within our 3-hour soft / 4-hour hard raid window.",
    "startTime": 1799112600,
    "endTime": 1799112600,
    "leaderName": "Bem Forever",
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798667001,
+   "lastUpdated": 1798667290,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2444,7 +2444,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798647571,
+   "lastUpdated": 1798667163,
    "signUps": [
     {
      "name": "Gladstone -  'Buttons'",
@@ -2519,21 +2519,12 @@
      "entryTime": 1798563483
     },
     {
-     "name": "Emerge",
-     "className": "Melee",
-     "specName": "Retribution",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 9,
-     "entryTime": 1798566518
-    },
-    {
      "name": "Mace",
      "className": "Healer",
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1798566801
     },
     {
@@ -2542,7 +2533,7 @@
      "specName": "Demonology",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1798566866
     },
     {
@@ -2551,7 +2542,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1798567293
     },
     {
@@ -2560,7 +2551,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1798568984
     },
     {
@@ -2569,7 +2560,7 @@
      "specName": "Protection",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1798570115
     },
     {
@@ -2578,7 +2569,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1798580010
     },
     {
@@ -2587,7 +2578,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1798582429
     },
     {
@@ -2596,7 +2587,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 17,
+     "position": 16,
      "entryTime": 1798585376
     },
     {
@@ -2605,7 +2596,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 18,
+     "position": 17,
      "entryTime": 1798597301
     },
     {
@@ -2614,7 +2605,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 19,
+     "position": 18,
      "entryTime": 1798598056
     },
     {
@@ -2623,7 +2614,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 20,
+     "position": 19,
      "entryTime": 1798606507
     },
     {
@@ -2632,7 +2623,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 21,
+     "position": 20,
      "entryTime": 1798608704
     },
     {
@@ -2641,7 +2632,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 22,
+     "position": 21,
      "entryTime": 1798614625
     },
     {
@@ -2650,7 +2641,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 23,
+     "position": 22,
      "entryTime": 1798616590
     },
     {
@@ -2659,7 +2650,7 @@
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 24,
+     "position": 23,
      "entryTime": 1798644264
     },
     {
@@ -2668,7 +2659,7 @@
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 25,
+     "position": 24,
      "entryTime": 1798647195
     },
     {
@@ -2677,8 +2668,16 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 26,
+     "position": 25,
      "entryTime": 1798647571
+    },
+    {
+     "name": "Emerge",
+     "className": "Tentative",
+     "specName": "Retribution",
+     "status": "primary",
+     "position": 26,
+     "entryTime": 1798667163
     }
    ]
   },
@@ -3599,5 +3598,5 @@
    ]
   }
  ],
- "updated": 1798667073
+ "updated": 1798667373
 }
