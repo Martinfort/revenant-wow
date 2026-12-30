@@ -1962,7 +1962,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798580104,
+   "lastUpdated": 1798591270,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2100,7 +2100,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798580104620,
+    "at": 1798591270297,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2156,7 +2156,7 @@
       "s": 2,
       "spec": "Shadow",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Dammit Jimmy",
@@ -3060,7 +3060,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798584133,
+   "lastUpdated": 1798591503,
    "signUps": [
     {
      "name": "Peek",
@@ -3237,7 +3237,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798584133252,
+    "at": 1798591503705,
     "slots": [
      {
       "name": "Peek",
@@ -3248,11 +3248,11 @@
       "cf": "c"
      },
      {
-      "name": "Duffman",
+      "name": "Emerge",
       "g": 1,
       "s": 2,
-      "spec": "Protection1",
-      "role": "Tank",
+      "spec": "Retribution",
+      "role": "Melee",
       "cf": "c"
      },
      {
@@ -3376,7 +3376,7 @@
       "cf": "x"
      },
      {
-      "name": "Emerge",
+      "name": "Duffman",
       "g": 4,
       "s": 3,
       "spec": "Protection1",
@@ -3395,7 +3395,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798590129,
+   "lastUpdated": 1798591463,
    "signUps": [
     {
      "name": "Semi",
@@ -3561,10 +3561,10 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798590129050,
+    "at": 1798591463108,
     "slots": [
      {
-      "name": "Jibbling",
+      "name": "Duffman",
       "g": 1,
       "s": 1,
       "spec": "Protection1",
@@ -3580,12 +3580,20 @@
       "cf": ""
      },
      {
+      "name": "Jibbling",
+      "g": 1,
+      "s": 3,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
       "name": "Tank Zynatra",
       "g": 1,
       "s": 4,
       "spec": "Subtlety",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Demon/Mooanu",
@@ -3684,14 +3692,6 @@
       "cf": "x"
      },
      {
-      "name": "Duffman",
-      "g": 4,
-      "s": 3,
-      "spec": "Protection1",
-      "role": "Tank",
-      "cf": ""
-     },
-     {
       "name": "Hydred",
       "g": 4,
       "s": 4,
@@ -3720,7 +3720,7 @@
    "channelName": "zynatras-hyjal",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798586889,
+   "lastUpdated": 1798591248,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3739,6 +3739,15 @@
      "status": "primary",
      "position": 2,
      "entryTime": 1798586889
+    },
+    {
+     "name": "Jersey Jerry",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798591248
     }
    ]
   },
@@ -3846,5 +3855,5 @@
    ]
   }
  ],
- "updated": 1798590318
+ "updated": 1798591520
 }
