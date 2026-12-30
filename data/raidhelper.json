@@ -10,7 +10,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798562877,
+   "lastUpdated": 1798590139,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -158,7 +158,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798562877170,
+    "at": 1798590139528,
     "slots": [
      {
       "name": "Tank Zynatra",
@@ -706,7 +706,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798587222,
+   "lastUpdated": 1798590257,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1169,7 +1169,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798587222856,
+    "at": 1798590257083,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1289,7 +1289,7 @@
       "s": 5,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Zenith Passage",
@@ -3395,7 +3395,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798588099,
+   "lastUpdated": 1798590129,
    "signUps": [
     {
      "name": "Semi",
@@ -3561,7 +3561,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798588099245,
+    "at": 1798590129050,
     "slots": [
      {
       "name": "Jibbling",
@@ -3580,6 +3580,14 @@
       "cf": ""
      },
      {
+      "name": "Tank Zynatra",
+      "g": 1,
+      "s": 4,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
       "name": "Demon/Mooanu",
       "g": 1,
       "s": 5,
@@ -3594,14 +3602,6 @@
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": "c"
-     },
-     {
-      "name": "Froggy",
-      "g": 2,
-      "s": 2,
-      "spec": "Demonology",
-      "role": "Ranged",
-      "cf": "x"
      },
      {
       "name": "Daddy Moo",
@@ -3697,6 +3697,14 @@
       "s": 4,
       "spec": "Assassination",
       "role": "Melee",
+      "cf": "x"
+     },
+     {
+      "name": "Froggy",
+      "g": 4,
+      "s": 5,
+      "spec": "Demonology",
+      "role": "Ranged",
       "cf": "x"
      }
     ]
@@ -3838,5 +3846,5 @@
    ]
   }
  ],
- "updated": 1798588218
+ "updated": 1798590318
 }
