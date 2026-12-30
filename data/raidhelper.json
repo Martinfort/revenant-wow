@@ -2593,7 +2593,7 @@
    "channelName": "peek-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798597671,
+   "lastUpdated": 1798642330,
    "signUps": [
     {
      "name": "Peek",
@@ -2770,7 +2770,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798597671458,
+    "at": 1798642330861,
     "slots": [
      {
       "name": "Peek",
@@ -2802,7 +2802,7 @@
       "s": 4,
       "spec": "Combat",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "ShamaMaamu",
@@ -3501,5 +3501,5 @@
    ]
   }
  ],
- "updated": 1798642220
+ "updated": 1798642520
 }
