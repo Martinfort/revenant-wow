@@ -3413,7 +3413,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798591463,
+   "lastUpdated": 1798600752,
    "signUps": [
     {
      "name": "Semi",
@@ -3579,7 +3579,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798591463108,
+    "at": 1798600752577,
     "slots": [
      {
       "name": "Duffman",
@@ -3891,5 +3891,5 @@
    ]
   }
  ],
- "updated": 1798598118
+ "updated": 1798600818
 }
