@@ -2251,7 +2251,7 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798670334,
+   "lastUpdated": 1798671945,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2297,6 +2297,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798670334
+    },
+    {
+     "name": "[RP] Korn Leadr",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798671945
     }
    ]
   },
@@ -3608,5 +3617,5 @@
    ]
   }
  ],
- "updated": 1798670373
+ "updated": 1798672219
 }
