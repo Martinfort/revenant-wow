@@ -2251,7 +2251,7 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798666219,
+   "lastUpdated": 1798667001,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2279,6 +2279,15 @@
      "status": "primary",
      "position": 3,
      "entryTime": 1798666219
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1798667001
     }
    ]
   },
@@ -3590,5 +3599,5 @@
    ]
   }
  ],
- "updated": 1798666473
+ "updated": 1798667073
 }
