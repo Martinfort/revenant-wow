@@ -706,7 +706,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798605009,
+   "lastUpdated": 1798605017,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1168,17 +1168,17 @@
     {
      "name": "Corrupt Forsaken",
      "className": "Ranged",
-     "specName": "Demonology",
+     "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
      "position": 52,
-     "entryTime": 1798605009
+     "entryTime": 1798605017
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798605009609,
+    "at": 1798605017796,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3756,7 +3756,7 @@
    "channelName": "zynatras-hyjal",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798592762,
+   "lastUpdated": 1798605132,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3802,6 +3802,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798592762
+    },
+    {
+     "name": "Corrupt Forsaken",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798605132
     }
    ]
   },
@@ -3909,5 +3918,5 @@
    ]
   }
  ],
- "updated": 1798605018
+ "updated": 1798605318
 }
