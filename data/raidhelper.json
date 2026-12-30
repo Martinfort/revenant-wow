@@ -2251,7 +2251,7 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798667378,
+   "lastUpdated": 1798670334,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2288,6 +2288,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1798667001
+    },
+    {
+     "name": "Jaz",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798670334
     }
    ]
   },
@@ -3599,5 +3608,5 @@
    ]
   }
  ],
- "updated": 1798669473
+ "updated": 1798670373
 }
