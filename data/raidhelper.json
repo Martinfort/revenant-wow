@@ -1513,7 +1513,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798604966,
+   "lastUpdated": 1798612049,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1805,7 +1805,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798604966225,
+    "at": 1798612049151,
     "slots": [
      {
       "name": "Drak",
@@ -1933,7 +1933,7 @@
       "s": 1,
       "spec": "Holy1",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Aragorn Isildur",
@@ -4160,5 +4160,5 @@
    ]
   }
  ],
- "updated": 1798611619
+ "updated": 1798612219
 }
