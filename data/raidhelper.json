@@ -1527,7 +1527,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798646143,
+   "lastUpdated": 1798646426,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1638,19 +1638,12 @@
      "entryTime": 1798607947
     },
     {
-     "name": "Jeffy Sprinkles",
-     "className": "Absence",
-     "status": "primary",
-     "position": 13,
-     "entryTime": 1798608432
-    },
-    {
      "name": "SPEED",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1798611107
     },
     {
@@ -1659,7 +1652,7 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1798639481
     },
     {
@@ -1668,8 +1661,17 @@
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 16,
+     "position": 15,
      "entryTime": 1798646143
+    },
+    {
+     "name": "Jeffy Sprinkles",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798646426
     }
    ]
   },
@@ -3528,5 +3530,5 @@
    ]
   }
  ],
- "updated": 1798646422
+ "updated": 1798646720
 }
