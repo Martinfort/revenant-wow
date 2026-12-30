@@ -706,7 +706,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798605017,
+   "lastUpdated": 1798608012,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1178,7 +1178,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798605017796,
+    "at": 1798608012055,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -1202,7 +1202,7 @@
       "s": 3,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Søsørry",
@@ -1980,7 +1980,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798591270,
+   "lastUpdated": 1798607984,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -2118,7 +2118,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798591270297,
+    "at": 1798607984363,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -2134,7 +2134,7 @@
       "s": 2,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "SPEED",
@@ -2202,6 +2202,128 @@
      }
     ]
    }
+  },
+  {
+   "id": "1587700628577189920",
+   "title": "Hyjal continuation",
+   "description": "lets kill diss",
+   "startTime": 1798855200,
+   "endTime": 1798855200,
+   "leaderName": "Zerxy (Lawd)",
+   "channelName": "zerxspeed-hyjal-9pm-est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798607947,
+   "signUps": [
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1798607738
+    },
+    {
+     "name": "Zenith Passage",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1798607860
+    },
+    {
+     "name": "Moopain",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798607873
+    },
+    {
+     "name": "Dillinger Escapeplan",
+     "className": "Healer",
+     "specName": "Holy",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1798607876
+    },
+    {
+     "name": "Mike Kielbasa",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798607878
+    },
+    {
+     "name": "Husker Broh",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798607882
+    },
+    {
+     "name": "Bluejay Dread",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798607912
+    },
+    {
+     "name": "Bem Forever",
+     "className": "Healer",
+     "specName": "Discipline",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798607918
+    },
+    {
+     "name": "Skyborne Identity",
+     "className": "Melee",
+     "specName": "Fury",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798607928
+    },
+    {
+     "name": "Varcoo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798607931
+    },
+    {
+     "name": "Chillidog Xx",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798607934
+    },
+    {
+     "name": "SquishDG",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1798607947
+    }
+   ]
   },
   {
    "id": "1587281961867677780",
@@ -3936,5 +4058,5 @@
    ]
   }
  ],
- "updated": 1798606832
+ "updated": 1798608019
 }
