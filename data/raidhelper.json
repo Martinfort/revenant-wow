@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798643164,
+   "lastUpdated": 1798656389,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -492,7 +492,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798643164475,
+    "at": 1798656389939,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -3548,5 +3548,5 @@
    ]
   }
  ],
- "updated": 1798647620
+ "updated": 1798656619
 }
