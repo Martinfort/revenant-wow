@@ -3413,7 +3413,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798600752,
+   "lastUpdated": 1798601049,
    "signUps": [
     {
      "name": "Semi",
@@ -3579,7 +3579,7 @@
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798600752577,
+    "at": 1798601049703,
     "slots": [
      {
       "name": "Duffman",
@@ -3587,7 +3587,7 @@
       "s": 1,
       "spec": "Protection1",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Ronny Ruckboots",
@@ -3603,7 +3603,7 @@
       "s": 3,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Tank Zynatra",
@@ -3891,5 +3891,5 @@
    ]
   }
  ],
- "updated": 1798600818
+ "updated": 1798601118
 }
