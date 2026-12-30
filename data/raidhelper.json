@@ -3720,7 +3720,7 @@
    "channelName": "zynatras-hyjal",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798592395,
+   "lastUpdated": 1798592409,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3752,11 +3752,11 @@
     {
      "name": "Rokthar",
      "className": "Healer",
-     "specName": "Restoration",
+     "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
      "position": 4,
-     "entryTime": 1798592395
+     "entryTime": 1798592409
     }
    ]
   },
@@ -3864,5 +3864,5 @@
    ]
   }
  ],
- "updated": 1798592418
+ "updated": 1798592718
 }
