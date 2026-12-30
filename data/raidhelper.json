@@ -3921,7 +3921,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798609024,
+   "lastUpdated": 1798609943,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3958,6 +3958,15 @@
      "status": "primary",
      "position": 4,
      "entryTime": 1798609024
+    },
+    {
+     "name": "Envy",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798609943
     }
    ]
   },
@@ -4142,5 +4151,5 @@
    ]
   }
  ],
- "updated": 1798609219
+ "updated": 1798610120
 }
