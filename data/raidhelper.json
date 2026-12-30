@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798610477,
+   "lastUpdated": 1798642110,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -483,7 +483,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798610477077,
+    "at": 1798642110771,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -755,7 +755,7 @@
       "s": 4,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Mike Kielbasa",
@@ -3501,5 +3501,5 @@
    ]
   }
  ],
- "updated": 1798639520
+ "updated": 1798642220
 }
