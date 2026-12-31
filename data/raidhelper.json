@@ -1805,6 +1805,29 @@
    ]
   },
   {
+   "id": "1588067904908296286",
+   "title": "Barrows deeps last boss",
+   "description": "quick kills",
+   "startTime": 1798943400,
+   "endTime": 1798943400,
+   "leaderName": "Zerxy (Lawd)",
+   "channelName": "zerxspeed-barrowdeeps-10pm",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798695301,
+   "signUps": [
+    {
+     "name": "Zerxy (Lawd)",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1798695301
+    }
+   ]
+  },
+  {
    "id": "1584440943774535733",
    "title": "Peek Hyjal Sunday 10pm EST",
    "startTime": 1799031600,
@@ -3840,5 +3863,5 @@
    ]
   }
  ],
- "updated": 1798695020
+ "updated": 1798695321
 }
