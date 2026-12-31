@@ -1243,7 +1243,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798756645,
+   "lastUpdated": 1798760839,
    "signUps": [
     {
      "name": "Gladstone -  'Buttons'",
@@ -1514,6 +1514,15 @@
      "status": "primary",
      "position": 30,
      "entryTime": 1798756645
+    },
+    {
+     "name": "Cades",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 31,
+     "entryTime": 1798760839
     }
    ]
   },
@@ -2643,5 +2652,5 @@
    ]
   }
  ],
- "updated": 1798760419
+ "updated": 1798761019
 }
