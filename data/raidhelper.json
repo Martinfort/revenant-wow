@@ -2269,14 +2269,14 @@
   {
    "id": "1587935712139940022",
    "title": "Bem - 10 Man Barrow Deeps Progression",
-   "description": "\"Progression\" for the time being until we're confident in our team comp and ability to consistently full clear within our raid window. Please have pre-BiS or comparable gear and your gear enchanted (if you can't afford the big boy enchants, get the second best).\n\nLoot is 1SR > MS > OS, with an additional SR next run for voluntarily passing in favor of tier set bonuses, progression-critical tank upgrades, or mains over alts. We will restrict SRs on any items that are obvious bis to their respective classes and any others are welcome to roll MS > OS instead to preserve loot integrity. DE mats will be prioritized to tier winners in the order obtained, with excess mats and unwanted loot sold to fund tank repairs and raid consumables. \n\nWe're a casual group of friends welcoming anyone looking for good vibes and willing to improve together. Raid comp takes priority over signup order, and we ask that you communicate any conflicts within our 3-hour soft-cap / 4-hour hard-cap raid time window.",
+   "description": "\"Progression\" for the time being until we're confident in our team comp and ability to consistently full clear within our raid window. Please have pre-BiS or comparable gear and your gear enchanted (if you can't afford the big boy enchants, get the second best or whatever you can afford!).\n\nLoot is 1SR > MS > OS, and we will be implementing SR+ for \"dry protection\" where you get +x to your roll every time you consecutively SR the same item week-to-week. An additional SR will be awarded for the next run for voluntarily passing in favor of tier set bonuses, progression-critical tank upgrades, or mains over alts. We will restrict SRs on items that are obvious BiS for their respective classes, and others are welcome to roll MS > OS so gear is prioritized effectively. Disenchanted gear, excess mats, and unwanted loot will be funneled into the guild bank to fund tank repairs and raid consumables as much as we possibly can.\n\nReach out to Bem Forever here or in-game if you have any questions.\n\nWe're a casual group of friends welcoming anyone looking for good vibes and willing to improve together. Raid comp takes priority over signup order, and we ask that you communicate any conflicts if they would fall with our 3-hour soft-cap / 4-hour hard-cap raid time window.",
    "startTime": 1799112600,
    "endTime": 1799112600,
    "leaderName": "Bem Forever",
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798687377,
+   "lastUpdated": 1798688373,
    "signUps": [
     {
      "name": "SquishDG",
@@ -3831,5 +3831,5 @@
    ]
   }
  ],
- "updated": 1798688211
+ "updated": 1798688510
 }
