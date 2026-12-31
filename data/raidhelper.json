@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798669286,
+   "lastUpdated": 1798675754,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -492,7 +492,7 @@
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798669286238,
+    "at": 1798675754428,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -620,7 +620,7 @@
       "s": 1,
       "spec": "Retribution",
       "role": "Melee",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Moopain",
@@ -3044,7 +3044,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798675486,
+   "lastUpdated": 1798675569,
    "signUps": [
     {
      "name": "Semi",
@@ -3236,8 +3236,8 @@
    ],
    "comp": {
     "bench": 0,
-    "groups": 4,
-    "at": 1798675486422,
+    "groups": 5,
+    "at": 1798675569146,
     "slots": [
      {
       "name": "Duffman",
@@ -3352,24 +3352,48 @@
       "cf": ""
      },
      {
-      "name": "DejaVudu",
+      "name": "Synex",
       "g": 4,
       "s": 1,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "DORGAIN",
+      "g": 4,
+      "s": 2,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Nineball",
+      "g": 4,
+      "s": 3,
+      "spec": "Subtlety",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "DejaVudu",
+      "g": 5,
+      "s": 2,
       "spec": "Marksmanship",
       "role": "Ranged",
       "cf": "x"
      },
      {
       "name": "Kal",
-      "g": 4,
-      "s": 2,
+      "g": 5,
+      "s": 3,
       "spec": "Affliction",
       "role": "Ranged",
       "cf": "x"
      },
      {
       "name": "Hydred",
-      "g": 4,
+      "g": 5,
       "s": 4,
       "spec": "Assassination",
       "role": "Melee",
@@ -3377,7 +3401,7 @@
      },
      {
       "name": "Froggy",
-      "g": 4,
+      "g": 5,
       "s": 5,
       "spec": "Demonology",
       "role": "Ranged",
@@ -3396,7 +3420,7 @@
    "channelName": "zynatras-zynesdays-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798609943,
+   "lastUpdated": 1798675774,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -3442,6 +3466,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798609943
+    },
+    {
+     "name": "Kiumo",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798675774
     }
    ]
   },
@@ -3626,5 +3659,5 @@
    ]
   }
  ],
- "updated": 1798675519
+ "updated": 1798675819
 }
