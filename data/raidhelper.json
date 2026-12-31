@@ -2276,24 +2276,15 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798680255,
+   "lastUpdated": 1798687377,
    "signUps": [
-    {
-     "name": "Bem Forever",
-     "className": "Healer",
-     "specName": "Discipline",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1798663784
-    },
     {
      "name": "SquishDG",
      "className": "Ranged",
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 2,
+     "position": 1,
      "entryTime": 1798663917
     },
     {
@@ -2302,7 +2293,7 @@
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 3,
+     "position": 2,
      "entryTime": 1798666219
     },
     {
@@ -2311,7 +2302,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 4,
+     "position": 3,
      "entryTime": 1798667001
     },
     {
@@ -2320,7 +2311,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1798670334
     },
     {
@@ -2329,7 +2320,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1798671945
     },
     {
@@ -2338,8 +2329,17 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1798680255
+    },
+    {
+     "name": "Bem Forever",
+     "className": "Ranged",
+     "specName": "Shadow",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798687377
     }
    ]
   },
@@ -3078,7 +3078,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798675569,
+   "lastUpdated": 1798687588,
    "signUps": [
     {
      "name": "Semi",
@@ -3271,7 +3271,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798675569146,
+    "at": 1798687588960,
     "slots": [
      {
       "name": "Duffman",
@@ -3391,7 +3391,7 @@
       "s": 1,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DORGAIN",
@@ -3447,14 +3447,14 @@
   {
    "id": "1587995482347671625",
    "title": "unnamed",
-   "description": "\"Progression\" for the time being until we're confident in our team comp and ability to consistently full clear within our raid window. Please have pre-BiS or comparable gear and your gear enchanted (if you can't afford the big boy enchants, get the second best or whatever you can afford!).\n\n▶️    Cleanups same time Thursdays!    ◀️\n\nLoot is 2SR > MS > OS, and we will be implementing SR+ for \"dry protection\" where you get +x number to your roll every time you consecutively SR the same item week-to-week. We will restrict SRs on any items that are obvious bis to their respective classes and any others are welcome to roll MS > OS instead to preserve loot integrity. Disenchanted gear, excess mats, and unwanted loot will be funneled into the guild bank to fund tank repairs and raid consumables as much as we possibly can. \n\nReach out to Bem Forever here or in-game if you have any questions.\n\nWe're a casual group of friends welcoming anyone looking for good vibes and willing to improve together. Raid comp takes priority over signup order, and we ask that you communicate any conflicts within our 3-hour soft-cap / 4-hour hard-cap raid time window.",
+   "description": "\"Progression\" for the time being until we're confident in our team comp and ability to consistently full clear within our raid window. Please have pre-BiS or comparable gear and your gear enchanted (if you can't afford the big boy enchants, get the second best or whatever you can afford!).\n\nLoot is 1SR > MS > OS, and we will be implementing SR+ for \"dry protection\" where you get +x to your roll every time you consecutively SR the same item week-to-week. An additional SR will be awarded for the next run for voluntarily passing in favor of tier set bonuses, progression-critical tank upgrades, or mains over alts. We will restrict SRs on items that are obvious BiS for their respective classes, and others are welcome to roll MS > OS so gear is prioritized effectively. Disenchanted gear, excess mats, and unwanted loot will be funneled into the guild bank to fund tank repairs and raid consumables as much as we possibly can.\n\nReach out to Bem Forever here or in-game if you have any questions.\n\nWe're a casual group of friends welcoming anyone looking for good vibes and willing to improve together. Raid comp takes priority over signup order, and we ask that you communicate any conflicts if they would fall with our 3-hour soft-cap / 4-hour hard-cap raid time window.",
    "startTime": 1799195400,
    "endTime": 1799195400,
    "leaderName": "Bem Forever",
    "channelName": "red-green-show-hyjal-8est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798685746,
+   "lastUpdated": 1798687584,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -3822,5 +3822,5 @@
    ]
   }
  ],
- "updated": 1798686110
+ "updated": 1798687612
 }
