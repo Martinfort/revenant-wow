@@ -3044,7 +3044,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798636445,
+   "lastUpdated": 1798675486,
    "signUps": [
     {
      "name": "Semi",
@@ -3223,12 +3223,21 @@
      "status": "primary",
      "position": 20,
      "entryTime": 1798636445
+    },
+    {
+     "name": "Nineball",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 21,
+     "entryTime": 1798675289
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 4,
-    "at": 1798636445629,
+    "at": 1798675486422,
     "slots": [
      {
       "name": "Duffman",
@@ -3617,5 +3626,5 @@
    ]
   }
  ],
- "updated": 1798672219
+ "updated": 1798675519
 }
