@@ -11,7 +11,7 @@
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798675754,
+   "lastUpdated": 1798676013,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -453,21 +453,12 @@
      "entryTime": 1798513913
     },
     {
-     "name": "Rokthar",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 50,
-     "entryTime": 1798556848
-    },
-    {
      "name": "Godinette",
      "className": "Healer",
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 51,
+     "position": 50,
      "entryTime": 1798573998
     },
     {
@@ -476,7 +467,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 52,
+     "position": 51,
      "entryTime": 1798605017
     },
     {
@@ -485,14 +476,23 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 53,
+     "position": 52,
      "entryTime": 1798643152
+    },
+    {
+     "name": "Rokthar",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 53,
+     "entryTime": 1798676000
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798675754428,
+    "at": 1798676013934,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -819,7 +819,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798612049,
+   "lastUpdated": 1798676032,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1084,9 +1084,8 @@
     },
     {
      "name": "Rokthar",
-     "className": "Healer",
+     "className": "Tentative",
      "specName": "Restoration",
-     "roleName": "Healers",
      "status": "primary",
      "position": 31,
      "entryTime": 1798556837
@@ -1111,7 +1110,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798612049151,
+    "at": 1798676032074,
     "slots": [
      {
       "name": "Drak",
@@ -3659,5 +3658,5 @@
    ]
   }
  ],
- "updated": 1798675819
+ "updated": 1798676119
 }
