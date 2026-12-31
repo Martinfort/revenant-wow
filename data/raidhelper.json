@@ -326,7 +326,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798681016,
+   "lastUpdated": 1798753645,
    "signUps": [
     {
      "name": "Froggy",
@@ -411,12 +411,12 @@
     },
     {
      "name": "ducsonparade",
-     "className": "Melee",
-     "specName": "Enhancement",
-     "roleName": "Dps",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
      "status": "primary",
      "position": 10,
-     "entryTime": 1798681016
+     "entryTime": 1798753645
     }
    ]
   },
@@ -2616,5 +2616,5 @@
    ]
   }
  ],
- "updated": 1798750819
+ "updated": 1798753819
 }
