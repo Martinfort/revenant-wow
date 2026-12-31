@@ -1292,8 +1292,8 @@
    "leaderName": "Zerxy (Lawd)",
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798661026,
+   "color": "255,0,0",
+   "lastUpdated": 1798686003,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1431,7 +1431,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798661026140,
+    "at": 1798686003667,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3822,5 +3822,5 @@
    ]
   }
  ],
- "updated": 1798685810
+ "updated": 1798686110
 }
