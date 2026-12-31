@@ -1834,7 +1834,7 @@
    "channelName": "demon-barrows-mon-11pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798687588,
+   "lastUpdated": 1798748877,
    "signUps": [
     {
      "name": "Semi",
@@ -2027,7 +2027,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798687588960,
+    "at": 1798748877505,
     "slots": [
      {
       "name": "Duffman",
@@ -2043,7 +2043,7 @@
       "s": 2,
       "spec": "Protection",
       "role": "Tank",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Jibbling",
@@ -2616,5 +2616,5 @@
    ]
   }
  ],
- "updated": 1798746319
+ "updated": 1798749019
 }
