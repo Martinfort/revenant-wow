@@ -11,7 +11,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798694976,
+   "lastUpdated": 1798739826,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -183,6 +183,15 @@
      "status": "primary",
      "position": 19,
      "entryTime": 1798694976
+    },
+    {
+     "name": "Sankura Elite",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 20,
+     "entryTime": 1798739826
     }
    ]
   },
@@ -2571,5 +2580,5 @@
    ]
   }
  ],
- "updated": 1798739419
+ "updated": 1798740019
 }
