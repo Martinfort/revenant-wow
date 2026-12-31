@@ -3454,7 +3454,7 @@
    "channelName": "red-green-show-hyjal-8est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798684429,
+   "lastUpdated": 1798685746,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -3561,6 +3561,15 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1798684429
+    },
+    {
+     "name": "Beeru",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1798685746
     }
    ]
   },
@@ -3813,5 +3822,5 @@
    ]
   }
  ],
- "updated": 1798684610
+ "updated": 1798685810
 }
