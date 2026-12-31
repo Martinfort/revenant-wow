@@ -3454,7 +3454,7 @@
    "channelName": "red-green-show-hyjal-730pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798687668,
+   "lastUpdated": 1798688022,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -3570,6 +3570,15 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1798685746
+    },
+    {
+     "name": "Absaloom",
+     "className": "Tank",
+     "specName": "Protection1",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1798688022
     }
    ]
   },
@@ -3822,5 +3831,5 @@
    ]
   }
  ],
- "updated": 1798687910
+ "updated": 1798688211
 }
