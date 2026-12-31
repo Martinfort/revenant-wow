@@ -326,7 +326,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798753645,
+   "lastUpdated": 1798754839,
    "signUps": [
     {
      "name": "Froggy",
@@ -417,6 +417,15 @@
      "status": "primary",
      "position": 10,
      "entryTime": 1798753645
+    },
+    {
+     "name": "Stabbin Ju",
+     "className": "Tank",
+     "specName": "Guardian",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798754839
     }
    ]
   },
@@ -2625,5 +2634,5 @@
    ]
   }
  ],
- "updated": 1798754720
+ "updated": 1798755020
 }
