@@ -1711,7 +1711,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798701284,
+   "lastUpdated": 1798701313,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1757,6 +1757,15 @@
      "status": "primary",
      "position": 5,
      "entryTime": 1798701255
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798701313
     }
    ]
   },
@@ -4003,5 +4012,5 @@
    ]
   }
  ],
- "updated": 1798701322
+ "updated": 1798701622
 }
