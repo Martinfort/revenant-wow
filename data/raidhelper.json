@@ -10,8 +10,8 @@
    "leaderName": "Daddy \"Little Spoon\" Dalian",
    "channelName": "dalian-40man-onyxia",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798676013,
+   "color": "255,0,0",
+   "lastUpdated": 1798682409,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -292,21 +292,12 @@
      "entryTime": 1798344550
     },
     {
-     "name": "Hans Moleman",
-     "className": "Melee",
-     "specName": "Fury",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 32,
-     "entryTime": 1798358128
-    },
-    {
      "name": "Larry",
      "className": "Melee",
      "specName": "Enhancement",
      "roleName": "Dps",
      "status": "primary",
-     "position": 33,
+     "position": 32,
      "entryTime": 1798380659
     },
     {
@@ -315,7 +306,7 @@
      "specName": "Assassination",
      "roleName": "Dps",
      "status": "primary",
-     "position": 34,
+     "position": 33,
      "entryTime": 1798394205
     },
     {
@@ -324,7 +315,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 35,
+     "position": 34,
      "entryTime": 1798409792
     },
     {
@@ -333,7 +324,7 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 36,
+     "position": 35,
      "entryTime": 1798411741
     },
     {
@@ -341,7 +332,7 @@
      "className": "Tentative",
      "specName": "Retribution",
      "status": "primary",
-     "position": 37,
+     "position": 36,
      "entryTime": 1798412532
     },
     {
@@ -350,7 +341,7 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 38,
+     "position": 37,
      "entryTime": 1798426412
     },
     {
@@ -359,7 +350,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 39,
+     "position": 38,
      "entryTime": 1798428034
     },
     {
@@ -368,7 +359,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 40,
+     "position": 39,
      "entryTime": 1798429816
     },
     {
@@ -377,7 +368,7 @@
      "specName": "Shockadin",
      "roleName": "Dps",
      "status": "primary",
-     "position": 41,
+     "position": 40,
      "entryTime": 1798430195
     },
     {
@@ -386,17 +377,8 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 42,
+     "position": 41,
      "entryTime": 1798442190
-    },
-    {
-     "name": "Myrdinn",
-     "className": "Healer",
-     "specName": "Restoration",
-     "roleName": "Healers",
-     "status": "primary",
-     "position": 43,
-     "entryTime": 1798475991
     },
     {
      "name": "Blink Lesnar",
@@ -404,7 +386,7 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 44,
+     "position": 42,
      "entryTime": 1798484827
     },
     {
@@ -413,7 +395,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 45,
+     "position": 43,
      "entryTime": 1798494550
     },
     {
@@ -422,7 +404,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 46,
+     "position": 44,
      "entryTime": 1798495397
     },
     {
@@ -431,7 +413,7 @@
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 47,
+     "position": 45,
      "entryTime": 1798503765
     },
     {
@@ -440,7 +422,7 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 48,
+     "position": 46,
      "entryTime": 1798506432
     },
     {
@@ -449,7 +431,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 49,
+     "position": 47,
      "entryTime": 1798513913
     },
     {
@@ -458,7 +440,7 @@
      "specName": "Holy",
      "roleName": "Healers",
      "status": "primary",
-     "position": 50,
+     "position": 48,
      "entryTime": 1798573998
     },
     {
@@ -467,7 +449,7 @@
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 51,
+     "position": 49,
      "entryTime": 1798605017
     },
     {
@@ -476,7 +458,7 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 52,
+     "position": 50,
      "entryTime": 1798643152
     },
     {
@@ -485,14 +467,31 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 53,
+     "position": 51,
      "entryTime": 1798676000
+    },
+    {
+     "name": "Hans Moleman",
+     "className": "Tentative",
+     "specName": "Fury",
+     "status": "primary",
+     "position": 52,
+     "entryTime": 1798680816
+    },
+    {
+     "name": "Myrdinn",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 53,
+     "entryTime": 1798681415
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 8,
-    "at": 1798676013934,
+    "at": 1798682409734,
     "slots": [
      {
       "name": "Daddy \"Little Spoon\" Dalian",
@@ -644,7 +643,7 @@
       "s": 4,
       "spec": "Fury",
       "role": "Melee",
-      "cf": ""
+      "cf": "x"
      },
      {
       "name": "Larry",
@@ -740,7 +739,7 @@
       "s": 1,
       "spec": "Marksmanship",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "DejaVudu",
@@ -772,7 +771,7 @@
       "s": 1,
       "spec": "Discipline",
       "role": "Healer",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Dillinger Escapeplan",
@@ -818,8 +817,8 @@
    "leaderName": "Daddy \"Little Spoon\" Dalian",
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798676032,
+   "color": "255,0,0",
+   "lastUpdated": 1798684204,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -1105,12 +1104,21 @@
      "status": "primary",
      "position": 33,
      "entryTime": 1798604953
+    },
+    {
+     "name": "Sankura Elite",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 34,
+     "entryTime": 1798679444
     }
    ],
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798676032074,
+    "at": 1798684204601,
     "slots": [
      {
       "name": "Drak",
@@ -1518,7 +1526,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798665466,
+   "lastUpdated": 1798682112,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1672,6 +1680,15 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1798665466
+    },
+    {
+     "name": "ggnoh",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1798682112
     }
    ]
   },
@@ -1684,7 +1701,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798606156,
+   "lastUpdated": 1798681016,
    "signUps": [
     {
      "name": "Froggy",
@@ -1766,6 +1783,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798606156
+    },
+    {
+     "name": "ducsonparade",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798681016
     }
    ]
   },
@@ -2250,7 +2276,7 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798671945,
+   "lastUpdated": 1798680255,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2305,6 +2331,15 @@
      "status": "primary",
      "position": 6,
      "entryTime": 1798671945
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798680255
     }
    ]
   },
@@ -3410,6 +3445,117 @@
    }
   },
   {
+   "id": "1587995482347671625",
+   "title": "unnamed",
+   "description": "\"Progression\" for the time being until we're confident in our team comp and ability to consistently full clear within our raid window. Please have pre-BiS or comparable gear and your gear enchanted (if you can't afford the big boy enchants, get the second best or whatever you can afford!).\n\n▶️    Cleanups same time Thursdays!    ◀️\n\nLoot is 2SR > MS > OS, and we will be implementing SR+ for \"dry protection\" where you get +x number to your roll every time you consecutively SR the same item week-to-week. We will restrict SRs on any items that are obvious bis to their respective classes and any others are welcome to roll MS > OS instead to preserve loot integrity. Disenchanted gear, excess mats, and unwanted loot will be funneled into the guild bank to fund tank repairs and raid consumables as much as we possibly can. \n\nReach out to Bem Forever here or in-game if you have any questions.\n\nWe're a casual group of friends welcoming anyone looking for good vibes and willing to improve together. Raid comp takes priority over signup order, and we ask that you communicate any conflicts within our 3-hour soft-cap / 4-hour hard-cap raid time window.",
+   "startTime": 1799195400,
+   "endTime": 1799195400,
+   "leaderName": "Bem Forever",
+   "channelName": "red-green-show-hyjal-8est",
+   "templateId": "wowforever",
+   "color": "113,54,138",
+   "lastUpdated": 1798681610,
+   "signUps": [
+    {
+     "name": "Bem Forever",
+     "className": "Healer",
+     "specName": "Discipline",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 1,
+     "entryTime": 1798678038
+    },
+    {
+     "name": "Droobie Forever",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 2,
+     "entryTime": 1798678445
+    },
+    {
+     "name": "Sovamere - Pulls Ass",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 3,
+     "entryTime": 1798678811
+    },
+    {
+     "name": "Name Pending",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 4,
+     "entryTime": 1798678938
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 5,
+     "entryTime": 1798679073
+    },
+    {
+     "name": "Froggy",
+     "className": "Ranged",
+     "specName": "Demonology",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 6,
+     "entryTime": 1798679360
+    },
+    {
+     "name": "Jaz",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798680091
+    },
+    {
+     "name": "tiityfucks",
+     "className": "Melee",
+     "specName": "Enhancement",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798680138
+    },
+    {
+     "name": "Noxygen",
+     "className": "Melee",
+     "specName": "Feral",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798680978
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Absence",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798681033
+    },
+    {
+     "name": "Deanzo",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798681610
+    }
+   ]
+  },
+  {
    "id": "1587705614065205331",
    "title": "Zynatras BD Static",
    "description": "2027 Week 1",
@@ -3658,5 +3804,5 @@
    ]
   }
  ],
- "updated": 1798676119
+ "updated": 1798684325
 }
