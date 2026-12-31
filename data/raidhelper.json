@@ -205,7 +205,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798733919,
+   "lastUpdated": 1798740931,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -305,6 +305,15 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1798733919
+    },
+    {
+     "name": "Aragorn Isildur",
+     "className": "Melee",
+     "specName": "Shockadin",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1798740931
     }
    ]
   },
@@ -2589,5 +2598,5 @@
    ]
   }
  ],
- "updated": 1798740319
+ "updated": 1798741219
 }
