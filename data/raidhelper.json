@@ -2165,7 +2165,7 @@
    "channelName": "red-green-show-hyjal-730pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798688022,
+   "lastUpdated": 1798734589,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2249,19 +2249,12 @@
      "entryTime": 1798680978
     },
     {
-     "name": "DejaVudu",
-     "className": "Absence",
-     "status": "primary",
-     "position": 10,
-     "entryTime": 1798681033
-    },
-    {
      "name": "Deanzo",
      "className": "Ranged",
      "specName": "Affliction",
      "roleName": "Dps",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1798681610
     },
     {
@@ -2270,7 +2263,7 @@
      "specName": "Arcane",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1798684429
     },
     {
@@ -2279,7 +2272,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1798685746
     },
     {
@@ -2288,8 +2281,17 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1798688022
+    },
+    {
+     "name": "DejaVudu",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1798734589
     }
    ]
   },
@@ -2542,5 +2544,5 @@
    ]
   }
  ],
- "updated": 1798734020
+ "updated": 1798734620
 }
