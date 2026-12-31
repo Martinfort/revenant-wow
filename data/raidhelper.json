@@ -978,24 +978,15 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798688373,
+   "lastUpdated": 1798735587,
    "signUps": [
-    {
-     "name": "SquishDG",
-     "className": "Ranged",
-     "specName": "Arcane",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 1,
-     "entryTime": 1798663917
-    },
     {
      "name": "Achilles Bones",
      "className": "Healer",
      "specName": "Holy1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 2,
+     "position": 1,
      "entryTime": 1798666219
     },
     {
@@ -1004,7 +995,7 @@
      "specName": "Fury",
      "roleName": "Dps",
      "status": "primary",
-     "position": 3,
+     "position": 2,
      "entryTime": 1798667001
     },
     {
@@ -1013,7 +1004,7 @@
      "specName": "Restoration",
      "roleName": "Healers",
      "status": "primary",
-     "position": 4,
+     "position": 3,
      "entryTime": 1798670334
     },
     {
@@ -1022,7 +1013,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 5,
+     "position": 4,
      "entryTime": 1798671945
     },
     {
@@ -1031,7 +1022,7 @@
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 6,
+     "position": 5,
      "entryTime": 1798680255
     },
     {
@@ -1040,8 +1031,17 @@
      "specName": "Shadow",
      "roleName": "Dps",
      "status": "primary",
-     "position": 7,
+     "position": 6,
      "entryTime": 1798687377
+    },
+    {
+     "name": "SquishDG",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 7,
+     "entryTime": 1798735587
     }
    ]
   },
@@ -2174,7 +2174,7 @@
    "channelName": "red-green-show-hyjal-730pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798735365,
+   "lastUpdated": 1798735566,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2267,21 +2267,12 @@
      "entryTime": 1798681610
     },
     {
-     "name": "SquishDG",
-     "className": "Ranged",
-     "specName": "Arcane",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 11,
-     "entryTime": 1798684429
-    },
-    {
      "name": "Beeru",
      "className": "Melee",
      "specName": "Retribution",
      "roleName": "Dps",
      "status": "primary",
-     "position": 12,
+     "position": 11,
      "entryTime": 1798685746
     },
     {
@@ -2290,7 +2281,7 @@
      "specName": "Protection1",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 13,
+     "position": 12,
      "entryTime": 1798688022
     },
     {
@@ -2299,7 +2290,7 @@
      "specName": "Marksmanship",
      "roleName": "Dps",
      "status": "primary",
-     "position": 14,
+     "position": 13,
      "entryTime": 1798734589
     },
     {
@@ -2308,8 +2299,17 @@
      "specName": "Subtlety",
      "roleName": "Dps",
      "status": "primary",
-     "position": 15,
+     "position": 14,
      "entryTime": 1798735365
+    },
+    {
+     "name": "SquishDG",
+     "className": "Ranged",
+     "specName": "Fire",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 15,
+     "entryTime": 1798735566
     }
    ]
   },
@@ -2562,5 +2562,5 @@
    ]
   }
  ],
- "updated": 1798735520
+ "updated": 1798735820
 }
