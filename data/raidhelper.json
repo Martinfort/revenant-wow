@@ -1526,7 +1526,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798682112,
+   "lastUpdated": 1798694976,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -1689,6 +1689,15 @@
      "status": "primary",
      "position": 18,
      "entryTime": 1798682112
+    },
+    {
+     "name": "Mighty Boosh",
+     "className": "Healer",
+     "specName": "Restoration",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1798694976
     }
    ]
   },
@@ -3831,5 +3840,5 @@
    ]
   }
  ],
- "updated": 1798688510
+ "updated": 1798695020
 }
