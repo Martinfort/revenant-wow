@@ -2391,7 +2391,7 @@
    "channelName": "zynatras-hyjal",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798608529,
+   "lastUpdated": 1798739338,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2455,6 +2455,15 @@
      "status": "primary",
      "position": 7,
      "entryTime": 1798608529
+    },
+    {
+     "name": "Sankura Elite",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 8,
+     "entryTime": 1798739338
     }
    ]
   },
@@ -2562,5 +2571,5 @@
    ]
   }
  ],
- "updated": 1798735820
+ "updated": 1798739419
 }
