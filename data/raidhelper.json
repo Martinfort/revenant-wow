@@ -335,7 +335,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798820981,
+   "lastUpdated": 1798821858,
    "signUps": [
     {
      "name": "Froggy",
@@ -449,7 +449,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798820981776,
+    "at": 1798821858491,
     "slots": [
      {
       "name": "Ronny Ruckboots",
@@ -465,7 +465,7 @@
       "s": 2,
       "spec": "Guardian",
       "role": "Tank",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Diesal",
@@ -529,7 +529,7 @@
       "s": 5,
       "spec": "Affliction",
       "role": "Ranged",
-      "cf": ""
+      "cf": "c"
      },
      {
       "name": "Kiumo",
@@ -2829,5 +2829,5 @@
    ]
   }
  ],
- "updated": 1798821020
+ "updated": 1798821920
 }
