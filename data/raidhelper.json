@@ -2655,7 +2655,7 @@
    "channelName": "zynatras-hyjal",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798739338,
+   "lastUpdated": 1798826509,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2728,6 +2728,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798739338
+    },
+    {
+     "name": "Hoofman Beer",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798826509
     }
    ]
   },
@@ -2856,5 +2865,5 @@
    ]
   }
  ],
- "updated": 1798826120
+ "updated": 1798826720
 }
