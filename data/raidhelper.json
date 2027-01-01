@@ -333,7 +333,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798828341,
+   "lastUpdated": 1798828673,
    "signUps": [
     {
      "name": "Froggy",
@@ -447,7 +447,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798828341249,
+    "at": 1798828673413,
     "slots": [
      {
       "name": "Ronny Ruckboots",
@@ -2874,5 +2874,5 @@
    ]
   }
  ],
- "updated": 1798828520
+ "updated": 1798828821
 }
