@@ -335,7 +335,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798770234,
+   "lastUpdated": 1798789433,
    "signUps": [
     {
      "name": "Froggy",
@@ -435,6 +435,15 @@
      "status": "primary",
      "position": 11,
      "entryTime": 1798770234
+    },
+    {
+     "name": "Mike Kielbasa",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 12,
+     "entryTime": 1798789433
     }
    ]
   },
@@ -2678,5 +2687,5 @@
    ]
   }
  ],
- "updated": 1798781119
+ "updated": 1798789520
 }
