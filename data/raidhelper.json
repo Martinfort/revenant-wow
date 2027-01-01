@@ -205,7 +205,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798744685,
+   "lastUpdated": 1798777189,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -314,6 +314,15 @@
      "status": "primary",
      "position": 12,
      "entryTime": 1798744685
+    },
+    {
+     "name": "Slim Sizzle",
+     "className": "Ranged",
+     "specName": "Affliction",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 13,
+     "entryTime": 1798777189
     }
    ]
   },
@@ -2661,5 +2670,5 @@
    ]
   }
  ],
- "updated": 1798770319
+ "updated": 1798777219
 }
