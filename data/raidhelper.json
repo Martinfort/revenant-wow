@@ -1014,7 +1014,7 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798765659,
+   "lastUpdated": 1798780988,
    "signUps": [
     {
      "name": "Achilles Bones",
@@ -1096,6 +1096,14 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798765659
+    },
+    {
+     "name": "Numbertwo Blaster Ipeediarrhea",
+     "className": "Tentative",
+     "specName": "Enhancement",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798780988
     }
    ]
   },
@@ -2670,5 +2678,5 @@
    ]
   }
  ],
- "updated": 1798777219
+ "updated": 1798781119
 }
