@@ -2393,7 +2393,7 @@
    "channelName": "red-green-show-hyjal-730pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798812799,
+   "lastUpdated": 1798824051,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2538,6 +2538,15 @@
      "status": "primary",
      "position": 16,
      "entryTime": 1798812799
+    },
+    {
+     "name": "Silho (aka Skusting)",
+     "className": "Melee",
+     "specName": "Combat",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 17,
+     "entryTime": 1798824051
     }
    ]
   },
@@ -2829,5 +2838,5 @@
    ]
   }
  ],
- "updated": 1798822835
+ "updated": 1798824320
 }
