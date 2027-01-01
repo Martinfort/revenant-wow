@@ -2290,7 +2290,7 @@
    "channelName": "red-green-show-hyjal-730pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798735566,
+   "lastUpdated": 1798812799,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2426,6 +2426,15 @@
      "status": "primary",
      "position": 15,
      "entryTime": 1798735566
+    },
+    {
+     "name": "Cades",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 16,
+     "entryTime": 1798812799
     }
    ]
   },
@@ -2696,5 +2705,5 @@
    ]
   }
  ],
- "updated": 1798803919
+ "updated": 1798812919
 }
