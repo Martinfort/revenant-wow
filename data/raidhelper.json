@@ -11,7 +11,7 @@
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798842304,
+   "lastUpdated": 1798842372,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -202,7 +202,166 @@
      "position": 21,
      "entryTime": 1798842304
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1798842372538,
+    "slots": [
+     {
+      "name": "Zerxy (Lawd)",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Moopain",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Søsørry",
+      "g": 1,
+      "s": 3,
+      "spec": "Guardian",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Zenith Passage",
+      "g": 1,
+      "s": 4,
+      "spec": "Retribution",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Skyborne Identity",
+      "g": 1,
+      "s": 5,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Chillidog Xx",
+      "g": 2,
+      "s": 1,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "ggnoh",
+      "g": 2,
+      "s": 2,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Varcoo",
+      "g": 2,
+      "s": 3,
+      "spec": "Combat",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "juug alot",
+      "g": 2,
+      "s": 4,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Voy Danlite",
+      "g": 2,
+      "s": 5,
+      "spec": "Shadow",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Husker Broh",
+      "g": 3,
+      "s": 1,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Mighty Boosh",
+      "g": 3,
+      "s": 2,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Dillinger Escapeplan",
+      "g": 3,
+      "s": 3,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Bem Forever",
+      "g": 3,
+      "s": 4,
+      "spec": "Discipline",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Mike Kielbasa",
+      "g": 4,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "SquishDG",
+      "g": 4,
+      "s": 2,
+      "spec": "Fire",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Trazyn Infinitus (Halorain)",
+      "g": 4,
+      "s": 3,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Jeffy Sprinkles",
+      "g": 4,
+      "s": 4,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Bluejay Dread",
+      "g": 4,
+      "s": 5,
+      "spec": "Affliction",
+      "role": "Ranged",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1588092229942124585",
@@ -2887,5 +3046,5 @@
    ]
   }
  ],
- "updated": 1798842320
+ "updated": 1798842619
 }
