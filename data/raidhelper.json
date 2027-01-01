@@ -205,7 +205,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798828073,
+   "lastUpdated": 1798830916,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -321,6 +321,15 @@
      "status": "primary",
      "position": 13,
      "entryTime": 1798828073
+    },
+    {
+     "name": "Bleedspell ( Vexx Zy )",
+     "className": "Ranged",
+     "specName": "Marksmanship",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 14,
+     "entryTime": 1798830916
     }
    ]
   },
@@ -2874,5 +2883,5 @@
    ]
   }
  ],
- "updated": 1798828821
+ "updated": 1798831220
 }
