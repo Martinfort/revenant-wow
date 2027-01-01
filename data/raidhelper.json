@@ -560,7 +560,7 @@
    "channelName": "zerxspeed-barrowdeeps-10pm",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798695518,
+   "lastUpdated": 1798825965,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -642,6 +642,15 @@
      "status": "primary",
      "position": 9,
      "entryTime": 1798695518
+    },
+    {
+     "name": "juug alot",
+     "className": "Melee",
+     "specName": "Assassination",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 10,
+     "entryTime": 1798825965
     }
    ]
   },
@@ -2847,5 +2856,5 @@
    ]
   }
  ],
- "updated": 1798824920
+ "updated": 1798826120
 }
