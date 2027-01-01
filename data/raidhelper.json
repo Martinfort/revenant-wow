@@ -326,7 +326,7 @@
    "channelName": "froggy-10man-bd-8pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798754839,
+   "lastUpdated": 1798770234,
    "signUps": [
     {
      "name": "Froggy",
@@ -383,21 +383,12 @@
      "entryTime": 1798552614
     },
     {
-     "name": "Hoofman Beer",
-     "className": "Melee",
-     "specName": "Feral",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1798561180
-    },
-    {
      "name": "Kiumo",
      "className": "Melee",
      "specName": "Combat",
      "roleName": "Dps",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1798579977
     },
     {
@@ -406,7 +397,7 @@
      "specName": "Discipline",
      "roleName": "Healers",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1798606156
     },
     {
@@ -415,7 +406,7 @@
      "specName": "Restoration1",
      "roleName": "Healers",
      "status": "primary",
-     "position": 10,
+     "position": 9,
      "entryTime": 1798753645
     },
     {
@@ -424,8 +415,17 @@
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 11,
+     "position": 10,
      "entryTime": 1798754839
+    },
+    {
+     "name": "Hoofman Beer",
+     "className": "Ranged",
+     "specName": "Balance",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 11,
+     "entryTime": 1798770234
     }
    ]
   },
@@ -2661,5 +2661,5 @@
    ]
   }
  ],
- "updated": 1798765819
+ "updated": 1798770319
 }
