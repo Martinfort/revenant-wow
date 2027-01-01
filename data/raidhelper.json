@@ -1005,7 +1005,7 @@
    "channelName": "bem-barrowsdeep-830pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798754681,
+   "lastUpdated": 1798765659,
    "signUps": [
     {
      "name": "Achilles Bones",
@@ -1078,6 +1078,15 @@
      "status": "primary",
      "position": 8,
      "entryTime": 1798754681
+    },
+    {
+     "name": "Udder Bastardo",
+     "className": "Tank",
+     "specName": "Protection",
+     "roleName": "Tanks",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798765659
     }
    ]
   },
@@ -2652,5 +2661,5 @@
    ]
   }
  ],
- "updated": 1798764919
+ "updated": 1798765819
 }
