@@ -10,8 +10,8 @@
    "leaderName": "Zerxy (Lawd)",
    "channelName": "zerxspeed-hyjal-9pm-est",
    "templateId": "wowforever",
-   "color": "113,54,138",
-   "lastUpdated": 1798843683,
+   "color": "255,0,0",
+   "lastUpdated": 1798855204,
    "signUps": [
     {
      "name": "Zerxy (Lawd)",
@@ -204,7 +204,7 @@
    "comp": {
     "bench": 0,
     "groups": 5,
-    "at": 1798843683017,
+    "at": 1798855204572,
     "slots": [
      {
       "name": "Zerxy (Lawd)",
@@ -3232,5 +3232,5 @@
    ]
   }
  ],
- "updated": 1798853119
+ "updated": 1798855219
 }
