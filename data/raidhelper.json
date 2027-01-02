@@ -2658,7 +2658,7 @@
    "channelName": "zynatras-bd-10m-9pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798843801,
+   "lastUpdated": 1798892275,
    "signUps": [
     {
      "name": "Tank Zynatra",
@@ -2715,21 +2715,12 @@
      "entryTime": 1798675774
     },
     {
-     "name": "Rokthar",
-     "className": "Ranged",
-     "specName": "Elemental",
-     "roleName": "Dps",
-     "status": "primary",
-     "position": 7,
-     "entryTime": 1798740174
-    },
-    {
      "name": "Søsørry",
      "className": "Tank",
      "specName": "Guardian",
      "roleName": "Tanks",
      "status": "primary",
-     "position": 8,
+     "position": 7,
      "entryTime": 1798824715
     },
     {
@@ -2738,8 +2729,17 @@
      "specName": "Beastmastery",
      "roleName": "Dps",
      "status": "primary",
-     "position": 9,
+     "position": 8,
      "entryTime": 1798843801
+    },
+    {
+     "name": "Rokthar",
+     "className": "Healer",
+     "specName": "Restoration1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 9,
+     "entryTime": 1798892275
     }
    ]
   },
@@ -2942,5 +2942,5 @@
    ]
   }
  ],
- "updated": 1798877718
+ "updated": 1798892422
 }
