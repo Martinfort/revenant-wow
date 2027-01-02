@@ -2473,7 +2473,7 @@
    "channelName": "red-green-show-hyjal-730pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798824051,
+   "lastUpdated": 1798865458,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2627,6 +2627,15 @@
      "status": "primary",
      "position": 17,
      "entryTime": 1798824051
+    },
+    {
+     "name": "Drak",
+     "className": "Melee",
+     "specName": "Retribution",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 18,
+     "entryTime": 1798865458
     }
    ]
   },
@@ -2924,5 +2933,5 @@
    ]
   }
  ],
- "updated": 1798860918
+ "updated": 1798865718
 }
