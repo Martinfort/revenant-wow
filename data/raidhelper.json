@@ -1760,7 +1760,7 @@
    "channelName": "peek-ony-mon-10pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798836259,
+   "lastUpdated": 1798858407,
    "signUps": [
     {
      "name": "Gladstone -  'Buttons'",
@@ -2058,6 +2058,15 @@
      "status": "primary",
      "position": 33,
      "entryTime": 1798836259
+    },
+    {
+     "name": "Diesal",
+     "className": "Melee",
+     "specName": "Subtlety",
+     "roleName": "Dps",
+     "status": "primary",
+     "position": 34,
+     "entryTime": 1798858407
     }
    ]
   },
@@ -3232,5 +3241,5 @@
    ]
   }
  ],
- "updated": 1798857019
+ "updated": 1798858519
 }
