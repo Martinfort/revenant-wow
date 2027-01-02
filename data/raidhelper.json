@@ -371,7 +371,7 @@
    "channelName": "dalian-20man-hyjal-after-ony",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798848302,
+   "lastUpdated": 1798851231,
    "signUps": [
     {
      "name": "Daddy \"Little Spoon\" Dalian",
@@ -533,7 +533,150 @@
      "position": 18,
      "entryTime": 1798848302
     }
-   ]
+   ],
+   "comp": {
+    "bench": 0,
+    "groups": 5,
+    "at": 1798851231409,
+    "slots": [
+     {
+      "name": "Tank Zynatra",
+      "g": 1,
+      "s": 1,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Emerge",
+      "g": 1,
+      "s": 2,
+      "spec": "Protection1",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Daddy \"Little Spoon\" Dalian",
+      "g": 1,
+      "s": 3,
+      "spec": "Protection",
+      "role": "Tank",
+      "cf": ""
+     },
+     {
+      "name": "Aragorn Isildur",
+      "g": 1,
+      "s": 4,
+      "spec": "Shockadin",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Udder Bastardo",
+      "g": 1,
+      "s": 5,
+      "spec": "Fury",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Bison",
+      "g": 2,
+      "s": 1,
+      "spec": "Feral",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Wampa",
+      "g": 2,
+      "s": 2,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Larry",
+      "g": 2,
+      "s": 3,
+      "spec": "Enhancement",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "Hydred",
+      "g": 2,
+      "s": 4,
+      "spec": "Assassination",
+      "role": "Melee",
+      "cf": ""
+     },
+     {
+      "name": "DejaVudu",
+      "g": 2,
+      "s": 5,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Bleedspell ( Vexx Zy )",
+      "g": 3,
+      "s": 1,
+      "spec": "Marksmanship",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "GunJammer",
+      "g": 3,
+      "s": 2,
+      "spec": "Elemental",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Blink Lesnar",
+      "g": 3,
+      "s": 3,
+      "spec": "Arcane",
+      "role": "Ranged",
+      "cf": ""
+     },
+     {
+      "name": "Rokthar",
+      "g": 3,
+      "s": 4,
+      "spec": "Restoration1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Jaz",
+      "g": 3,
+      "s": 5,
+      "spec": "Restoration",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "Uncle Wally/Skudush",
+      "g": 4,
+      "s": 1,
+      "spec": "Holy1",
+      "role": "Healer",
+      "cf": ""
+     },
+     {
+      "name": "WhoAteMyPoptarts",
+      "g": 4,
+      "s": 2,
+      "spec": "Holy",
+      "role": "Healer",
+      "cf": ""
+     }
+    ]
+   }
   },
   {
    "id": "1587281961867677780",
@@ -3080,5 +3223,5 @@
    ]
   }
  ],
- "updated": 1798848319
+ "updated": 1798851319
 }
