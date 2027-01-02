@@ -2473,7 +2473,7 @@
    "channelName": "red-green-show-hyjal-730pm-est",
    "templateId": "wowforever",
    "color": "113,54,138",
-   "lastUpdated": 1798865458,
+   "lastUpdated": 1798877686,
    "signUps": [
     {
      "name": "Bem Forever",
@@ -2636,6 +2636,15 @@
      "status": "primary",
      "position": 18,
      "entryTime": 1798865458
+    },
+    {
+     "name": "Achilles Bones",
+     "className": "Healer",
+     "specName": "Holy1",
+     "roleName": "Healers",
+     "status": "primary",
+     "position": 19,
+     "entryTime": 1798877686
     }
    ]
   },
@@ -2933,5 +2942,5 @@
    ]
   }
  ],
- "updated": 1798865718
+ "updated": 1798877718
 }
